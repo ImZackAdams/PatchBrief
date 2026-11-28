@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-11-27T18:42:56Z",
-  "total_items": 2679,
+  "generated": "2026-11-28T17:23:35Z",
+  "total_items": 2680,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-11-27T18:42:56Z",
+    "generated": "2026-11-28T17:23:35Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 16,
-        "started_at": "2026-11-27T18:42:39Z",
-        "finished_at": "2026-11-27T18:42:40Z"
+        "items_seen": 13,
+        "started_at": "2026-11-28T17:23:19Z",
+        "finished_at": "2026-11-28T17:23:19Z"
       },
       {
         "id": "msrc",
@@ -27,26 +27,26 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-11-27T18:42:40Z",
-        "finished_at": "2026-11-27T18:42:41Z"
+        "started_at": "2026-11-28T17:23:19Z",
+        "finished_at": "2026-11-28T17:23:20Z"
       },
       {
         "id": "nvd",
         "label": "NVD critical CVEs",
         "role": "source",
         "status": "ok",
-        "items_seen": 2,
-        "started_at": "2026-11-27T18:42:41Z",
-        "finished_at": "2026-11-27T18:42:48Z"
+        "items_seen": 3,
+        "started_at": "2026-11-28T17:23:20Z",
+        "finished_at": "2026-11-28T17:23:27Z"
       },
       {
         "id": "github_advisory",
         "label": "GitHub Security Advisories",
         "role": "source",
         "status": "ok",
-        "items_seen": 10,
-        "started_at": "2026-11-27T18:42:48Z",
-        "finished_at": "2026-11-27T18:42:48Z"
+        "items_seen": 6,
+        "started_at": "2026-11-28T17:23:27Z",
+        "finished_at": "2026-11-28T17:23:28Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-11-27T18:42:48Z",
-        "finished_at": "2026-11-27T18:42:49Z"
+        "started_at": "2026-11-28T17:23:28Z",
+        "finished_at": "2026-11-28T17:23:29Z"
       },
       {
         "id": "exploitdb",
@@ -63,17 +63,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-11-27T18:42:49Z",
-        "finished_at": "2026-11-27T18:42:50Z"
+        "started_at": "2026-11-28T17:23:29Z",
+        "finished_at": "2026-11-28T17:23:30Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 21,
-        "started_at": "2026-11-27T18:42:50Z",
-        "finished_at": "2026-11-27T18:42:50Z"
+        "items_seen": 17,
+        "started_at": "2026-11-28T17:23:30Z",
+        "finished_at": "2026-11-28T17:23:30Z"
       }
     ]
   },
@@ -203,6 +203,41 @@
         {
           "title": "Source reference",
           "url": "https://www.vulncheck.com/advisories/budibase-server-3.39.18-before-4.0.0-mongodb-filter-erasure-via-proto-keys"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-frappe-cve-2026-137550",
+      "slug": "2026-11-frappe-cve-2026-137550",
+      "url": "https://www.patchbrief.org/items/2026-11-frappe-cve-2026-137550.html",
+      "date": "2026-11-26",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "Frappe Framework — CVE-2026-137550 (Critical)",
+      "summary": "Frappe Framework before 15.122.0 and 16.x before 16.50.0 contains a missing authorization vulnerability in Document.update() that fails to validate whether the caller is permitted to submit or modify the target document. Attackers can invoke document update operations to submit or alter documents they are not authorized to change.",
+      "vendor": "Frappe",
+      "product": "Framework",
+      "cve": "CVE-2026-137550",
+      "operator_check": "Review CVE-2026-137550 in your asset inventory. Apply patches per vendor guidance and verify Framework is not exposed. CVSS score: 9.8. EPSS probability: 0.5%; percentile: 36%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.8) in Frappe Framework. Patch or mitigate promptly. EPSS percentile: 36%.",
+      "tags": [
+        "cve-2026-137550",
+        "vendor-advisory",
+        "frappe",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-137550",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137550"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/frappe/frappe/security/advisories/GHSA-37jh-f235-72qp"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://www.vulncheck.com/advisories/frappe-framework-before-15.122.0-authorization-bypass-via-document-update"
         }
       ]
     },
