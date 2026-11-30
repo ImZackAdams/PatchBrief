@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-11-29T17:27:30Z",
-  "total_items": 2680,
+  "generated": "2026-11-30T22:00:54Z",
+  "total_items": 2703,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-11-29T17:27:30Z",
+    "generated": "2026-11-30T22:00:54Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 3,
-        "started_at": "2026-11-29T17:27:19Z",
-        "finished_at": "2026-11-29T17:27:19Z"
+        "items_seen": 5,
+        "started_at": "2026-11-30T22:00:31Z",
+        "finished_at": "2026-11-30T22:00:31Z"
       },
       {
         "id": "msrc",
@@ -27,8 +27,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-11-29T17:27:19Z",
-        "finished_at": "2026-11-29T17:27:19Z"
+        "started_at": "2026-11-30T22:00:31Z",
+        "finished_at": "2026-11-30T22:00:32Z"
       },
       {
         "id": "nvd",
@@ -36,17 +36,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-11-29T17:27:19Z",
-        "finished_at": "2026-11-29T17:27:26Z"
+        "started_at": "2026-11-30T22:00:32Z",
+        "finished_at": "2026-11-30T22:00:46Z"
       },
       {
         "id": "github_advisory",
         "label": "GitHub Security Advisories",
         "role": "source",
         "status": "ok",
-        "items_seen": 0,
-        "started_at": "2026-11-29T17:27:26Z",
-        "finished_at": "2026-11-29T17:27:26Z"
+        "items_seen": 21,
+        "started_at": "2026-11-30T22:00:46Z",
+        "finished_at": "2026-11-30T22:00:46Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-11-29T17:27:26Z",
-        "finished_at": "2026-11-29T17:27:26Z"
+        "started_at": "2026-11-30T22:00:46Z",
+        "finished_at": "2026-11-30T22:00:47Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,818 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-11-29T17:27:26Z",
-        "finished_at": "2026-11-29T17:27:27Z"
+        "started_at": "2026-11-30T22:00:47Z",
+        "finished_at": "2026-11-30T22:00:47Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 1,
-        "started_at": "2026-11-29T17:27:27Z",
-        "finished_at": "2026-11-29T17:27:27Z"
+        "items_seen": 21,
+        "started_at": "2026-11-30T22:00:47Z",
+        "finished_at": "2026-11-30T22:00:47Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-11-composer-cve-2026-134021",
+      "slug": "2026-11-composer-cve-2026-134021",
+      "url": "https://www.patchbrief.org/items/2026-11-composer-cve-2026-134021.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "TastyIgniter: Mollie payment confirmation does not verify payment-to-order binding or amount, allowing order status f...",
+      "summary": "TastyIgniter: Mollie payment confirmation does not verify payment-to-order binding or amount, allowing order status forgery",
+      "vendor": "Composer",
+      "product": "tastyigniter/ti-ext-payregister",
+      "cve": "CVE-2026-134021",
+      "operator_check": "Check whether tastyigniter/ti-ext-payregister is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.4%; percentile: 24%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tastyigniter/ti-ext-payregister. Prioritize it with other application dependency updates, especially because EPSS places it in the 24% percentile.",
+      "tags": [
+        "cve-2026-134021",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-whc7-2g23-hfwj",
+          "url": "https://github.com/advisories/GHSA-whc7-2g23-hfwj"
+        },
+        {
+          "title": "NVD — CVE-2026-134021",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134021"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/rconfig/rconfig/security/advisories/GHSA-p5q7-2wwp-q42f"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-composer-cve-2026-134023",
+      "slug": "2026-11-composer-cve-2026-134023",
+      "url": "https://www.patchbrief.org/items/2026-11-composer-cve-2026-134023.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "TastyIgniter: Password reset code comparison is not constant-time (timing side-channel)",
+      "summary": "TastyIgniter: Password reset code comparison is not constant-time (timing side-channel)",
+      "vendor": "Composer",
+      "product": "tastyigniter/ti-ext-user",
+      "cve": "CVE-2026-134023",
+      "operator_check": "Check whether tastyigniter/ti-ext-user is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.8%; percentile: 52%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tastyigniter/ti-ext-user. Prioritize it with other application dependency updates, especially because EPSS places it in the 52% percentile.",
+      "tags": [
+        "cve-2026-134023",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-46f8-hgf3-9p6m",
+          "url": "https://github.com/advisories/GHSA-46f8-hgf3-9p6m"
+        },
+        {
+          "title": "NVD — CVE-2026-134023",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134023"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-46f8-hgf3-9p6m"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-composer-cve-2026-61832",
+      "slug": "2026-11-composer-cve-2026-61832",
+      "url": "https://www.patchbrief.org/items/2026-11-composer-cve-2026-61832.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "NukeViet CMS: PHP Object Injection to RCE in extension store via unverified HTTP response",
+      "summary": "NukeViet CMS: PHP Object Injection to RCE in extension store via unverified HTTP response",
+      "vendor": "Composer",
+      "product": "nukeviet/nukeviet",
+      "cve": "CVE-2026-61832",
+      "operator_check": "Check whether nukeviet/nukeviet is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 43%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for nukeviet/nukeviet. Prioritize it with other application dependency updates, especially because EPSS places it in the 43% percentile.",
+      "tags": [
+        "cve-2026-61832",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-9xfw-vx6g-wpmm",
+          "url": "https://github.com/advisories/GHSA-9xfw-vx6g-wpmm"
+        },
+        {
+          "title": "NVD — CVE-2026-61832",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61832"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/nukeviet/nukeviet/security/advisories/GHSA-9xfw-vx6g-wpmm"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-composer-cve-2026-94561",
+      "slug": "2026-11-composer-cve-2026-94561",
+      "url": "https://www.patchbrief.org/items/2026-11-composer-cve-2026-94561.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "NukeViet: Pre-authentication SSRF via incomplete X-Forwarded-Host fix",
+      "summary": "NukeViet: Pre-authentication SSRF via incomplete X-Forwarded-Host fix",
+      "vendor": "Composer",
+      "product": "nukeviet/nukeviet",
+      "cve": "CVE-2026-94561",
+      "operator_check": "Check whether nukeviet/nukeviet is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 40%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for nukeviet/nukeviet. Prioritize it with other application dependency updates, especially because EPSS places it in the 40% percentile.",
+      "tags": [
+        "cve-2026-94561",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-8xch-674f-grqr",
+          "url": "https://github.com/advisories/GHSA-8xch-674f-grqr"
+        },
+        {
+          "title": "NVD — CVE-2026-94561",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94561"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/nukeviet/nukeviet/security/advisories/GHSA-8xch-674f-grqr"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-composer-cve-2026-94562",
+      "slug": "2026-11-composer-cve-2026-94562",
+      "url": "https://www.patchbrief.org/items/2026-11-composer-cve-2026-94562.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "NukeViet CMS: Remote Code Execution via unrestricted custom field validation callback in the `users` module",
+      "summary": "NukeViet CMS: Remote Code Execution via unrestricted custom field validation callback in the `users` module",
+      "vendor": "Composer",
+      "product": "nukeviet/nukeviet",
+      "cve": "CVE-2026-94562",
+      "operator_check": "Check whether nukeviet/nukeviet is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.0%; percentile: 63%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for nukeviet/nukeviet. Prioritize it with other application dependency updates, especially because EPSS places it in the 63% percentile.",
+      "tags": [
+        "cve-2026-94562",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-hjxg-4v29-j33c",
+          "url": "https://github.com/advisories/GHSA-hjxg-4v29-j33c"
+        },
+        {
+          "title": "NVD — CVE-2026-94562",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94562"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/nukeviet/nukeviet/security/advisories/GHSA-hjxg-4v29-j33c"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-composer-cve-2026-94564",
+      "slug": "2026-11-composer-cve-2026-94564",
+      "url": "https://www.patchbrief.org/items/2026-11-composer-cve-2026-94564.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module via HTML Sanitizer Bypass",
+      "summary": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module via HTML Sanitizer Bypass",
+      "vendor": "Composer",
+      "product": "nukeviet/nukeviet",
+      "cve": "CVE-2026-94564",
+      "operator_check": "Check whether nukeviet/nukeviet is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 43%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for nukeviet/nukeviet. Prioritize it with other application dependency updates, especially because EPSS places it in the 43% percentile.",
+      "tags": [
+        "cve-2026-94564",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-7pv3-g7fw-7xhq",
+          "url": "https://github.com/advisories/GHSA-7pv3-g7fw-7xhq"
+        },
+        {
+          "title": "NVD — CVE-2026-94564",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94564"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/nukeviet/nukeviet/security/advisories/GHSA-7pv3-g7fw-7xhq"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-composer-cve-2026-94565",
+      "slug": "2026-11-composer-cve-2026-94565",
+      "url": "https://www.patchbrief.org/items/2026-11-composer-cve-2026-94565.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module",
+      "summary": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module",
+      "vendor": "Composer",
+      "product": "nukeviet/nukeviet",
+      "cve": "CVE-2026-94565",
+      "operator_check": "Check whether nukeviet/nukeviet is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.8%; percentile: 54%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for nukeviet/nukeviet. Prioritize it with other application dependency updates, especially because EPSS places it in the 54% percentile.",
+      "tags": [
+        "cve-2026-94565",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-662q-v5rm-78gm",
+          "url": "https://github.com/advisories/GHSA-662q-v5rm-78gm"
+        },
+        {
+          "title": "NVD — CVE-2026-94565",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94565"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/nukeviet/nukeviet/security/advisories/GHSA-662q-v5rm-78gm"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-composer-cve-2026-94567",
+      "slug": "2026-11-composer-cve-2026-94567",
+      "url": "https://www.patchbrief.org/items/2026-11-composer-cve-2026-94567.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads",
+      "summary": "NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads",
+      "vendor": "Composer",
+      "product": "nukeviet/nukeviet",
+      "cve": "CVE-2026-94567",
+      "operator_check": "Check whether nukeviet/nukeviet is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.9%; percentile: 57%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for nukeviet/nukeviet. Prioritize it with other application dependency updates, especially because EPSS places it in the 57% percentile.",
+      "tags": [
+        "cve-2026-94567",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-cp55-wmv6-wxpp",
+          "url": "https://github.com/advisories/GHSA-cp55-wmv6-wxpp"
+        },
+        {
+          "title": "NVD — CVE-2026-94567",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94567"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/nukeviet/nukeviet/security/advisories/GHSA-cp55-wmv6-wxpp"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-composer-cve-2026-94597",
+      "slug": "2026-11-composer-cve-2026-94597",
+      "url": "https://www.patchbrief.org/items/2026-11-composer-cve-2026-94597.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "NukeViet CMS: Remote Code Execution via image-upload bypass chain (PHP short-tag detection bypass + double-extension ...",
+      "summary": "NukeViet CMS: Remote Code Execution via image-upload bypass chain (PHP short-tag detection bypass + double-extension filename)",
+      "vendor": "Composer",
+      "product": "nukeviet/nukeviet",
+      "cve": "CVE-2026-94597",
+      "operator_check": "Check whether nukeviet/nukeviet is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.8%; percentile: 53%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for nukeviet/nukeviet. Prioritize it with other application dependency updates, especially because EPSS places it in the 53% percentile.",
+      "tags": [
+        "cve-2026-94597",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-2cvj-x8hg-6wcq",
+          "url": "https://github.com/advisories/GHSA-2cvj-x8hg-6wcq"
+        },
+        {
+          "title": "NVD — CVE-2026-94597",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94597"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/nukeviet/nukeviet/security/advisories/GHSA-2cvj-x8hg-6wcq"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-composer-cve-2026-94598",
+      "slug": "2026-11-composer-cve-2026-94598",
+      "url": "https://www.patchbrief.org/items/2026-11-composer-cve-2026-94598.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization",
+      "summary": "NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization",
+      "vendor": "Composer",
+      "product": "nukeviet/nukeviet",
+      "cve": "CVE-2026-94598",
+      "operator_check": "Check whether nukeviet/nukeviet is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 43%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for nukeviet/nukeviet. Prioritize it with other application dependency updates, especially because EPSS places it in the 43% percentile.",
+      "tags": [
+        "cve-2026-94598",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-p7cw-whjw-crcm",
+          "url": "https://github.com/advisories/GHSA-p7cw-whjw-crcm"
+        },
+        {
+          "title": "NVD — CVE-2026-94598",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94598"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/nukeviet/nukeviet/security/advisories/GHSA-p7cw-whjw-crcm"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-go-cve-2026-135388",
+      "slug": "2026-11-go-cve-2026-135388",
+      "url": "https://www.patchbrief.org/items/2026-11-go-cve-2026-135388.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
+      "summary": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
+      "vendor": "Go",
+      "product": "github.com/pion/dtls/v3",
+      "cve": "CVE-2026-135388",
+      "operator_check": "Check whether github.com/pion/dtls/v3 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.3%; percentile: 21%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/pion/dtls/v3. Prioritize it with other application dependency updates, especially because EPSS places it in the 21% percentile.",
+      "tags": [
+        "cve-2026-135388",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-7c2r-jhm9-43vf",
+          "url": "https://github.com/advisories/GHSA-7c2r-jhm9-43vf"
+        },
+        {
+          "title": "NVD — CVE-2026-135388",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135388"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/pion/dtls/security/advisories/GHSA-7c2r-jhm9-43vf"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-go-cve-2026-137182",
+      "slug": "2026-11-go-cve-2026-137182",
+      "url": "https://www.patchbrief.org/items/2026-11-go-cve-2026-137182.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
+      "summary": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
+      "vendor": "Go",
+      "product": "github.com/tinyauthapp/tinyauth",
+      "cve": "CVE-2026-137182",
+      "operator_check": "Check whether github.com/tinyauthapp/tinyauth is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/tinyauthapp/tinyauth. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-137182",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-vx8c-f5hh-c8pf",
+          "url": "https://github.com/advisories/GHSA-vx8c-f5hh-c8pf"
+        },
+        {
+          "title": "NVD — CVE-2026-137182",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137182"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/tinyauthapp/tinyauth/security/advisories/GHSA-vx8c-f5hh-c8pf"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-maven-cve-2026-69210",
+      "slug": "2026-11-maven-cve-2026-69210",
+      "url": "https://www.patchbrief.org/items/2026-11-maven-cve-2026-69210.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "http4s WebSocket decoder accepts negative length, causing infinite decode loop",
+      "summary": "http4s WebSocket decoder accepts negative length, causing infinite decode loop",
+      "vendor": "Maven",
+      "product": "org.http4s:http4s-core_2.12",
+      "cve": "CVE-2026-69210",
+      "operator_check": "Check whether org.http4s:http4s-core_2.12 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 45%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.http4s:http4s-core_2.12. Prioritize it with other application dependency updates, especially because EPSS places it in the 45% percentile.",
+      "tags": [
+        "cve-2026-69210",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-3j86-pj9g-jchr",
+          "url": "https://github.com/advisories/GHSA-3j86-pj9g-jchr"
+        },
+        {
+          "title": "NVD — CVE-2026-69210",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69210"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/http4s/http4s/security/advisories/GHSA-3j86-pj9g-jchr"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-maven-cve-2026-69217",
+      "slug": "2026-11-maven-cve-2026-69217",
+      "url": "https://www.patchbrief.org/items/2026-11-maven-cve-2026-69217.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "http4s: Ember Server Accepts Duplicate Content-Length Headers",
+      "summary": "http4s: Ember Server Accepts Duplicate Content-Length Headers",
+      "vendor": "Maven",
+      "product": "org.http4s:http4s-ember-core_2.12",
+      "cve": "CVE-2026-69217",
+      "operator_check": "Check whether org.http4s:http4s-ember-core_2.12 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.5%; percentile: 36%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.http4s:http4s-ember-core_2.12. Prioritize it with other application dependency updates, especially because EPSS places it in the 36% percentile.",
+      "tags": [
+        "cve-2026-69217",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-p83c-4wj9-p6w9",
+          "url": "https://github.com/advisories/GHSA-p83c-4wj9-p6w9"
+        },
+        {
+          "title": "NVD — CVE-2026-69217",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69217"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/http4s/http4s/security/advisories/GHSA-p83c-4wj9-p6w9"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-npm-cve-2026-129995",
+      "slug": "2026-11-npm-cve-2026-129995",
+      "url": "https://www.patchbrief.org/items/2026-11-npm-cve-2026-129995.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "mcp-ssh-manager: Remote code execution (RCE) via command injection in the backup subsystem",
+      "summary": "mcp-ssh-manager: Remote code execution (RCE) via command injection in the backup subsystem",
+      "vendor": "npm",
+      "product": "mcp-ssh-manager",
+      "cve": "CVE-2026-129995",
+      "operator_check": "Check whether mcp-ssh-manager is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.2%; percentile: 69%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for mcp-ssh-manager. Prioritize it with other application dependency updates, especially because EPSS places it in the 69% percentile.",
+      "tags": [
+        "cve-2026-129995",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-qwwm-vrm9-4mw8",
+          "url": "https://github.com/advisories/GHSA-qwwm-vrm9-4mw8"
+        },
+        {
+          "title": "NVD — CVE-2026-129995",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129995"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/bvisible/mcp-ssh-manager/security/advisories/GHSA-qwwm-vrm9-4mw8"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-npm-cve-2026-137184",
+      "slug": "2026-11-npm-cve-2026-137184",
+      "url": "https://www.patchbrief.org/items/2026-11-npm-cve-2026-137184.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line",
+      "summary": "PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line",
+      "vendor": "npm",
+      "product": "@imrrd/powershell-mcp",
+      "cve": "CVE-2026-137184",
+      "operator_check": "Check whether @imrrd/powershell-mcp is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @imrrd/powershell-mcp. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-137184",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-mf4q-589h-8gwx",
+          "url": "https://github.com/advisories/GHSA-mf4q-589h-8gwx"
+        },
+        {
+          "title": "NVD — CVE-2026-137184",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137184"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/IMRRD/powershell-mcp/security/advisories/GHSA-mf4q-589h-8gwx"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-npm-cve-2026-77355",
+      "slug": "2026-11-npm-cve-2026-77355",
+      "url": "https://www.patchbrief.org/items/2026-11-npm-cve-2026-77355.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "isomorphic-git: NTFS .git::$INDEX_ALLOCATION alias bypass writes into the active gitdir",
+      "summary": "isomorphic-git: NTFS .git::$INDEX_ALLOCATION alias bypass writes into the active gitdir",
+      "vendor": "npm",
+      "product": "isomorphic-git",
+      "cve": "CVE-2026-77355",
+      "operator_check": "Check whether isomorphic-git is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.5%; percentile: 39%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for isomorphic-git. Prioritize it with other application dependency updates, especially because EPSS places it in the 39% percentile.",
+      "tags": [
+        "cve-2026-77355",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-6fxm-h49m-4fg3",
+          "url": "https://github.com/advisories/GHSA-6fxm-h49m-4fg3"
+        },
+        {
+          "title": "NVD — CVE-2026-77355",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77355"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isomorphic-git/isomorphic-git/security/advisories/GHSA-6fxm-h49m-4fg3"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-npm-cve-2026-77383",
+      "slug": "2026-11-npm-cve-2026-77383",
+      "url": "https://www.patchbrief.org/items/2026-11-npm-cve-2026-77383.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "mcp-ssh-manager: Command injection in database helpers (ssh_db_list / ssh_db_dump / ssh_db_import)",
+      "summary": "mcp-ssh-manager: Command injection in database helpers (ssh_db_list / ssh_db_dump / ssh_db_import)",
+      "vendor": "npm",
+      "product": "mcp-ssh-manager",
+      "cve": "CVE-2026-77383",
+      "operator_check": "Check whether mcp-ssh-manager is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.7. EPSS probability: 0.7%; percentile: 50%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for mcp-ssh-manager. Prioritize it with other application dependency updates, especially because EPSS places it in the 50% percentile.",
+      "tags": [
+        "cve-2026-77383",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-4jx9-2fwj-pg4j",
+          "url": "https://github.com/advisories/GHSA-4jx9-2fwj-pg4j"
+        },
+        {
+          "title": "NVD — CVE-2026-77383",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77383"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/bvisible/mcp-ssh-manager/security/advisories/GHSA-4jx9-2fwj-pg4j"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-npm-cve-2026-86017",
+      "slug": "2026-11-npm-cve-2026-86017",
+      "url": "https://www.patchbrief.org/items/2026-11-npm-cve-2026-86017.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "isomorphic-git: Arbitrary File Write via Symlink",
+      "summary": "isomorphic-git: Arbitrary File Write via Symlink",
+      "vendor": "npm",
+      "product": "isomorphic-git",
+      "cve": "CVE-2026-86017",
+      "operator_check": "Check whether isomorphic-git is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 42%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for isomorphic-git. Prioritize it with other application dependency updates, especially because EPSS places it in the 42% percentile.",
+      "tags": [
+        "cve-2026-86017",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-pvh8-4vwp-j58p",
+          "url": "https://github.com/advisories/GHSA-pvh8-4vwp-j58p"
+        },
+        {
+          "title": "NVD — CVE-2026-86017",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86017"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isomorphic-git/isomorphic-git/security/advisories/GHSA-pvh8-4vwp-j58p"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-pypi-cve-2026-134019",
+      "slug": "2026-11-pypi-cve-2026-134019",
+      "url": "https://www.patchbrief.org/items/2026-11-pypi-cve-2026-134019.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "PyTables: Remote code execution via auto-unpickled HDF5 attributes",
+      "summary": "PyTables: Remote code execution via auto-unpickled HDF5 attributes",
+      "vendor": "PyPI",
+      "product": "tables",
+      "cve": "CVE-2026-134019",
+      "operator_check": "Check whether tables is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.9%; percentile: 56%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tables. Prioritize it with other application dependency updates, especially because EPSS places it in the 56% percentile.",
+      "tags": [
+        "cve-2026-134019",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-3r7g-mq96-7hhc",
+          "url": "https://github.com/advisories/GHSA-3r7g-mq96-7hhc"
+        },
+        {
+          "title": "NVD — CVE-2026-134019",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134019"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/PyTables/PyTables/security/advisories/GHSA-3r7g-mq96-7hhc"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-pypi-cve-2026-137189",
+      "slug": "2026-11-pypi-cve-2026-137189",
+      "url": "https://www.patchbrief.org/items/2026-11-pypi-cve-2026-137189.html",
+      "date": "2026-11-30",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix",
+      "summary": "Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix",
+      "vendor": "PyPI",
+      "product": "jupyter-mcp-server",
+      "cve": "CVE-2026-137189",
+      "operator_check": "Check whether jupyter-mcp-server is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 9.3.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for jupyter-mcp-server. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-137189",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-f8rf-rcrx-h6r9",
+          "url": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9"
+        },
+        {
+          "title": "NVD — CVE-2026-137189",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137189"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/datalayer/jupyter-mcp-server/security/advisories/GHSA-f8rf-rcrx-h6r9"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-rejetto-cve-2026-61500",
+      "slug": "2026-11-rejetto-cve-2026-61500",
+      "url": "https://www.patchbrief.org/items/2026-11-rejetto-cve-2026-61500.html",
+      "date": "2026-11-30",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+      "vendor": "Rejetto",
+      "product": "HTTP File Server (HFS)",
+      "cve": "CVE-2026-61500",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-61500 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-03. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-61500",
+        "kev",
+        "rejetto",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-61500",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-typo3-cve-2026-125160",
+      "slug": "2026-11-typo3-cve-2026-125160",
+      "url": "https://www.patchbrief.org/items/2026-11-typo3-cve-2026-125160.html",
+      "date": "2026-11-30",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "TYPO3 CMS Information Disclosure Vulnerability",
+      "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+      "vendor": "TYPO3",
+      "product": "TYPO3 CMS",
+      "cve": "CVE-2026-125160",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-125160 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-14. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-125160",
+        "kev",
+        "typo3",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-125160",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+        }
+      ]
+    },
     {
       "id": "2026-11-drupal-cve-2026-136716",
       "slug": "2026-11-drupal-cve-2026-136716",
