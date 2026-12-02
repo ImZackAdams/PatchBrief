@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-11-30T23:04:18Z",
-  "total_items": 2703,
+  "generated": "2026-12-02T06:35:01Z",
+  "total_items": 2727,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-11-30T23:04:18Z",
+    "generated": "2026-12-02T06:35:01Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 5,
-        "started_at": "2026-11-30T22:00:31Z",
-        "finished_at": "2026-11-30T22:00:31Z"
+        "items_seen": 2,
+        "started_at": "2026-12-02T06:34:46Z",
+        "finished_at": "2026-12-02T06:34:46Z"
       },
       {
         "id": "msrc",
@@ -27,8 +27,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-11-30T22:00:31Z",
-        "finished_at": "2026-11-30T22:00:32Z"
+        "started_at": "2026-12-02T06:34:46Z",
+        "finished_at": "2026-12-02T06:34:47Z"
       },
       {
         "id": "nvd",
@@ -36,17 +36,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-11-30T22:00:32Z",
-        "finished_at": "2026-11-30T22:00:46Z"
+        "started_at": "2026-12-02T06:34:47Z",
+        "finished_at": "2026-12-02T06:34:55Z"
       },
       {
         "id": "github_advisory",
         "label": "GitHub Security Advisories",
         "role": "source",
         "status": "ok",
-        "items_seen": 21,
-        "started_at": "2026-11-30T22:00:46Z",
-        "finished_at": "2026-11-30T22:00:46Z"
+        "items_seen": 30,
+        "started_at": "2026-12-02T06:34:55Z",
+        "finished_at": "2026-12-02T06:34:55Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-11-30T22:00:46Z",
-        "finished_at": "2026-11-30T22:00:47Z"
+        "started_at": "2026-12-02T06:34:55Z",
+        "finished_at": "2026-12-02T06:34:56Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,853 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-11-30T22:00:47Z",
-        "finished_at": "2026-11-30T22:00:47Z"
+        "started_at": "2026-12-02T06:34:56Z",
+        "finished_at": "2026-12-02T06:34:56Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 21,
-        "started_at": "2026-11-30T22:00:47Z",
-        "finished_at": "2026-11-30T22:00:47Z"
+        "items_seen": 14,
+        "started_at": "2026-12-02T06:34:56Z",
+        "finished_at": "2026-12-02T06:34:56Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-npm-cve-2026-140234",
+      "slug": "2026-12-npm-cve-2026-140234",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140234.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+      "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140234",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.1.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-140234",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-wpwg-r92p-fjjh",
+          "url": "https://github.com/advisories/GHSA-wpwg-r92p-fjjh"
+        },
+        {
+          "title": "NVD — CVE-2026-140234",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140234"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-wpwg-r92p-fjjh"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140235",
+      "slug": "2026-12-npm-cve-2026-140235",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140235.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and f...",
+      "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140235",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.2.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-140235",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-rgjp-p5j7-w36x",
+          "url": "https://github.com/advisories/GHSA-rgjp-p5j7-w36x"
+        },
+        {
+          "title": "NVD — CVE-2026-140235",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140235"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-rgjp-p5j7-w36x"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140236",
+      "slug": "2026-12-npm-cve-2026-140236",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140236.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and re...",
+      "summary": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140236",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.2.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-140236",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-qv2w-fc3h-pm27",
+          "url": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27"
+        },
+        {
+          "title": "NVD — CVE-2026-140236",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140236"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-qv2w-fc3h-pm27"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140238",
+      "slug": "2026-12-npm-cve-2026-140238",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140238.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm post...",
+      "summary": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140238",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.2.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-140238",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-mpg7-vg3p-wc3m",
+          "url": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m"
+        },
+        {
+          "title": "NVD — CVE-2026-140238",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140238"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-mpg7-vg3p-wc3m"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140239",
+      "slug": "2026-12-npm-cve-2026-140239",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140239.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-m...",
+      "summary": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140239",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.2.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-140239",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-ffhw-4r4q-5cwv",
+          "url": "https://github.com/advisories/GHSA-ffhw-4r4q-5cwv"
+        },
+        {
+          "title": "NVD — CVE-2026-140239",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140239"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-ffhw-4r4q-5cwv"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140240",
+      "slug": "2026-12-npm-cve-2026-140240",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140240.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+      "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140240",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.1.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-140240",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-7c32-79xj-j3jp",
+          "url": "https://github.com/advisories/GHSA-7c32-79xj-j3jp"
+        },
+        {
+          "title": "NVD — CVE-2026-140240",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140240"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-7c32-79xj-j3jp"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140241",
+      "slug": "2026-12-npm-cve-2026-140241",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140241.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks nat...",
+      "summary": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140241",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.1.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-140241",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-72fp-85cc-g945",
+          "url": "https://github.com/advisories/GHSA-72fp-85cc-g945"
+        },
+        {
+          "title": "NVD — CVE-2026-140241",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140241"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-72fp-85cc-g945"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140242",
+      "slug": "2026-12-npm-cve-2026-140242",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140242.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception...",
+      "summary": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140242",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.1.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-140242",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-ph3c-p786-j4rp",
+          "url": "https://github.com/advisories/GHSA-ph3c-p786-j4rp"
+        },
+        {
+          "title": "NVD — CVE-2026-140242",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140242"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-ph3c-p786-j4rp"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140244",
+      "slug": "2026-12-npm-cve-2026-140244",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140244.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+      "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140244",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.2.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-140244",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-mhqm-9wj8-w7r4",
+          "url": "https://github.com/advisories/GHSA-mhqm-9wj8-w7r4"
+        },
+        {
+          "title": "NVD — CVE-2026-140244",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140244"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-mhqm-9wj8-w7r4"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140245",
+      "slug": "2026-12-npm-cve-2026-140245",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140245.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
+      "summary": "node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140245",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.2.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-140245",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-jmj2-9c5q-vw73",
+          "url": "https://github.com/advisories/GHSA-jmj2-9c5q-vw73"
+        },
+        {
+          "title": "NVD — CVE-2026-140245",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140245"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-jmj2-9c5q-vw73"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140246",
+      "slug": "2026-12-npm-cve-2026-140246",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140246.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator dif...",
+      "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140246",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.2.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-140246",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-hqgx-p3r3-2cfg",
+          "url": "https://github.com/advisories/GHSA-hqgx-p3r3-2cfg"
+        },
+        {
+          "title": "NVD — CVE-2026-140246",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140246"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-hqgx-p3r3-2cfg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140247",
+      "slug": "2026-12-npm-cve-2026-140247",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140247.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the ext...",
+      "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140247",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.2.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-140247",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-gvrf-jx37-rjv5",
+          "url": "https://github.com/advisories/GHSA-gvrf-jx37-rjv5"
+        },
+        {
+          "title": "NVD — CVE-2026-140247",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140247"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-gvrf-jx37-rjv5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140248",
+      "slug": "2026-12-npm-cve-2026-140248",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140248.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar: Nested symlink target can escape node-tar extraction root",
+      "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140248",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.2.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-140248",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-6wwr-g865-f46r",
+          "url": "https://github.com/advisories/GHSA-6wwr-g865-f46r"
+        },
+        {
+          "title": "NVD — CVE-2026-140248",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140248"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-6wwr-g865-f46r"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140249",
+      "slug": "2026-12-npm-cve-2026-140249",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140249.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+      "summary": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140249",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.2.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-140249",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-4pf9-5fpx-xmr6",
+          "url": "https://github.com/advisories/GHSA-4pf9-5fpx-xmr6"
+        },
+        {
+          "title": "NVD — CVE-2026-140249",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140249"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-4pf9-5fpx-xmr6"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140250",
+      "slug": "2026-12-npm-cve-2026-140250",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140250.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extracti...",
+      "summary": "node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140250",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.2.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-140250",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-3wwj-8j6r-q339",
+          "url": "https://github.com/advisories/GHSA-3wwj-8j6r-q339"
+        },
+        {
+          "title": "NVD — CVE-2026-140250",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140250"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-3wwj-8j6r-q339"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140251",
+      "slug": "2026-12-npm-cve-2026-140251",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140251.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
+      "summary": "node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140251",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.1.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-140251",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-98v3-7xjr-fg83",
+          "url": "https://github.com/advisories/GHSA-98v3-7xjr-fg83"
+        },
+        {
+          "title": "NVD — CVE-2026-140251",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140251"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-98v3-7xjr-fg83"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-composer-cve-2026-118513",
+      "slug": "2026-12-composer-cve-2026-118513",
+      "url": "https://www.patchbrief.org/items/2026-12-composer-cve-2026-118513.html",
+      "date": "2026-12-01",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN V...",
+      "summary": "Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Value as RDN Boundaries",
+      "vendor": "Composer",
+      "product": "symfony/security-http",
+      "cve": "CVE-2026-118513",
+      "operator_check": "Check whether symfony/security-http is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.7. EPSS probability: 0.3%; percentile: 21%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for symfony/security-http. Prioritize it with other application dependency updates, especially because EPSS places it in the 21% percentile.",
+      "tags": [
+        "cve-2026-118513",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-5w3m-mfwg-9f8r",
+          "url": "https://github.com/advisories/GHSA-5w3m-mfwg-9f8r"
+        },
+        {
+          "title": "NVD — CVE-2026-118513",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118513"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/symfony/symfony/security/advisories/GHSA-5w3m-mfwg-9f8r"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-composer-cve-2026-121971",
+      "slug": "2026-12-composer-cve-2026-121971",
+      "url": "https://www.patchbrief.org/items/2026-12-composer-cve-2026-121971.html",
+      "date": "2026-12-01",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Symfony: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References",
+      "summary": "Symfony: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References",
+      "vendor": "Composer",
+      "product": "symfony/http-client",
+      "cve": "CVE-2026-121971",
+      "operator_check": "Check whether symfony/http-client is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.2. EPSS probability: 0.3%; percentile: 26%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for symfony/http-client. Prioritize it with other application dependency updates, especially because EPSS places it in the 26% percentile.",
+      "tags": [
+        "cve-2026-121971",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-gq53-v8w2-gjhj",
+          "url": "https://github.com/advisories/GHSA-gq53-v8w2-gjhj"
+        },
+        {
+          "title": "NVD — CVE-2026-121971",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121971"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/symfony/symfony/security/advisories/GHSA-gq53-v8w2-gjhj"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-58250",
+      "slug": "2026-12-go-cve-2026-58250",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-58250.html",
+      "date": "2026-12-01",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "NATS Server: Denial of service via repeated pre-authentication leafnode INFO messages",
+      "summary": "NATS Server: Denial of service via repeated pre-authentication leafnode INFO messages",
+      "vendor": "Go",
+      "product": "github.com/nats-io/nats-server/v2",
+      "cve": "CVE-2026-58250",
+      "operator_check": "Check whether github.com/nats-io/nats-server/v2 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.5%; percentile: 45%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/nats-io/nats-server/v2. Prioritize it with other application dependency updates, especially because EPSS places it in the 45% percentile.",
+      "tags": [
+        "cve-2026-58250",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-3g5q-cfh2-cq67",
+          "url": "https://github.com/advisories/GHSA-3g5q-cfh2-cq67"
+        },
+        {
+          "title": "NVD — CVE-2026-58250",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58250"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/nats-io/nats-server/security/advisories/GHSA-3g5q-cfh2-cq67"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-137199",
+      "slug": "2026-12-npm-cve-2026-137199",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-137199.html",
+      "date": "2026-12-01",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "cross-spawn: Command injection on Windows when spawning batch files",
+      "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+      "vendor": "npm",
+      "product": "cross-spawn",
+      "cve": "CVE-2026-137199",
+      "operator_check": "Check whether cross-spawn is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 9.2. EPSS probability: 1.0%; percentile: 64%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for cross-spawn. Prioritize it with other application dependency updates, especially because EPSS places it in the 64% percentile.",
+      "tags": [
+        "cve-2026-137199",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-ghv9-86vm-4v8m",
+          "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m"
+        },
+        {
+          "title": "NVD — CVE-2026-137199",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137199"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/moxystudio/node-cross-spawn/security/advisories/GHSA-ghv9-86vm-4v8m"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140004",
+      "slug": "2026-12-npm-cve-2026-140004",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140004.html",
+      "date": "2026-12-01",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+      "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+      "vendor": "npm",
+      "product": "websocket-driver",
+      "cve": "CVE-2026-140004",
+      "operator_check": "Check whether websocket-driver is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 52%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for websocket-driver. Prioritize it with other application dependency updates, especially because EPSS places it in the 52% percentile.",
+      "tags": [
+        "cve-2026-140004",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-v36f-rjg3-3v46",
+          "url": "https://github.com/advisories/GHSA-v36f-rjg3-3v46"
+        },
+        {
+          "title": "NVD — CVE-2026-140004",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140004"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/faye/websocket-driver-node/security/advisories/GHSA-v36f-rjg3-3v46"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-ghsa-2cv2-jjxv-85fg",
+      "slug": "2026-12-pypi-ghsa-2cv2-jjxv-85fg",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-ghsa-2cv2-jjxv-85fg.html",
+      "date": "2026-12-01",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Malicious code in funcdesc (PyPI)",
+      "summary": "Malicious code in funcdesc (PyPI)",
+      "vendor": "PyPI",
+      "product": "funcdesc",
+      "cve": null,
+      "operator_check": "Check whether funcdesc is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.5.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for funcdesc. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-2cv2-jjxv-85fg",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-2cv2-jjxv-85fg",
+          "url": "https://github.com/advisories/GHSA-2cv2-jjxv-85fg"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/pypa/advisory-database/tree/main/vulns/funcdesc/PYSEC-2026-591.yaml"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-ghsa-jwjq-c2gw-w78m",
+      "slug": "2026-12-pypi-ghsa-jwjq-c2gw-w78m",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-ghsa-jwjq-c2gw-w78m.html",
+      "date": "2026-12-01",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Malicious code in executor-engine (PyPI)",
+      "summary": "Malicious code in executor-engine (PyPI)",
+      "vendor": "PyPI",
+      "product": "executor-engine",
+      "cve": null,
+      "operator_check": "Check whether executor-engine is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.5.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for executor-engine. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-jwjq-c2gw-w78m",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-jwjq-c2gw-w78m",
+          "url": "https://github.com/advisories/GHSA-jwjq-c2gw-w78m"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/pypa/advisory-database/tree/main/vulns/executor-engine/PYSEC-2026-589.yaml"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-rubygems-cve-2026-140016",
+      "slug": "2026-12-rubygems-cve-2026-140016",
+      "url": "https://www.patchbrief.org/items/2026-12-rubygems-cve-2026-140016.html",
+      "date": "2026-12-01",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+      "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+      "vendor": "RubyGems",
+      "product": "websocket-driver",
+      "cve": "CVE-2026-140016",
+      "operator_check": "Check whether websocket-driver is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.8%; percentile: 58%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for websocket-driver. Prioritize it with other application dependency updates, especially because EPSS places it in the 58% percentile.",
+      "tags": [
+        "cve-2026-140016",
+        "vendor-advisory",
+        "rubygems",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-pf93-24xc-xgxc",
+          "url": "https://github.com/advisories/GHSA-pf93-24xc-xgxc"
+        },
+        {
+          "title": "NVD — CVE-2026-140016",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140016"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/faye/websocket-driver-ruby/security/advisories/GHSA-pf93-24xc-xgxc"
+        }
+      ]
+    },
     {
       "id": "2026-11-composer-cve-2026-134021",
       "slug": "2026-11-composer-cve-2026-134021",
