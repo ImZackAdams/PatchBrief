@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-02T06:35:01Z",
-  "total_items": 2727,
+  "generated": "2026-12-03T11:00:27Z",
+  "total_items": 2748,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-02T06:35:01Z",
+    "generated": "2026-12-03T11:00:27Z",
     "source_count": 7,
     "sources": [
       {
@@ -18,8 +18,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 2,
-        "started_at": "2026-12-02T06:34:46Z",
-        "finished_at": "2026-12-02T06:34:46Z"
+        "started_at": "2026-12-03T11:00:06Z",
+        "finished_at": "2026-12-03T11:00:06Z"
       },
       {
         "id": "msrc",
@@ -27,8 +27,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-02T06:34:46Z",
-        "finished_at": "2026-12-02T06:34:47Z"
+        "started_at": "2026-12-03T11:00:06Z",
+        "finished_at": "2026-12-03T11:00:07Z"
       },
       {
         "id": "nvd",
@@ -36,8 +36,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-02T06:34:47Z",
-        "finished_at": "2026-12-02T06:34:55Z"
+        "started_at": "2026-12-03T11:00:07Z",
+        "finished_at": "2026-12-03T11:00:20Z"
       },
       {
         "id": "github_advisory",
@@ -45,8 +45,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 30,
-        "started_at": "2026-12-02T06:34:55Z",
-        "finished_at": "2026-12-02T06:34:55Z"
+        "started_at": "2026-12-03T11:00:20Z",
+        "finished_at": "2026-12-03T11:00:22Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-02T06:34:55Z",
-        "finished_at": "2026-12-02T06:34:56Z"
+        "started_at": "2026-12-03T11:00:22Z",
+        "finished_at": "2026-12-03T11:00:22Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,503 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-02T06:34:56Z",
-        "finished_at": "2026-12-02T06:34:56Z"
+        "started_at": "2026-12-03T11:00:22Z",
+        "finished_at": "2026-12-03T11:00:22Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 14,
-        "started_at": "2026-12-02T06:34:56Z",
-        "finished_at": "2026-12-02T06:34:56Z"
+        "items_seen": 22,
+        "started_at": "2026-12-03T11:00:22Z",
+        "finished_at": "2026-12-03T11:00:24Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-composer-cve-2026-142612",
+      "slug": "2026-12-composer-cve-2026-142612",
+      "url": "https://www.patchbrief.org/items/2026-12-composer-cve-2026-142612.html",
+      "date": "2026-12-03",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Laravel: Denial of service via crafted JSON request body",
+      "summary": "Laravel: Denial of service via crafted JSON request body",
+      "vendor": "Composer",
+      "product": "laravel/framework",
+      "cve": "CVE-2026-142612",
+      "operator_check": "Check whether laravel/framework is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for laravel/framework. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-142612",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-8h64-cpq2-9h2g",
+          "url": "https://github.com/advisories/GHSA-8h64-cpq2-9h2g"
+        },
+        {
+          "title": "NVD — CVE-2026-142612",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142612"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/laravel/framework/security/advisories/GHSA-8h64-cpq2-9h2g"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-composer-cve-2026-69180",
+      "slug": "2026-12-composer-cve-2026-69180",
+      "url": "https://www.patchbrief.org/items/2026-12-composer-cve-2026-69180.html",
+      "date": "2026-12-03",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "TastyIgniter: Forged Webhook Payload Leads to Order Fraud Without Payment",
+      "summary": "TastyIgniter: Forged Webhook Payload Leads to Order Fraud Without Payment",
+      "vendor": "Composer",
+      "product": "tastyigniter/ti-ext-payregister",
+      "cve": "CVE-2026-69180",
+      "operator_check": "Check whether tastyigniter/ti-ext-payregister is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tastyigniter/ti-ext-payregister. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-69180",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-v7c9-gjc9-fv7g",
+          "url": "https://github.com/advisories/GHSA-v7c9-gjc9-fv7g"
+        },
+        {
+          "title": "NVD — CVE-2026-69180",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69180"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-v7c9-gjc9-fv7g"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-github-actions-ghsa-q5pw-pp6j-mvfc",
+      "slug": "2026-12-github-actions-ghsa-q5pw-pp6j-mvfc",
+      "url": "https://www.patchbrief.org/items/2026-12-github-actions-ghsa-q5pw-pp6j-mvfc.html",
+      "date": "2026-12-03",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "CredSweeper GitHub Action argument injection allows arbitrary command execution via --log_config",
+      "summary": "CredSweeper GitHub Action argument injection allows arbitrary command execution via --log_config",
+      "vendor": "GitHub Actions",
+      "product": "Samsung/CredSweeper",
+      "cve": null,
+      "operator_check": "Check whether Samsung/CredSweeper is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for Samsung/CredSweeper. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-q5pw-pp6j-mvfc",
+        "vendor-advisory",
+        "github-actions",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-q5pw-pp6j-mvfc",
+          "url": "https://github.com/advisories/GHSA-q5pw-pp6j-mvfc"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/Samsung/CredSweeper/security/advisories/GHSA-q5pw-pp6j-mvfc"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-135389",
+      "slug": "2026-12-go-cve-2026-135389",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-135389.html",
+      "date": "2026-12-03",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
+      "summary": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
+      "vendor": "Go",
+      "product": "github.com/pion/dtls/v2",
+      "cve": "CVE-2026-135389",
+      "operator_check": "Check whether github.com/pion/dtls/v2 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.7%; percentile: 56%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/pion/dtls/v2. Prioritize it with other application dependency updates, especially because EPSS places it in the 56% percentile.",
+      "tags": [
+        "cve-2026-135389",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-hhpj-h56m-9f2p",
+          "url": "https://github.com/advisories/GHSA-hhpj-h56m-9f2p"
+        },
+        {
+          "title": "NVD — CVE-2026-135389",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135389"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/pion/dtls/security/advisories/GHSA-hhpj-h56m-9f2p"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-135390",
+      "slug": "2026-12-go-cve-2026-135390",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-135390.html",
+      "date": "2026-12-03",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Pion DTLS: Client authentication bypass when client and server connections share a session store",
+      "summary": "Pion DTLS: Client authentication bypass when client and server connections share a session store",
+      "vendor": "Go",
+      "product": "github.com/pion/dtls/v2",
+      "cve": "CVE-2026-135390",
+      "operator_check": "Check whether github.com/pion/dtls/v2 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 49%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/pion/dtls/v2. Prioritize it with other application dependency updates, especially because EPSS places it in the 49% percentile.",
+      "tags": [
+        "cve-2026-135390",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-cqhp-ggp7-58qj",
+          "url": "https://github.com/advisories/GHSA-cqhp-ggp7-58qj"
+        },
+        {
+          "title": "NVD — CVE-2026-135390",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135390"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/pion/dtls/security/advisories/GHSA-cqhp-ggp7-58qj"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-10054",
+      "slug": "2026-12-npm-cve-2026-10054",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-10054.html",
+      "date": "2026-12-03",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution",
+      "summary": "Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution",
+      "vendor": "npm",
+      "product": "@theia/core",
+      "cve": "CVE-2026-10054",
+      "operator_check": "Check whether @theia/core is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.2%; percentile: 5%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @theia/core. Prioritize it with other application dependency updates, especially because EPSS places it in the 5% percentile.",
+      "tags": [
+        "cve-2026-10054",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-78g8-vm3p-97c6",
+          "url": "https://github.com/advisories/GHSA-78g8-vm3p-97c6"
+        },
+        {
+          "title": "NVD — CVE-2026-10054",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-10054"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/eclipse-theia/theia/security/advisories/GHSA-78g8-vm3p-97c6"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-10055",
+      "slug": "2026-12-npm-cve-2026-10055",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-10055.html",
+      "date": "2026-12-03",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
+      "summary": "Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
+      "vendor": "npm",
+      "product": "@theia/core",
+      "cve": "CVE-2026-10055",
+      "operator_check": "Check whether @theia/core is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.3%; percentile: 24%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @theia/core. Prioritize it with other application dependency updates, especially because EPSS places it in the 24% percentile.",
+      "tags": [
+        "cve-2026-10055",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-2m57-xxmh-v696",
+          "url": "https://github.com/advisories/GHSA-2m57-xxmh-v696"
+        },
+        {
+          "title": "NVD — CVE-2026-10055",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-10055"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/eclipse-theia/theia/security/advisories/GHSA-2m57-xxmh-v696"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140000",
+      "slug": "2026-12-npm-cve-2026-140000",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140000.html",
+      "date": "2026-12-03",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
+      "summary": "websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
+      "vendor": "npm",
+      "product": "websocket-driver",
+      "cve": "CVE-2026-140000",
+      "operator_check": "Check whether websocket-driver is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 51%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for websocket-driver. Prioritize it with other application dependency updates, especially because EPSS places it in the 51% percentile.",
+      "tags": [
+        "cve-2026-140000",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-j7r2-xppq-m353",
+          "url": "https://github.com/advisories/GHSA-j7r2-xppq-m353"
+        },
+        {
+          "title": "NVD — CVE-2026-140000",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140000"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/faye/websocket-driver-node/security/advisories/GHSA-j7r2-xppq-m353"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-14534",
+      "slug": "2026-12-pypi-cve-2026-14534",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-14534.html",
+      "date": "2026-12-03",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Fickling safety checks can miss dangerous standard-library imports",
+      "summary": "Fickling safety checks can miss dangerous standard-library imports",
+      "vendor": "PyPI",
+      "product": "fickling",
+      "cve": "CVE-2026-14534",
+      "operator_check": "Check whether fickling is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.4. EPSS probability: 0.4%; percentile: 32%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for fickling. Prioritize it with other application dependency updates, especially because EPSS places it in the 32% percentile.",
+      "tags": [
+        "cve-2026-14534",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-m6fh-58r7-x697",
+          "url": "https://github.com/advisories/GHSA-m6fh-58r7-x697"
+        },
+        {
+          "title": "NVD — CVE-2026-14534",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14534"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/trailofbits/fickling/security/advisories/GHSA-m6fh-58r7-x697"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-14535",
+      "slug": "2026-12-pypi-cve-2026-14535",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-14535.html",
+      "date": "2026-12-03",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Fickling MLAllowlist analysis can miss non-allowlisted imports",
+      "summary": "Fickling MLAllowlist analysis can miss non-allowlisted imports",
+      "vendor": "PyPI",
+      "product": "fickling",
+      "cve": "CVE-2026-14535",
+      "operator_check": "Check whether fickling is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.4. EPSS probability: 0.3%; percentile: 28%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for fickling. Prioritize it with other application dependency updates, especially because EPSS places it in the 28% percentile.",
+      "tags": [
+        "cve-2026-14535",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-cffv-grgg-g429",
+          "url": "https://github.com/advisories/GHSA-cffv-grgg-g429"
+        },
+        {
+          "title": "NVD — CVE-2026-14535",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14535"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/trailofbits/fickling/security/advisories/GHSA-cffv-grgg-g429"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-composer-cve-2026-85400",
+      "slug": "2026-12-composer-cve-2026-85400",
+      "url": "https://www.patchbrief.org/items/2026-12-composer-cve-2026-85400.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler",
+      "summary": "TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler",
+      "vendor": "Composer",
+      "product": "typo3/cms-lowlevel",
+      "cve": "CVE-2026-85400",
+      "operator_check": "Check whether typo3/cms-lowlevel is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.5. EPSS probability: 0.3%; percentile: 23%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for typo3/cms-lowlevel. Prioritize it with other application dependency updates, especially because EPSS places it in the 23% percentile.",
+      "tags": [
+        "cve-2026-85400",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-8jw7-8qw5-gqr3",
+          "url": "https://github.com/advisories/GHSA-8jw7-8qw5-gqr3"
+        },
+        {
+          "title": "NVD — CVE-2026-85400",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85400"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/TYPO3/typo3/security/advisories/GHSA-8jw7-8qw5-gqr3"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-135392",
+      "slug": "2026-12-go-cve-2026-135392",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-135392.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Pion DTLS: Unbounded handshake cache allows remote memory exhaustion",
+      "summary": "Pion DTLS: Unbounded handshake cache allows remote memory exhaustion",
+      "vendor": "Go",
+      "product": "github.com/pion/dtls/v3",
+      "cve": "CVE-2026-135392",
+      "operator_check": "Check whether github.com/pion/dtls/v3 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.7. EPSS probability: 0.7%; percentile: 55%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/pion/dtls/v3. Prioritize it with other application dependency updates, especially because EPSS places it in the 55% percentile.",
+      "tags": [
+        "cve-2026-135392",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-jm57-r6vj-mwg9",
+          "url": "https://github.com/advisories/GHSA-jm57-r6vj-mwg9"
+        },
+        {
+          "title": "NVD — CVE-2026-135392",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135392"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/pion/dtls/security/advisories/GHSA-jm57-r6vj-mwg9"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-ghsa-vf52-ppm4-c35w",
+      "slug": "2026-12-go-ghsa-vf52-ppm4-c35w",
+      "url": "https://www.patchbrief.org/items/2026-12-go-ghsa-vf52-ppm4-c35w.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "OpenTelemetry Collector gRPC zstd decoder permits pre-authentication memory exhaustion",
+      "summary": "OpenTelemetry Collector gRPC zstd decoder permits pre-authentication memory exhaustion",
+      "vendor": "Go",
+      "product": "go.opentelemetry.io/collector/config/confighttp",
+      "cve": null,
+      "operator_check": "Check whether go.opentelemetry.io/collector/config/confighttp is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for go.opentelemetry.io/collector/config/confighttp. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-vf52-ppm4-c35w",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-vf52-ppm4-c35w",
+          "url": "https://github.com/advisories/GHSA-vf52-ppm4-c35w"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/open-telemetry/opentelemetry-collector/security/advisories/GHSA-vf52-ppm4-c35w"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140230",
+      "slug": "2026-12-npm-cve-2026-140230",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140230.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable...",
+      "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140230",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.1. EPSS probability: 0.5%; percentile: 47%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates, especially because EPSS places it in the 47% percentile.",
+      "tags": [
+        "cve-2026-140230",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-xm6h-2993-3ch9",
+          "url": "https://github.com/advisories/GHSA-xm6h-2993-3ch9"
+        },
+        {
+          "title": "NVD — CVE-2026-140230",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140230"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-xm6h-2993-3ch9"
+        }
+      ]
+    },
     {
       "id": "2026-12-npm-cve-2026-140234",
       "slug": "2026-12-npm-cve-2026-140234",
@@ -635,6 +1117,239 @@
         {
           "title": "Source reference",
           "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-98v3-7xjr-fg83"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-141544",
+      "slug": "2026-12-npm-cve-2026-141544",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-141544.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Convex Auth: Sign-in rate limiting bypass allows verification code brute force",
+      "summary": "Convex Auth: Sign-in rate limiting bypass allows verification code brute force",
+      "vendor": "npm",
+      "product": "@convex-dev/auth",
+      "cve": "CVE-2026-141544",
+      "operator_check": "Check whether @convex-dev/auth is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @convex-dev/auth. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-141544",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-c3rg-jwq9-3233",
+          "url": "https://github.com/advisories/GHSA-c3rg-jwq9-3233"
+        },
+        {
+          "title": "NVD — CVE-2026-141544",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141544"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/get-convex/convex-auth/security/advisories/GHSA-c3rg-jwq9-3233"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-64671",
+      "slug": "2026-12-npm-cve-2026-64671",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-64671.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Waline: UserList stored XSS via unescaped commenter fields",
+      "summary": "Waline: UserList stored XSS via unescaped commenter fields",
+      "vendor": "npm",
+      "product": "@waline/client",
+      "cve": "CVE-2026-64671",
+      "operator_check": "Check whether @waline/client is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.3%; percentile: 21%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @waline/client. Prioritize it with other application dependency updates, especially because EPSS places it in the 21% percentile.",
+      "tags": [
+        "cve-2026-64671",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-7w94-hxwm-gg99",
+          "url": "https://github.com/advisories/GHSA-7w94-hxwm-gg99"
+        },
+        {
+          "title": "NVD — CVE-2026-64671",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64671"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/walinejs/waline/security/advisories/GHSA-7w94-hxwm-gg99"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-ghsa-298x-3jqf-3wvc",
+      "slug": "2026-12-pypi-ghsa-298x-3jqf-3wvc",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-ghsa-298x-3jqf-3wvc.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Malicious code in magique-ai (PyPI)",
+      "summary": "Malicious code in magique-ai (PyPI)",
+      "vendor": "PyPI",
+      "product": "magique-ai",
+      "cve": null,
+      "operator_check": "Check whether magique-ai is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.5.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for magique-ai. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-298x-3jqf-3wvc",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-298x-3jqf-3wvc",
+          "url": "https://github.com/advisories/GHSA-298x-3jqf-3wvc"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/pypa/advisory-database/tree/main/vulns/magique-ai/PYSEC-2026-593.yaml"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-ghsa-m6xr-c2x3-g93f",
+      "slug": "2026-12-pypi-ghsa-m6xr-c2x3-g93f",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-ghsa-m6xr-c2x3-g93f.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Malicious code in mrbios (PyPI)",
+      "summary": "Malicious code in mrbios (PyPI)",
+      "vendor": "PyPI",
+      "product": "mrbios",
+      "cve": null,
+      "operator_check": "Check whether mrbios is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.5.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for mrbios. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-m6xr-c2x3-g93f",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-m6xr-c2x3-g93f",
+          "url": "https://github.com/advisories/GHSA-m6xr-c2x3-g93f"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/pypa/advisory-database/tree/main/vulns/mrbios/PYSEC-2026-594.yaml"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-ghsa-qmjc-65wp-7v34",
+      "slug": "2026-12-pypi-ghsa-qmjc-65wp-7v34",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-ghsa-qmjc-65wp-7v34.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Malicious code in magique (PyPI)",
+      "summary": "Malicious code in magique (PyPI)",
+      "vendor": "PyPI",
+      "product": "magique",
+      "cve": null,
+      "operator_check": "Check whether magique is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.5.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for magique. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-qmjc-65wp-7v34",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-qmjc-65wp-7v34",
+          "url": "https://github.com/advisories/GHSA-qmjc-65wp-7v34"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/pypa/advisory-database/tree/main/vulns/magique/PYSEC-2026-592.yaml"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-swift-cve-2026-142550",
+      "slug": "2026-12-swift-cve-2026-142550",
+      "url": "https://www.patchbrief.org/items/2026-12-swift-cve-2026-142550.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "JWTKit: Unauthenticated denial of service when parsing malicious JWT headers",
+      "summary": "JWTKit: Unauthenticated denial of service when parsing malicious JWT headers",
+      "vendor": "Swift",
+      "product": "github.com/vapor/jwt-kit",
+      "cve": "CVE-2026-142550",
+      "operator_check": "Check whether github.com/vapor/jwt-kit is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/vapor/jwt-kit. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-142550",
+        "vendor-advisory",
+        "swift",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-hfm2-66rr-3mcf",
+          "url": "https://github.com/advisories/GHSA-hfm2-66rr-3mcf"
+        },
+        {
+          "title": "NVD — CVE-2026-142550",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142550"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/vapor/jwt-kit/security/advisories/GHSA-hfm2-66rr-3mcf"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-swift-cve-2026-142551",
+      "slug": "2026-12-swift-cve-2026-142551",
+      "url": "https://www.patchbrief.org/items/2026-12-swift-cve-2026-142551.html",
+      "date": "2026-12-02",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "JWTKit: Missing aud validation in Apple/Google/Microsoft identity tokens can enable cross-client authentication bypass",
+      "summary": "JWTKit: Missing aud validation in Apple/Google/Microsoft identity tokens can enable cross-client authentication bypass",
+      "vendor": "Swift",
+      "product": "github.com/vapor/jwt-kit",
+      "cve": "CVE-2026-142551",
+      "operator_check": "Check whether github.com/vapor/jwt-kit is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/vapor/jwt-kit. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-142551",
+        "vendor-advisory",
+        "swift",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-gxx9-vxm7-hgrq",
+          "url": "https://github.com/advisories/GHSA-gxx9-vxm7-hgrq"
+        },
+        {
+          "title": "NVD — CVE-2026-142551",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142551"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/vapor/jwt-kit/security/advisories/GHSA-gxx9-vxm7-hgrq"
         }
       ]
     },
