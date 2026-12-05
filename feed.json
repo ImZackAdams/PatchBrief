@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-04T17:44:49Z",
-  "total_items": 2765,
+  "generated": "2026-12-05T17:46:57Z",
+  "total_items": 2790,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-04T17:44:49Z",
+    "generated": "2026-12-05T17:46:57Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 1,
-        "started_at": "2026-12-04T17:44:34Z",
-        "finished_at": "2026-12-04T17:44:34Z"
+        "items_seen": 4,
+        "started_at": "2026-12-05T17:46:43Z",
+        "finished_at": "2026-12-05T17:46:43Z"
       },
       {
         "id": "msrc",
@@ -27,17 +27,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 4,
-        "started_at": "2026-12-04T17:44:34Z",
-        "finished_at": "2026-12-04T17:44:35Z"
+        "started_at": "2026-12-05T17:46:43Z",
+        "finished_at": "2026-12-05T17:46:44Z"
       },
       {
         "id": "nvd",
         "label": "NVD critical CVEs",
         "role": "source",
         "status": "ok",
-        "items_seen": 2,
-        "started_at": "2026-12-04T17:44:35Z",
-        "finished_at": "2026-12-04T17:44:42Z"
+        "items_seen": 3,
+        "started_at": "2026-12-05T17:46:44Z",
+        "finished_at": "2026-12-05T17:46:51Z"
       },
       {
         "id": "github_advisory",
@@ -45,8 +45,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 30,
-        "started_at": "2026-12-04T17:44:42Z",
-        "finished_at": "2026-12-04T17:44:44Z"
+        "started_at": "2026-12-05T17:46:51Z",
+        "finished_at": "2026-12-05T17:46:52Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-04T17:44:44Z",
-        "finished_at": "2026-12-04T17:44:44Z"
+        "started_at": "2026-12-05T17:46:52Z",
+        "finished_at": "2026-12-05T17:46:53Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,56 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-04T17:44:44Z",
-        "finished_at": "2026-12-04T17:44:45Z"
+        "started_at": "2026-12-05T17:46:53Z",
+        "finished_at": "2026-12-05T17:46:53Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 30,
-        "started_at": "2026-12-04T17:44:45Z",
-        "finished_at": "2026-12-04T17:44:45Z"
+        "items_seen": 26,
+        "started_at": "2026-12-05T17:46:53Z",
+        "finished_at": "2026-12-05T17:46:53Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-npm-cve-2026-140229",
+      "slug": "2026-12-npm-cve-2026-140229",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140229.html",
+      "date": "2026-12-05",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+      "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140229",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.1. EPSS probability: 0.8%; percentile: 58%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates, especially because EPSS places it in the 58% percentile.",
+      "tags": [
+        "cve-2026-140229",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-9239-v992-p74f",
+          "url": "https://github.com/advisories/GHSA-9239-v992-p74f"
+        },
+        {
+          "title": "NVD — CVE-2026-140229",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140229"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-9239-v992-p74f"
+        }
+      ]
+    },
     {
       "id": "2026-12-composer-cve-2026-142610",
       "slug": "2026-12-composer-cve-2026-142610",
@@ -110,6 +145,426 @@
         {
           "title": "Source reference",
           "url": "https://github.com/laravel/framework/security/advisories/GHSA-c25c-x5r7-2v5m"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-144419",
+      "slug": "2026-12-go-cve-2026-144419",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-144419.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Istio: AuthorizationPolicy method rules are bypassed over HTTP/2 by changing the method case",
+      "summary": "Istio: AuthorizationPolicy method rules are bypassed over HTTP/2 by changing the method case",
+      "vendor": "Go",
+      "product": "istio.io/istio",
+      "cve": "CVE-2026-144419",
+      "operator_check": "Check whether istio.io/istio is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for istio.io/istio. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-144419",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-w44g-8m76-8gc5",
+          "url": "https://github.com/advisories/GHSA-w44g-8m76-8gc5"
+        },
+        {
+          "title": "NVD — CVE-2026-144419",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144419"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/istio/istio/security/advisories/GHSA-w44g-8m76-8gc5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-144420",
+      "slug": "2026-12-go-cve-2026-144420",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-144420.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Istio: istiod crash (DoS) when a ServiceEntry claims an IP-addressed waypoint's address",
+      "summary": "Istio: istiod crash (DoS) when a ServiceEntry claims an IP-addressed waypoint's address",
+      "vendor": "Go",
+      "product": "istio.io/istio",
+      "cve": "CVE-2026-144420",
+      "operator_check": "Check whether istio.io/istio is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for istio.io/istio. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-144420",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-7p2q-4xvg-vxc6",
+          "url": "https://github.com/advisories/GHSA-7p2q-4xvg-vxc6"
+        },
+        {
+          "title": "NVD — CVE-2026-144420",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144420"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/istio/istio/security/advisories/GHSA-7p2q-4xvg-vxc6"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-145238",
+      "slug": "2026-12-go-cve-2026-145238",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-145238.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Istio: istiod crash (DoS) via istio.io/debug XDS request with a malformed resource name",
+      "summary": "Istio: istiod crash (DoS) via istio.io/debug XDS request with a malformed resource name",
+      "vendor": "Go",
+      "product": "istio.io/istio",
+      "cve": "CVE-2026-145238",
+      "operator_check": "Check whether istio.io/istio is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for istio.io/istio. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-145238",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-635j-qv98-9275",
+          "url": "https://github.com/advisories/GHSA-635j-qv98-9275"
+        },
+        {
+          "title": "NVD — CVE-2026-145238",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145238"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/istio/istio/security/advisories/GHSA-635j-qv98-9275"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-145240",
+      "slug": "2026-12-go-cve-2026-145240",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-145240.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Istio: Sidecar TPROXY mode: mTLS/AuthorizationPolicy bypass via stale conntrack entry",
+      "summary": "Istio: Sidecar TPROXY mode: mTLS/AuthorizationPolicy bypass via stale conntrack entry",
+      "vendor": "Go",
+      "product": "istio.io/istio",
+      "cve": "CVE-2026-145240",
+      "operator_check": "Check whether istio.io/istio is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for istio.io/istio. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-145240",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-cxwg-46mx-q8hf",
+          "url": "https://github.com/advisories/GHSA-cxwg-46mx-q8hf"
+        },
+        {
+          "title": "NVD — CVE-2026-145240",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145240"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/istio/istio/security/advisories/GHSA-cxwg-46mx-q8hf"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-145364",
+      "slug": "2026-12-go-cve-2026-145364",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-145364.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Istio: Ambient mode mTLS bypass via PeerAuthentication bug",
+      "summary": "Istio: Ambient mode mTLS bypass via PeerAuthentication bug",
+      "vendor": "Go",
+      "product": "istio.io/istio",
+      "cve": "CVE-2026-145364",
+      "operator_check": "Check whether istio.io/istio is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for istio.io/istio. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-145364",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-rr2c-p22p-6r9r",
+          "url": "https://github.com/advisories/GHSA-rr2c-p22p-6r9r"
+        },
+        {
+          "title": "NVD — CVE-2026-145364",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145364"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/istio/istio/security/advisories/GHSA-rr2c-p22p-6r9r"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-145366",
+      "slug": "2026-12-go-cve-2026-145366",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-145366.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
+      "summary": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
+      "vendor": "Go",
+      "product": "istio.io/istio",
+      "cve": "CVE-2026-145366",
+      "operator_check": "Check whether istio.io/istio is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for istio.io/istio. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-145366",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-jjv7-h974-mjch",
+          "url": "https://github.com/advisories/GHSA-jjv7-h974-mjch"
+        },
+        {
+          "title": "NVD — CVE-2026-145366",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145366"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/istio/istio/security/advisories/GHSA-jjv7-h974-mjch"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-145368",
+      "slug": "2026-12-go-cve-2026-145368",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-145368.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type",
+      "summary": "Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type",
+      "vendor": "Go",
+      "product": "istio.io/istio",
+      "cve": "CVE-2026-145368",
+      "operator_check": "Check whether istio.io/istio is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for istio.io/istio. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-145368",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-r567-vfff-9c27",
+          "url": "https://github.com/advisories/GHSA-r567-vfff-9c27"
+        },
+        {
+          "title": "NVD — CVE-2026-145368",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145368"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/istio/istio/security/advisories/GHSA-r567-vfff-9c27"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-145370",
+      "slug": "2026-12-go-cve-2026-145370",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-145370.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Istio: Control-plane DoS via unbounded JWKS fetch in `RequestAuthentication`",
+      "summary": "Istio: Control-plane DoS via unbounded JWKS fetch in `RequestAuthentication`",
+      "vendor": "Go",
+      "product": "istio.io/istio",
+      "cve": "CVE-2026-145370",
+      "operator_check": "Check whether istio.io/istio is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for istio.io/istio. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-145370",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-7vw6-2xxx-fch6",
+          "url": "https://github.com/advisories/GHSA-7vw6-2xxx-fch6"
+        },
+        {
+          "title": "NVD — CVE-2026-145370",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145370"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/istio/istio/security/advisories/GHSA-7vw6-2xxx-fch6"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-145371",
+      "slug": "2026-12-go-cve-2026-145371",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-145371.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint",
+      "summary": "Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint",
+      "vendor": "Go",
+      "product": "istio.io/istio",
+      "cve": "CVE-2026-145371",
+      "operator_check": "Check whether istio.io/istio is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for istio.io/istio. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-145371",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-g435-phf9-7g5m",
+          "url": "https://github.com/advisories/GHSA-g435-phf9-7g5m"
+        },
+        {
+          "title": "NVD — CVE-2026-145371",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145371"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/istio/istio/security/advisories/GHSA-g435-phf9-7g5m"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-145372",
+      "slug": "2026-12-go-cve-2026-145372",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-145372.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled",
+      "summary": "istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled",
+      "vendor": "Go",
+      "product": "istio.io/istio",
+      "cve": "CVE-2026-145372",
+      "operator_check": "Check whether istio.io/istio is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for istio.io/istio. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-145372",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-vwc3-94w5-r373",
+          "url": "https://github.com/advisories/GHSA-vwc3-94w5-r373"
+        },
+        {
+          "title": "NVD — CVE-2026-145372",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145372"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/istio/istio/security/advisories/GHSA-vwc3-94w5-r373"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-68548",
+      "slug": "2026-12-go-cve-2026-68548",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-68548.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Algernon: Authorization bypass on case-insensitive filesystems",
+      "summary": "Algernon: Authorization bypass on case-insensitive filesystems",
+      "vendor": "Go",
+      "product": "github.com/xyproto/algernon",
+      "cve": "CVE-2026-68548",
+      "operator_check": "Check whether github.com/xyproto/algernon is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.8%; percentile: 56%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/xyproto/algernon. Prioritize it with other application dependency updates, especially because EPSS places it in the 56% percentile.",
+      "tags": [
+        "cve-2026-68548",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-vm84-8c4p-64hx",
+          "url": "https://github.com/advisories/GHSA-vm84-8c4p-64hx"
+        },
+        {
+          "title": "NVD — CVE-2026-68548",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68548"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/xyproto/algernon/security/advisories/GHSA-vm84-8c4p-64hx"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-137197",
+      "slug": "2026-12-npm-cve-2026-137197",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-137197.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+      "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+      "vendor": "npm",
+      "product": "cross-spawn",
+      "cve": "CVE-2026-137197",
+      "operator_check": "Check whether cross-spawn is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.8%; percentile: 59%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for cross-spawn. Prioritize it with other application dependency updates, especially because EPSS places it in the 59% percentile.",
+      "tags": [
+        "cve-2026-137197",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-w3gc-668g-rf8f",
+          "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f"
+        },
+        {
+          "title": "NVD — CVE-2026-137197",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137197"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/moxystudio/node-cross-spawn/security/advisories/GHSA-w3gc-668g-rf8f"
         }
       ]
     },
@@ -180,6 +635,418 @@
         {
           "title": "Source reference",
           "url": "https://github.com/Automattic/mongoose/security/advisories/GHSA-xfcm-rmv3-crmq"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-144302",
+      "slug": "2026-12-npm-cve-2026-144302",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-144302.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close...",
+      "summary": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
+      "vendor": "npm",
+      "product": "websocket-driver",
+      "cve": "CVE-2026-144302",
+      "operator_check": "Check whether websocket-driver is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.9%; percentile: 62%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for websocket-driver. Prioritize it with other application dependency updates, especially because EPSS places it in the 62% percentile.",
+      "tags": [
+        "cve-2026-144302",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-pgmr-8h6h-x8vv",
+          "url": "https://github.com/advisories/GHSA-pgmr-8h6h-x8vv"
+        },
+        {
+          "title": "NVD — CVE-2026-144302",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144302"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/faye/websocket-driver-node/security/advisories/GHSA-pgmr-8h6h-x8vv"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-144303",
+      "slug": "2026-12-npm-cve-2026-144303",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-144303.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
+      "summary": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
+      "vendor": "npm",
+      "product": "websocket-driver",
+      "cve": "CVE-2026-144303",
+      "operator_check": "Check whether websocket-driver is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.9%; percentile: 62%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for websocket-driver. Prioritize it with other application dependency updates, especially because EPSS places it in the 62% percentile.",
+      "tags": [
+        "cve-2026-144303",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-mxfr-rg9v-vp3c",
+          "url": "https://github.com/advisories/GHSA-mxfr-rg9v-vp3c"
+        },
+        {
+          "title": "NVD — CVE-2026-144303",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144303"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/faye/websocket-driver-node/security/advisories/GHSA-mxfr-rg9v-vp3c"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-144306",
+      "slug": "2026-12-npm-cve-2026-144306",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-144306.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Socket.IO: Engine.IO DoS via memory exhaustion",
+      "summary": "Socket.IO: Engine.IO DoS via memory exhaustion",
+      "vendor": "npm",
+      "product": "engine.io",
+      "cve": "CVE-2026-144306",
+      "operator_check": "Check whether engine.io is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.8%; percentile: 58%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for engine.io. Prioritize it with other application dependency updates, especially because EPSS places it in the 58% percentile.",
+      "tags": [
+        "cve-2026-144306",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-c8pq-854x-25q2",
+          "url": "https://github.com/advisories/GHSA-c8pq-854x-25q2"
+        },
+        {
+          "title": "NVD — CVE-2026-144306",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144306"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/socketio/socket.io/security/advisories/GHSA-c8pq-854x-25q2"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-144408",
+      "slug": "2026-12-npm-cve-2026-144408",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-144408.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values",
+      "summary": "Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values",
+      "vendor": "npm",
+      "product": "vue-i18n",
+      "cve": "CVE-2026-144408",
+      "operator_check": "Check whether vue-i18n is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.5%; percentile: 44%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for vue-i18n. Prioritize it with other application dependency updates, especially because EPSS places it in the 44% percentile.",
+      "tags": [
+        "cve-2026-144408",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-9qc3-h48f-7h96",
+          "url": "https://github.com/advisories/GHSA-9qc3-h48f-7h96"
+        },
+        {
+          "title": "NVD — CVE-2026-144408",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144408"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/intlify/vue-i18n/security/advisories/GHSA-9qc3-h48f-7h96"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-144409",
+      "slug": "2026-12-npm-cve-2026-144409",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-144409.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Vue I18n: Prototype Pollution via the `locale` argument of `mergeLocaleMessage`, `mergeDateTimeFormat` and `mergeNumb...",
+      "summary": "Vue I18n: Prototype Pollution via the `locale` argument of `mergeLocaleMessage`, `mergeDateTimeFormat` and `mergeNumberFormat`",
+      "vendor": "npm",
+      "product": "vue-i18n",
+      "cve": "CVE-2026-144409",
+      "operator_check": "Check whether vue-i18n is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 51%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for vue-i18n. Prioritize it with other application dependency updates, especially because EPSS places it in the 51% percentile.",
+      "tags": [
+        "cve-2026-144409",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-mp7h-j8pr-w35w",
+          "url": "https://github.com/advisories/GHSA-mp7h-j8pr-w35w"
+        },
+        {
+          "title": "NVD — CVE-2026-144409",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144409"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/intlify/vue-i18n/security/advisories/GHSA-mp7h-j8pr-w35w"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-ping-identity-cve-2026-80325",
+      "slug": "2026-12-ping-identity-cve-2026-80325",
+      "url": "https://www.patchbrief.org/items/2026-12-ping-identity-cve-2026-80325.html",
+      "date": "2026-12-04",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "cve": "CVE-2026-80325",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-80325 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-07. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-80325",
+        "kev",
+        "ping-identity",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-80325",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-ping-identity-cve-2026-80326",
+      "slug": "2026-12-ping-identity-cve-2026-80326",
+      "url": "https://www.patchbrief.org/items/2026-12-ping-identity-cve-2026-80326.html",
+      "date": "2026-12-04",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "cve": "CVE-2026-80326",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-80326 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-07. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-80326",
+        "kev",
+        "ping-identity",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-80326",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-141547",
+      "slug": "2026-12-pypi-cve-2026-141547",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-141547.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "PDM: A project pdm.toml can still set cache_dir, which brings back project-controlled plugin code at pdm startup",
+      "summary": "PDM: A project pdm.toml can still set cache_dir, which brings back project-controlled plugin code at pdm startup",
+      "vendor": "PyPI",
+      "product": "pdm",
+      "cve": "CVE-2026-141547",
+      "operator_check": "Check whether pdm is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.5%; percentile: 42%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for pdm. Prioritize it with other application dependency updates, especially because EPSS places it in the 42% percentile.",
+      "tags": [
+        "cve-2026-141547",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-fv38-chg5-6pg2",
+          "url": "https://github.com/advisories/GHSA-fv38-chg5-6pg2"
+        },
+        {
+          "title": "NVD — CVE-2026-141547",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141547"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/pdm-project/pdm/security/advisories/GHSA-fv38-chg5-6pg2"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-rubygems-cve-2026-144293",
+      "slug": "2026-12-rubygems-cve-2026-144293",
+      "url": "https://www.patchbrief.org/items/2026-12-rubygems-cve-2026-144293.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "websocket-driver: Excessive memory use caused by draft-75/76 buffering",
+      "summary": "websocket-driver: Excessive memory use caused by draft-75/76 buffering",
+      "vendor": "RubyGems",
+      "product": "websocket-driver",
+      "cve": "CVE-2026-144293",
+      "operator_check": "Check whether websocket-driver is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.7%; percentile: 56%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for websocket-driver. Prioritize it with other application dependency updates, especially because EPSS places it in the 56% percentile.",
+      "tags": [
+        "cve-2026-144293",
+        "vendor-advisory",
+        "rubygems",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-q3c8-h5pg-2836",
+          "url": "https://github.com/advisories/GHSA-q3c8-h5pg-2836"
+        },
+        {
+          "title": "NVD — CVE-2026-144293",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144293"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/faye/websocket-driver-ruby/security/advisories/GHSA-q3c8-h5pg-2836"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-rubygems-cve-2026-144294",
+      "slug": "2026-12-rubygems-cve-2026-144294",
+      "url": "https://www.patchbrief.org/items/2026-12-rubygems-cve-2026-144294.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close...",
+      "summary": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
+      "vendor": "RubyGems",
+      "product": "websocket-driver",
+      "cve": "CVE-2026-144294",
+      "operator_check": "Check whether websocket-driver is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.9%; percentile: 62%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for websocket-driver. Prioritize it with other application dependency updates, especially because EPSS places it in the 62% percentile.",
+      "tags": [
+        "cve-2026-144294",
+        "vendor-advisory",
+        "rubygems",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-xr87-hm5c-qpwp",
+          "url": "https://github.com/advisories/GHSA-xr87-hm5c-qpwp"
+        },
+        {
+          "title": "NVD — CVE-2026-144294",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144294"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/faye/websocket-driver-ruby/security/advisories/GHSA-xr87-hm5c-qpwp"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-rust-cve-2026-144412",
+      "slug": "2026-12-rust-cve-2026-144412",
+      "url": "https://www.patchbrief.org/items/2026-12-rust-cve-2026-144412.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "GotaTun: Oversized UDP datagram can stop default Windows Device reception",
+      "summary": "GotaTun: Oversized UDP datagram can stop default Windows Device reception",
+      "vendor": "Rust",
+      "product": "gotatun",
+      "cve": "CVE-2026-144412",
+      "operator_check": "Check whether gotatun is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for gotatun. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-144412",
+        "vendor-advisory",
+        "rust",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-fc57-wfhg-7c2w",
+          "url": "https://github.com/advisories/GHSA-fc57-wfhg-7c2w"
+        },
+        {
+          "title": "NVD — CVE-2026-144412",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144412"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/mullvad/gotatun/security/advisories/GHSA-fc57-wfhg-7c2w"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-rust-cve-2026-68538",
+      "slug": "2026-12-rust-cve-2026-68538",
+      "url": "https://www.patchbrief.org/items/2026-12-rust-cve-2026-68538.html",
+      "date": "2026-12-04",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Fulgur is vulnerable to denial of service via unbounded CSS counters() expansion",
+      "summary": "Fulgur is vulnerable to denial of service via unbounded CSS counters() expansion",
+      "vendor": "Rust",
+      "product": "fulgur",
+      "cve": "CVE-2026-68538",
+      "operator_check": "Check whether fulgur is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 52%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for fulgur. Prioritize it with other application dependency updates, especially because EPSS places it in the 52% percentile.",
+      "tags": [
+        "cve-2026-68538",
+        "vendor-advisory",
+        "rust",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-395p-pj7r-jm42",
+          "url": "https://github.com/advisories/GHSA-395p-pj7r-jm42"
+        },
+        {
+          "title": "NVD — CVE-2026-68538",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68538"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/fulgur-rs/fulgur/security/advisories/GHSA-395p-pj7r-jm42"
         }
       ]
     },
