@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-06T17:41:02Z",
-  "total_items": 2790,
+  "generated": "2026-12-07T22:32:36Z",
+  "total_items": 2796,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-06T17:41:02Z",
+    "generated": "2026-12-07T22:32:36Z",
     "source_count": 7,
     "sources": [
       {
@@ -18,26 +18,26 @@
         "role": "source",
         "status": "ok",
         "items_seen": 4,
-        "started_at": "2026-12-06T17:40:46Z",
-        "finished_at": "2026-12-06T17:40:46Z"
+        "started_at": "2026-12-07T22:32:02Z",
+        "finished_at": "2026-12-07T22:32:02Z"
       },
       {
         "id": "msrc",
         "label": "Microsoft Security Update Guide",
         "role": "source",
         "status": "ok",
-        "items_seen": 4,
-        "started_at": "2026-12-06T17:40:46Z",
-        "finished_at": "2026-12-06T17:40:48Z"
+        "items_seen": 0,
+        "started_at": "2026-12-07T22:32:02Z",
+        "finished_at": "2026-12-07T22:32:03Z"
       },
       {
         "id": "nvd",
         "label": "NVD critical CVEs",
         "role": "source",
         "status": "ok",
-        "items_seen": 2,
-        "started_at": "2026-12-06T17:40:48Z",
-        "finished_at": "2026-12-06T17:40:55Z"
+        "items_seen": 0,
+        "started_at": "2026-12-07T22:32:03Z",
+        "finished_at": "2026-12-07T22:32:30Z"
       },
       {
         "id": "github_advisory",
@@ -45,8 +45,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 30,
-        "started_at": "2026-12-06T17:40:55Z",
-        "finished_at": "2026-12-06T17:40:55Z"
+        "started_at": "2026-12-07T22:32:30Z",
+        "finished_at": "2026-12-07T22:32:31Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-06T17:40:55Z",
-        "finished_at": "2026-12-06T17:40:56Z"
+        "started_at": "2026-12-07T22:32:31Z",
+        "finished_at": "2026-12-07T22:32:31Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,227 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-06T17:40:56Z",
-        "finished_at": "2026-12-06T17:40:56Z"
+        "started_at": "2026-12-07T22:32:31Z",
+        "finished_at": "2026-12-07T22:32:32Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 26,
-        "started_at": "2026-12-06T17:40:56Z",
-        "finished_at": "2026-12-06T17:40:57Z"
+        "items_seen": 30,
+        "started_at": "2026-12-07T22:32:32Z",
+        "finished_at": "2026-12-07T22:32:32Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-go-cve-2026-104088",
+      "slug": "2026-12-go-cve-2026-104088",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-104088.html",
+      "date": "2026-12-07",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
+      "summary": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
+      "vendor": "Go",
+      "product": "github.com/openbao/openbao",
+      "cve": "CVE-2026-104088",
+      "operator_check": "Check whether github.com/openbao/openbao is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 9.2.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/openbao/openbao. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-104088",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-rh46-vc3j-w2w3",
+          "url": "https://github.com/advisories/GHSA-rh46-vc3j-w2w3"
+        },
+        {
+          "title": "NVD — CVE-2026-104088",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104088"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/openbao/openbao/security/advisories/GHSA-rh46-vc3j-w2w3"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-145693",
+      "slug": "2026-12-microsoft-cve-2026-145693",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-145693.html",
+      "date": "2026-12-07",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerab...",
+      "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+      "vendor": "Microsoft",
+      "product": "Exchange Server",
+      "cve": "CVE-2026-145693",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-145693 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-10. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-145693",
+        "kev",
+        "microsoft",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-145693",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140118",
+      "slug": "2026-12-npm-cve-2026-140118",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140118.html",
+      "date": "2026-12-07",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+      "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140118",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.1. EPSS probability: 0.5%; percentile: 46%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates, especially because EPSS places it in the 46% percentile.",
+      "tags": [
+        "cve-2026-140118",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-343g-5v7x-x325",
+          "url": "https://github.com/advisories/GHSA-343g-5v7x-x325"
+        },
+        {
+          "title": "NVD — CVE-2026-140118",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140118"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-343g-5v7x-x325"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-140119",
+      "slug": "2026-12-npm-cve-2026-140119",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-140119.html",
+      "date": "2026-12-07",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+      "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+      "vendor": "npm",
+      "product": "tar",
+      "cve": "CVE-2026-140119",
+      "operator_check": "Check whether tar is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.1. EPSS probability: 0.8%; percentile: 57%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tar. Prioritize it with other application dependency updates, especially because EPSS places it in the 57% percentile.",
+      "tags": [
+        "cve-2026-140119",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-5qxq-cgm8-6j7r",
+          "url": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r"
+        },
+        {
+          "title": "NVD — CVE-2026-140119",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140119"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-5qxq-cgm8-6j7r"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-59972",
+      "slug": "2026-12-npm-cve-2026-59972",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-59972.html",
+      "date": "2026-12-07",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
+      "summary": "unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
+      "vendor": "npm",
+      "product": "unzipper",
+      "cve": "CVE-2026-59972",
+      "operator_check": "Check whether unzipper is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for unzipper. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-59972",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-2756-j7rr-9464",
+          "url": "https://github.com/advisories/GHSA-2756-j7rr-9464"
+        },
+        {
+          "title": "NVD — CVE-2026-59972",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59972"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/ZJONSSON/node-unzipper/security/advisories/GHSA-2756-j7rr-9464"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-115875",
+      "slug": "2026-12-pypi-cve-2026-115875",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-115875.html",
+      "date": "2026-12-07",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+      "summary": "EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+      "vendor": "PyPI",
+      "product": "everos",
+      "cve": "CVE-2026-115875",
+      "operator_check": "Check whether everos is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for everos. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-115875",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-grm3-hcqf-hm28",
+          "url": "https://github.com/advisories/GHSA-grm3-hcqf-hm28"
+        },
+        {
+          "title": "NVD — CVE-2026-115875",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115875"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/EverMind-AI/EverOS/security/advisories/GHSA-grm3-hcqf-hm28"
+        }
+      ]
+    },
     {
       "id": "2026-12-npm-cve-2026-140229",
       "slug": "2026-12-npm-cve-2026-140229",
