@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-07T23:31:37Z",
-  "total_items": 2796,
+  "generated": "2026-12-08T21:11:08Z",
+  "total_items": 2838,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-07T23:31:37Z",
+    "generated": "2026-12-08T21:11:08Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,45 +17,45 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 4,
-        "started_at": "2026-12-07T22:32:02Z",
-        "finished_at": "2026-12-07T22:32:02Z"
+        "items_seen": 1,
+        "started_at": "2026-12-08T21:10:47Z",
+        "finished_at": "2026-12-08T21:10:47Z"
       },
       {
         "id": "msrc",
         "label": "Microsoft Security Update Guide",
         "role": "source",
         "status": "ok",
-        "items_seen": 0,
-        "started_at": "2026-12-07T22:32:02Z",
-        "finished_at": "2026-12-07T22:32:03Z"
+        "items_seen": 25,
+        "started_at": "2026-12-08T21:10:47Z",
+        "finished_at": "2026-12-08T21:10:53Z"
       },
       {
         "id": "nvd",
         "label": "NVD critical CVEs",
         "role": "source",
         "status": "ok",
-        "items_seen": 0,
-        "started_at": "2026-12-07T22:32:03Z",
-        "finished_at": "2026-12-07T22:32:30Z"
+        "items_seen": 1,
+        "started_at": "2026-12-08T21:10:53Z",
+        "finished_at": "2026-12-08T21:11:01Z"
       },
       {
         "id": "github_advisory",
         "label": "GitHub Security Advisories",
         "role": "source",
         "status": "ok",
-        "items_seen": 30,
-        "started_at": "2026-12-07T22:32:30Z",
-        "finished_at": "2026-12-07T22:32:31Z"
+        "items_seen": 22,
+        "started_at": "2026-12-08T21:11:01Z",
+        "finished_at": "2026-12-08T21:11:02Z"
       },
       {
         "id": "cert_vu",
         "label": "CERT/CC Vulnerability Notes",
         "role": "source",
         "status": "ok",
-        "items_seen": 0,
-        "started_at": "2026-12-07T22:32:31Z",
-        "finished_at": "2026-12-07T22:32:31Z"
+        "items_seen": 1,
+        "started_at": "2026-12-08T21:11:02Z",
+        "finished_at": "2026-12-08T21:11:02Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,1195 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-07T22:32:31Z",
-        "finished_at": "2026-12-07T22:32:32Z"
+        "started_at": "2026-12-08T21:11:02Z",
+        "finished_at": "2026-12-08T21:11:03Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 30,
-        "started_at": "2026-12-07T22:32:32Z",
-        "finished_at": "2026-12-07T22:32:32Z"
+        "items_seen": 20,
+        "started_at": "2026-12-08T21:11:03Z",
+        "finished_at": "2026-12-08T21:11:03Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-diamond-cve-2026-76636",
+      "slug": "2026-12-diamond-cve-2026-76636",
+      "url": "https://www.patchbrief.org/items/2026-12-diamond-cve-2026-76636.html",
+      "date": "2026-12-08",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "Diamond Key International Omega 5000 — CVE-2026-76636 (Critical)",
+      "summary": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an authentication bypass vulnerability in the API getConnection() function that allows unauthenticated remote attackers to perform any application action by sending requests without a User-Agent header. The token and session check is skipped when the User-Agent header is absent, allowing attackers to read site configuration, create administrator accounts and roles, and alter fuel loading gantry parameters and safety interlocks.",
+      "vendor": "Diamond",
+      "product": "Key International Omega 5000",
+      "cve": "CVE-2026-76636",
+      "operator_check": "Review CVE-2026-76636 in your asset inventory. Apply patches per vendor guidance and verify Key International Omega 5000 is not exposed. CVSS score: 9.8.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.8) in Diamond Key International Omega 5000. Patch or mitigate promptly.",
+      "tags": [
+        "cve-2026-76636",
+        "vendor-advisory",
+        "diamond",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-76636",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76636"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://signal11.io/advisories/dki-omega-5000-authentication-bypass/"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://www.vulncheck.com/advisories/dki-omega-5000-authentication-bypass-via-missing-user-agent-header"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-104193",
+      "slug": "2026-12-go-cve-2026-104193",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-104193.html",
+      "date": "2026-12-08",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Terragrunt: CAS Git source `ref` values can execute local commands through `git fetch`",
+      "summary": "Terragrunt: CAS Git source `ref` values can execute local commands through `git fetch`",
+      "vendor": "Go",
+      "product": "github.com/gruntwork-io/terragrunt",
+      "cve": "CVE-2026-104193",
+      "operator_check": "Check whether github.com/gruntwork-io/terragrunt is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.7. EPSS probability: 0.7%; percentile: 55%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/gruntwork-io/terragrunt. Prioritize it with other application dependency updates, especially because EPSS places it in the 55% percentile.",
+      "tags": [
+        "cve-2026-104193",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-mgh6-c957-m897",
+          "url": "https://github.com/advisories/GHSA-mgh6-c957-m897"
+        },
+        {
+          "title": "NVD — CVE-2026-104193",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104193"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/gruntwork-io/terragrunt/security/advisories/GHSA-mgh6-c957-m897"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-115582",
+      "slug": "2026-12-go-cve-2026-115582",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-115582.html",
+      "date": "2026-12-08",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "imgproxy source-address guard permits CGNAT addresses",
+      "summary": "imgproxy source-address guard permits CGNAT addresses",
+      "vendor": "Go",
+      "product": "github.com/imgproxy/imgproxy",
+      "cve": "CVE-2026-115582",
+      "operator_check": "Check whether github.com/imgproxy/imgproxy is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.7%; percentile: 53%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/imgproxy/imgproxy. Prioritize it with other application dependency updates, especially because EPSS places it in the 53% percentile.",
+      "tags": [
+        "cve-2026-115582",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-8w7m-q6hg-mfqm",
+          "url": "https://github.com/advisories/GHSA-8w7m-q6hg-mfqm"
+        },
+        {
+          "title": "NVD — CVE-2026-115582",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115582"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/imgproxy/imgproxy/security/advisories/GHSA-8w7m-q6hg-mfqm"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-82401",
+      "slug": "2026-12-go-cve-2026-82401",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-82401.html",
+      "date": "2026-12-08",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
+      "summary": "Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
+      "vendor": "Go",
+      "product": "gogs.io/gogs",
+      "cve": "CVE-2026-82401",
+      "operator_check": "Check whether gogs.io/gogs is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.8%; percentile: 58%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for gogs.io/gogs. Prioritize it with other application dependency updates, especially because EPSS places it in the 58% percentile.",
+      "tags": [
+        "cve-2026-82401",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-2grc-qr7q-6m36",
+          "url": "https://github.com/advisories/GHSA-2grc-qr7q-6m36"
+        },
+        {
+          "title": "NVD — CVE-2026-82401",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82401"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/gogs/gogs/security/advisories/GHSA-2grc-qr7q-6m36"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-heap-based-vu-691395",
+      "slug": "2026-12-heap-based-vu-691395",
+      "url": "https://www.patchbrief.org/items/2026-12-heap-based-vu-691395.html",
+      "date": "2026-12-08",
+      "type": "Coordinated disclosure",
+      "signal": "Patch review",
+      "title": "VU#691395: Heap-based buffer overflow in orjson can lead to out-of-bounds write",
+      "summary": "Overview Heap-based buffer overflow vulnerabilities have been identified in multiple versions and releases of the orjson package. An attacker with the ability to influence data structures or values passed to orjson.dumps() can exploit these vulnerabilities by providing specially crafted nested arrays or NumPy float64 arrays to the affected versions of orjson. Successful exploitation could allow the attacker to cause denial-of-service through memory corruption and in some cases achieve code execution. Description orjson is a performance-focused Python library for serializing Python objects as RFC-compliant JSON. It is distributed through PyPI and can be integrated into Python applications as a drop-in replacement for the standard library’s json module or used directly for JSON serialization. Heap Out-of-Bounds Write Vulnerabilities : Two... Related CVEs: CVE-2026-120505, CVE-2026-120506.",
+      "vendor": "Heap-based",
+      "product": "buffer overflow vulnerabilities have been identified in multiple",
+      "cve": null,
+      "operator_check": "Review the CERT/CC Vulnerability Note and compare the affected vendor and product list against your inventory. Apply vendor fixes or compensating controls for buffer overflow vulnerabilities have been identified in multiple where available.",
+      "why_it_matters": "CERT/CC notes often cover coordinated disclosures, multi-vendor exposure, infrastructure risk, or cases where remediation guidance is still developing.",
+      "tags": [
+        "vu-691395",
+        "coordinated-disclosure",
+        "heap-based",
+        "cert-vu"
+      ],
+      "sources": [
+        {
+          "title": "CERT/CC Vulnerability Note VU#691395",
+          "url": "https://kb.cert.org/vuls/id/691395"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-109470",
+      "slug": "2026-12-microsoft-cve-2026-109470",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-109470.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "Critical vendor advisory",
+      "title": "Remote Desktop Client Remote Code Execution Vulnerability",
+      "summary": "Trust boundary violation in Remote Desktop Client allows an unauthorized attacker to execute code over a network. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Remote Desktop Client",
+      "cve": "CVE-2026-109470",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-109470. Confirm whether Remote Desktop Client is deployed, then apply the current security update or documented mitigation. CVSS score: 9.6.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-109470",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-109470"
+        },
+        {
+          "title": "NVD — CVE-2026-109470",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109470"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://apps.microsoft.com/detail/9N1F85V9T8BN"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-116709",
+      "slug": "2026-12-microsoft-cve-2026-116709",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-116709.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Hyper-V",
+      "cve": "CVE-2026-116709",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-116709. Confirm whether Windows Hyper-V is deployed, then apply the current security update or documented mitigation. CVSS score: 7.5.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-116709",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-116709"
+        },
+        {
+          "title": "NVD — CVE-2026-116709",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116709"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134640"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-116711",
+      "slug": "2026-12-microsoft-cve-2026-116711",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-116711.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Hyper-V",
+      "cve": "CVE-2026-116711",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-116711. Confirm whether Windows Hyper-V is deployed, then apply the current security update or documented mitigation. CVSS score: 8.2.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-116711",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-116711"
+        },
+        {
+          "title": "NVD — CVE-2026-116711",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116711"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134786"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-116713",
+      "slug": "2026-12-microsoft-cve-2026-116713",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-116713.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+      "summary": "Null pointer dereference in Windows Hyper-V allows an authorized attacker to elevate privileges locally. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Hyper-V",
+      "cve": "CVE-2026-116713",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-116713. Confirm whether Windows Hyper-V is deployed, then apply the current security update or documented mitigation. CVSS score: 7.2.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-116713",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-116713"
+        },
+        {
+          "title": "NVD — CVE-2026-116713",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116713"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134786"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-118121",
+      "slug": "2026-12-microsoft-cve-2026-118121",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-118121.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Hyper-V",
+      "cve": "CVE-2026-118121",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-118121. Confirm whether Windows Hyper-V is deployed, then apply the current security update or documented mitigation. CVSS score: 7.5.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-118121",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118121"
+        },
+        {
+          "title": "NVD — CVE-2026-118121",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118121"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134786"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-118155",
+      "slug": "2026-12-microsoft-cve-2026-118155",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-118155.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Microsoft Exchange Server Elevation of Privilege Vulnerability",
+      "summary": "Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Microsoft Exchange Server",
+      "cve": "CVE-2026-118155",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-118155. Confirm whether Microsoft Exchange Server is deployed, then apply the current security update or documented mitigation. CVSS score: 8.8.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-118155",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118155"
+        },
+        {
+          "title": "NVD — CVE-2026-118155",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118155"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://www.microsoft.com/download/details.aspx?familyid=14a7556c-526f-432a-aba1-6defc3f0b63f"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-118158",
+      "slug": "2026-12-microsoft-cve-2026-118158",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-118158.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "Critical vendor advisory",
+      "title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+      "summary": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Microsoft Exchange Server",
+      "cve": "CVE-2026-118158",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-118158. Confirm whether Microsoft Exchange Server is deployed, then apply the current security update or documented mitigation. CVSS score: 9.8.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-118158",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118158"
+        },
+        {
+          "title": "NVD — CVE-2026-118158",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118158"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://www.microsoft.com/download/details.aspx?familyid=14a7556c-526f-432a-aba1-6defc3f0b63f"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-118281",
+      "slug": "2026-12-microsoft-cve-2026-118281",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-118281.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+      "summary": "Improper handling of length parameter inconsistency in Windows Hyper-V allows an authorized attacker to elevate privileges locally. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Hyper-V",
+      "cve": "CVE-2026-118281",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-118281. Confirm whether Windows Hyper-V is deployed, then apply the current security update or documented mitigation. CVSS score: 8.2.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-118281",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118281"
+        },
+        {
+          "title": "NVD — CVE-2026-118281",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118281"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134786"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-118284",
+      "slug": "2026-12-microsoft-cve-2026-118284",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-118284.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Hyper-V",
+      "cve": "CVE-2026-118284",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-118284. Confirm whether Windows Hyper-V is deployed, then apply the current security update or documented mitigation. CVSS score: 7.5.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-118284",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118284"
+        },
+        {
+          "title": "NVD — CVE-2026-118284",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118284"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134786"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-119973",
+      "slug": "2026-12-microsoft-cve-2026-119973",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-119973.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Hyper-V",
+      "cve": "CVE-2026-119973",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-119973. Confirm whether Windows Hyper-V is deployed, then apply the current security update or documented mitigation. CVSS score: 8.2.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-119973",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-119973"
+        },
+        {
+          "title": "NVD — CVE-2026-119973",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119973"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134786"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-122199",
+      "slug": "2026-12-microsoft-cve-2026-122199",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-122199.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability",
+      "summary": "Remote Code Execution in Windows Routing and Remote Access Service (RRAS) allows attacker to gain an unauthorized access to victim's machine Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Routing and Remote Access Service (RRAS)",
+      "cve": "CVE-2026-122199",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-122199. Confirm whether Windows Routing and Remote Access Service (RRAS) is deployed, then apply the current security update or documented mitigation. CVSS score: 8.1.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-122199",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122199"
+        },
+        {
+          "title": "NVD — CVE-2026-122199",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122199"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134786"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-122200",
+      "slug": "2026-12-microsoft-cve-2026-122200",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-122200.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+      "summary": "Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to execute code locally. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Hyper-V",
+      "cve": "CVE-2026-122200",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-122200. Confirm whether Windows Hyper-V is deployed, then apply the current security update or documented mitigation. CVSS score: 7.5.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-122200",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122200"
+        },
+        {
+          "title": "NVD — CVE-2026-122200",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122200"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134786"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-122201",
+      "slug": "2026-12-microsoft-cve-2026-122201",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-122201.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Hyper-V",
+      "cve": "CVE-2026-122201",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-122201. Confirm whether Windows Hyper-V is deployed, then apply the current security update or documented mitigation. CVSS score: 7.8.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-122201",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122201"
+        },
+        {
+          "title": "NVD — CVE-2026-122201",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122201"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134640"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-122202",
+      "slug": "2026-12-microsoft-cve-2026-122202",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-122202.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows Local Security Authority (LSA) Remote Code Execution Vulnerability",
+      "summary": "Use after free in Windows Local Security Authority (LSA) allows an authorized attacker to execute code over a network. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Local Security Authority (LSA)",
+      "cve": "CVE-2026-122202",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-122202. Confirm whether Windows Local Security Authority (LSA) is deployed, then apply the current security update or documented mitigation. CVSS score: 7.5.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-122202",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122202"
+        },
+        {
+          "title": "NVD — CVE-2026-122202",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122202"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134786"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-122203",
+      "slug": "2026-12-microsoft-cve-2026-122203",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-122203.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Hyper-V",
+      "cve": "CVE-2026-122203",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-122203. Confirm whether Windows Hyper-V is deployed, then apply the current security update or documented mitigation. CVSS score: 7.5.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-122203",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122203"
+        },
+        {
+          "title": "NVD — CVE-2026-122203",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122203"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134786"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-122205",
+      "slug": "2026-12-microsoft-cve-2026-122205",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-122205.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Microsoft Windows Codecs Library Remote Code Execution Vulnerability",
+      "summary": "Heap-based buffer overflow in Microsoft Windows Codecs Library allows an unauthorized attacker to execute code over a network. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Microsoft Windows Codecs Library",
+      "cve": "CVE-2026-122205",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-122205. Confirm whether Microsoft Windows Codecs Library is deployed, then apply the current security update or documented mitigation. CVSS score: 8.8.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-122205",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122205"
+        },
+        {
+          "title": "NVD — CVE-2026-122205",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122205"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134786"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-122206",
+      "slug": "2026-12-microsoft-cve-2026-122206",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-122206.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows DNS Remote Code Execution Vulnerability",
+      "summary": "Use after free in Windows DNS allows an unauthorized attacker to execute code over a network. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows DNS",
+      "cve": "CVE-2026-122206",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-122206. Confirm whether Windows DNS is deployed, then apply the current security update or documented mitigation. CVSS score: 8.1.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-122206",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122206"
+        },
+        {
+          "title": "NVD — CVE-2026-122206",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122206"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134786"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-122208",
+      "slug": "2026-12-microsoft-cve-2026-122208",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-122208.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+      "summary": "Heap-based buffer overflow in Windows Remote Desktop allows an unauthorized attacker to execute code over a network. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Remote Desktop",
+      "cve": "CVE-2026-122208",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-122208. Confirm whether Windows Remote Desktop is deployed, then apply the current security update or documented mitigation. CVSS score: 8.8.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-122208",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122208"
+        },
+        {
+          "title": "NVD — CVE-2026-122208",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122208"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://apps.microsoft.com/detail/9N1F85V9T8BN"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-122209",
+      "slug": "2026-12-microsoft-cve-2026-122209",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-122209.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+      "summary": "Release of invalid pointer or reference in Windows Hyper-V allows an authorized attacker to execute code locally. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Hyper-V",
+      "cve": "CVE-2026-122209",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-122209. Confirm whether Windows Hyper-V is deployed, then apply the current security update or documented mitigation. CVSS score: 7.5.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-122209",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122209"
+        },
+        {
+          "title": "NVD — CVE-2026-122209",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122209"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134640"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-122212",
+      "slug": "2026-12-microsoft-cve-2026-122212",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-122212.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Hyper-V",
+      "cve": "CVE-2026-122212",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-122212. Confirm whether Windows Hyper-V is deployed, then apply the current security update or documented mitigation. CVSS score: 7.5.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-122212",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122212"
+        },
+        {
+          "title": "NVD — CVE-2026-122212",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122212"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134640"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-122213",
+      "slug": "2026-12-microsoft-cve-2026-122213",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-122213.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+      "summary": "Use after free in Windows Remote Desktop allows an unauthorized attacker to execute code over a network. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Remote Desktop",
+      "cve": "CVE-2026-122213",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-122213. Confirm whether Windows Remote Desktop is deployed, then apply the current security update or documented mitigation. CVSS score: 7.5.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-122213",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122213"
+        },
+        {
+          "title": "NVD — CVE-2026-122213",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122213"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://apps.microsoft.com/detail/9N1F85V9T8BN"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-122214",
+      "slug": "2026-12-microsoft-cve-2026-122214",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-122214.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+      "summary": "Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to execute code locally. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Hyper-V",
+      "cve": "CVE-2026-122214",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-122214. Confirm whether Windows Hyper-V is deployed, then apply the current security update or documented mitigation. CVSS score: 7.5.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-122214",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122214"
+        },
+        {
+          "title": "NVD — CVE-2026-122214",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122214"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134786"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-122215",
+      "slug": "2026-12-microsoft-cve-2026-122215",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-122215.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows Cryptographic Services Remote Code Execution Vulnerability",
+      "summary": "Double free in Windows Cryptographic Services allows an authorized attacker to execute code locally. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Cryptographic Services",
+      "cve": "CVE-2026-122215",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-122215. Confirm whether Windows Cryptographic Services is deployed, then apply the current security update or documented mitigation. CVSS score: 8.2.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-122215",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122215"
+        },
+        {
+          "title": "NVD — CVE-2026-122215",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122215"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134786"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-122216",
+      "slug": "2026-12-microsoft-cve-2026-122216",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-122216.html",
+      "date": "2026-12-08",
+      "type": "Patch Tuesday",
+      "signal": "High-risk advisory",
+      "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+      "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to elevate privileges locally. Published in December 2026 Security Updates. MSRC exploitability: Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely.",
+      "vendor": "Microsoft",
+      "product": "Windows Hyper-V",
+      "cve": "CVE-2026-122216",
+      "operator_check": "Review the Microsoft Security Update Guide entry for CVE-2026-122216. Confirm whether Windows Hyper-V is deployed, then apply the current security update or documented mitigation. CVSS score: 7.5.",
+      "why_it_matters": "Microsoft published this item through its Security Update Guide, making it part of Patch Tuesday triage for affected Windows, cloud, or application estates.",
+      "tags": [
+        "cve-2026-122216",
+        "patch-tuesday",
+        "microsoft",
+        "msrc"
+      ],
+      "sources": [
+        {
+          "title": "MSRC 2026-Dec Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-122216"
+        },
+        {
+          "title": "NVD — CVE-2026-122216",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122216"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5135566"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-108391",
+      "slug": "2026-12-npm-cve-2026-108391",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-108391.html",
+      "date": "2026-12-08",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Mobile Next: HTTP server mode is reachable from the network without authentication",
+      "summary": "Mobile Next: HTTP server mode is reachable from the network without authentication",
+      "vendor": "npm",
+      "product": "@mobilenext/mobile-mcp",
+      "cve": "CVE-2026-108391",
+      "operator_check": "Check whether @mobilenext/mobile-mcp is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.7. EPSS probability: 0.6%; percentile: 52%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @mobilenext/mobile-mcp. Prioritize it with other application dependency updates, especially because EPSS places it in the 52% percentile.",
+      "tags": [
+        "cve-2026-108391",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-7fcv-4hr6-54fw",
+          "url": "https://github.com/advisories/GHSA-7fcv-4hr6-54fw"
+        },
+        {
+          "title": "NVD — CVE-2026-108391",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108391"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/mobile-next/mobile-mcp/security/advisories/GHSA-7fcv-4hr6-54fw"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-ghsa-3xcw-6mj4-4c25",
+      "slug": "2026-12-npm-ghsa-3xcw-6mj4-4c25",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-ghsa-3xcw-6mj4-4c25.html",
+      "date": "2026-12-08",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "d9: Directus' Authenticated Users Can Extract Concealed Fields via Aggregate Queries",
+      "summary": "d9: Directus' Authenticated Users Can Extract Concealed Fields via Aggregate Queries",
+      "vendor": "npm",
+      "product": "@wbce-d9/api",
+      "cve": null,
+      "operator_check": "Check whether @wbce-d9/api is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @wbce-d9/api. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-3xcw-6mj4-4c25",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-3xcw-6mj4-4c25",
+          "url": "https://github.com/advisories/GHSA-3xcw-6mj4-4c25"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-3xcw-6mj4-4c25"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-ghsa-qvr7-q37g-v896",
+      "slug": "2026-12-npm-ghsa-qvr7-q37g-v896",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-ghsa-qvr7-q37g-v896.html",
+      "date": "2026-12-08",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "d9: Directus Has a Missing Cross-Origin Opener Policy",
+      "summary": "d9: Directus Has a Missing Cross-Origin Opener Policy",
+      "vendor": "npm",
+      "product": "@wbce-d9/api",
+      "cve": null,
+      "operator_check": "Check whether @wbce-d9/api is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @wbce-d9/api. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-qvr7-q37g-v896",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-qvr7-q37g-v896",
+          "url": "https://github.com/advisories/GHSA-qvr7-q37g-v896"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-qvr7-q37g-v896"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-110781",
+      "slug": "2026-12-pypi-cve-2026-110781",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-110781.html",
+      "date": "2026-12-08",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "ESPHome: XSS via malformed SSID in the captive portal",
+      "summary": "ESPHome: XSS via malformed SSID in the captive portal",
+      "vendor": "PyPI",
+      "product": "esphome",
+      "cve": "CVE-2026-110781",
+      "operator_check": "Check whether esphome is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 52%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for esphome. Prioritize it with other application dependency updates, especially because EPSS places it in the 52% percentile.",
+      "tags": [
+        "cve-2026-110781",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-f5mx-f697-fcp9",
+          "url": "https://github.com/advisories/GHSA-f5mx-f697-fcp9"
+        },
+        {
+          "title": "NVD — CVE-2026-110781",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110781"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/esphome/esphome/security/advisories/GHSA-f5mx-f697-fcp9"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-77576",
+      "slug": "2026-12-pypi-cve-2026-77576",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-77576.html",
+      "date": "2026-12-08",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "pygeoapi: SQL Injection in OGRProvider via unescaped attribute filter values and item identifiers",
+      "summary": "pygeoapi: SQL Injection in OGRProvider via unescaped attribute filter values and item identifiers",
+      "vendor": "PyPI",
+      "product": "pygeoapi",
+      "cve": "CVE-2026-77576",
+      "operator_check": "Check whether pygeoapi is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for pygeoapi. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-77576",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-6x95-wq6m-qwpf",
+          "url": "https://github.com/advisories/GHSA-6x95-wq6m-qwpf"
+        },
+        {
+          "title": "NVD — CVE-2026-77576",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77576"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/geopython/pygeoapi/security/advisories/GHSA-6x95-wq6m-qwpf"
+        }
+      ]
+    },
     {
       "id": "2026-12-go-cve-2026-104088",
       "slug": "2026-12-go-cve-2026-104088",
@@ -110,6 +1284,146 @@
         {
           "title": "Source reference",
           "url": "https://github.com/openbao/openbao/security/advisories/GHSA-rh46-vc3j-w2w3"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-64853",
+      "slug": "2026-12-go-cve-2026-64853",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-64853.html",
+      "date": "2026-12-07",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Versity Gateway: CopyObject/UploadPartCopy object-key path traversal",
+      "summary": "Versity Gateway: CopyObject/UploadPartCopy object-key path traversal",
+      "vendor": "Go",
+      "product": "github.com/versity/versitygw",
+      "cve": "CVE-2026-64853",
+      "operator_check": "Check whether github.com/versity/versitygw is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.9%; percentile: 60%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/versity/versitygw. Prioritize it with other application dependency updates, especially because EPSS places it in the 60% percentile.",
+      "tags": [
+        "cve-2026-64853",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-4j3m-92w4-89g3",
+          "url": "https://github.com/advisories/GHSA-4j3m-92w4-89g3"
+        },
+        {
+          "title": "NVD — CVE-2026-64853",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64853"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/versity/versitygw/security/advisories/GHSA-4j3m-92w4-89g3"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-64854",
+      "slug": "2026-12-go-cve-2026-64854",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-64854.html",
+      "date": "2026-12-07",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
+      "summary": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
+      "vendor": "Go",
+      "product": "github.com/versity/versitygw",
+      "cve": "CVE-2026-64854",
+      "operator_check": "Check whether github.com/versity/versitygw is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.1%; percentile: 66%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/versity/versitygw. Prioritize it with other application dependency updates, especially because EPSS places it in the 66% percentile.",
+      "tags": [
+        "cve-2026-64854",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-h9jm-vfr6-ppcp",
+          "url": "https://github.com/advisories/GHSA-h9jm-vfr6-ppcp"
+        },
+        {
+          "title": "NVD — CVE-2026-64854",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64854"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/versity/versitygw/security/advisories/GHSA-h9jm-vfr6-ppcp"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-81193",
+      "slug": "2026-12-go-cve-2026-81193",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-81193.html",
+      "date": "2026-12-07",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "phonenumbers: Remote panic in Parse() via crafted RFC3966 input with `tel:` after `;phone-context=`",
+      "summary": "phonenumbers: Remote panic in Parse() via crafted RFC3966 input with `tel:` after `;phone-context=`",
+      "vendor": "Go",
+      "product": "github.com/nyaruka/phonenumbers",
+      "cve": "CVE-2026-81193",
+      "operator_check": "Check whether github.com/nyaruka/phonenumbers is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.1%; percentile: 66%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/nyaruka/phonenumbers. Prioritize it with other application dependency updates, especially because EPSS places it in the 66% percentile.",
+      "tags": [
+        "cve-2026-81193",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-374v-j3m9-frpm",
+          "url": "https://github.com/advisories/GHSA-374v-j3m9-frpm"
+        },
+        {
+          "title": "NVD — CVE-2026-81193",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81193"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/nyaruka/phonenumbers/security/advisories/GHSA-374v-j3m9-frpm"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-62375",
+      "slug": "2026-12-maven-cve-2026-62375",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-62375.html",
+      "date": "2026-12-07",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "OpenDJ Unbounded VLV offset array allocation → memory-exhaustion DoS",
+      "summary": "OpenDJ Unbounded VLV offset array allocation → memory-exhaustion DoS",
+      "vendor": "Maven",
+      "product": "org.openidentityplatform.opendj:opendj-server-legacy",
+      "cve": "CVE-2026-62375",
+      "operator_check": "Check whether org.openidentityplatform.opendj:opendj-server-legacy is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.9%; percentile: 61%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.openidentityplatform.opendj:opendj-server-legacy. Prioritize it with other application dependency updates, especially because EPSS places it in the 61% percentile.",
+      "tags": [
+        "cve-2026-62375",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-q4wx-wj4j-4657",
+          "url": "https://github.com/advisories/GHSA-q4wx-wj4j-4657"
+        },
+        {
+          "title": "NVD — CVE-2026-62375",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62375"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/OpenIdentityPlatform/OpenDJ/security/advisories/GHSA-q4wx-wj4j-4657"
         }
       ]
     },
@@ -250,6 +1564,76 @@
       ]
     },
     {
+      "id": "2026-12-npm-cve-2026-84991",
+      "slug": "2026-12-npm-cve-2026-84991",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-84991.html",
+      "date": "2026-12-07",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
+      "summary": "whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
+      "vendor": "npm",
+      "product": "whatsapp-api-js",
+      "cve": "CVE-2026-84991",
+      "operator_check": "Check whether whatsapp-api-js is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.3%; percentile: 71%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for whatsapp-api-js. Prioritize it with other application dependency updates, especially because EPSS places it in the 71% percentile.",
+      "tags": [
+        "cve-2026-84991",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-647v-fx48-f595",
+          "url": "https://github.com/advisories/GHSA-647v-fx48-f595"
+        },
+        {
+          "title": "NVD — CVE-2026-84991",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84991"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/Secreto31126/whatsapp-api-js/security/advisories/GHSA-647v-fx48-f595"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-85281",
+      "slug": "2026-12-npm-cve-2026-85281",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-85281.html",
+      "date": "2026-12-07",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
+      "summary": "express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
+      "vendor": "npm",
+      "product": "express-restify-mongoose",
+      "cve": "CVE-2026-85281",
+      "operator_check": "Check whether express-restify-mongoose is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.8%; percentile: 59%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for express-restify-mongoose. Prioritize it with other application dependency updates, especially because EPSS places it in the 59% percentile.",
+      "tags": [
+        "cve-2026-85281",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-5r4m-2pw8-7gvw",
+          "url": "https://github.com/advisories/GHSA-5r4m-2pw8-7gvw"
+        },
+        {
+          "title": "NVD — CVE-2026-85281",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85281"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/florianholzapfel/express-restify-mongoose/security/advisories/GHSA-5r4m-2pw8-7gvw"
+        }
+      ]
+    },
+    {
       "id": "2026-12-pypi-cve-2026-115875",
       "slug": "2026-12-pypi-cve-2026-115875",
       "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-115875.html",
@@ -281,6 +1665,76 @@
         {
           "title": "Source reference",
           "url": "https://github.com/EverMind-AI/EverOS/security/advisories/GHSA-grm3-hcqf-hm28"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-62970",
+      "slug": "2026-12-pypi-cve-2026-62970",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-62970.html",
+      "date": "2026-12-07",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id...",
+      "summary": "Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)",
+      "vendor": "PyPI",
+      "product": "nextcloud-mcp-server",
+      "cve": "CVE-2026-62970",
+      "operator_check": "Check whether nextcloud-mcp-server is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.8%; percentile: 58%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for nextcloud-mcp-server. Prioritize it with other application dependency updates, especially because EPSS places it in the 58% percentile.",
+      "tags": [
+        "cve-2026-62970",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-x88r-fhx7-52h6",
+          "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6"
+        },
+        {
+          "title": "NVD — CVE-2026-62970",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62970"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/cbcoutinho/nextcloud-mcp-server/security/advisories/GHSA-x88r-fhx7-52h6"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-77284",
+      "slug": "2026-12-pypi-cve-2026-77284",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-77284.html",
+      "date": "2026-12-07",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
+      "summary": "Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
+      "vendor": "PyPI",
+      "product": "morgan",
+      "cve": "CVE-2026-77284",
+      "operator_check": "Check whether morgan is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.7.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for morgan. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-77284",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-c57w-9q2x-54pc",
+          "url": "https://github.com/advisories/GHSA-c57w-9q2x-54pc"
+        },
+        {
+          "title": "NVD — CVE-2026-77284",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77284"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/python-morgan/morgan/security/advisories/GHSA-c57w-9q2x-54pc"
         }
       ]
     },
