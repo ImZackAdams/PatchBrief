@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-08T21:11:08Z",
-  "total_items": 2838,
+  "generated": "2026-12-09T23:54:53Z",
+  "total_items": 2872,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-08T21:11:08Z",
+    "generated": "2026-12-09T23:54:53Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 1,
-        "started_at": "2026-12-08T21:10:47Z",
-        "finished_at": "2026-12-08T21:10:47Z"
+        "items_seen": 7,
+        "started_at": "2026-12-09T23:54:34Z",
+        "finished_at": "2026-12-09T23:54:35Z"
       },
       {
         "id": "msrc",
@@ -27,26 +27,26 @@
         "role": "source",
         "status": "ok",
         "items_seen": 25,
-        "started_at": "2026-12-08T21:10:47Z",
-        "finished_at": "2026-12-08T21:10:53Z"
+        "started_at": "2026-12-09T23:54:35Z",
+        "finished_at": "2026-12-09T23:54:38Z"
       },
       {
         "id": "nvd",
         "label": "NVD critical CVEs",
         "role": "source",
         "status": "ok",
-        "items_seen": 1,
-        "started_at": "2026-12-08T21:10:53Z",
-        "finished_at": "2026-12-08T21:11:01Z"
+        "items_seen": 2,
+        "started_at": "2026-12-09T23:54:38Z",
+        "finished_at": "2026-12-09T23:54:45Z"
       },
       {
         "id": "github_advisory",
         "label": "GitHub Security Advisories",
         "role": "source",
         "status": "ok",
-        "items_seen": 22,
-        "started_at": "2026-12-08T21:11:01Z",
-        "finished_at": "2026-12-08T21:11:02Z"
+        "items_seen": 30,
+        "started_at": "2026-12-09T23:54:45Z",
+        "finished_at": "2026-12-09T23:54:46Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 1,
-        "started_at": "2026-12-08T21:11:02Z",
-        "finished_at": "2026-12-08T21:11:02Z"
+        "started_at": "2026-12-09T23:54:46Z",
+        "finished_at": "2026-12-09T23:54:48Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,1150 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-08T21:11:02Z",
-        "finished_at": "2026-12-08T21:11:03Z"
+        "started_at": "2026-12-09T23:54:48Z",
+        "finished_at": "2026-12-09T23:54:48Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 20,
-        "started_at": "2026-12-08T21:11:03Z",
-        "finished_at": "2026-12-08T21:11:03Z"
+        "items_seen": 57,
+        "started_at": "2026-12-09T23:54:48Z",
+        "finished_at": "2026-12-09T23:54:49Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-cisco-cve-2026-131530",
+      "slug": "2026-12-cisco-cve-2026-131530",
+      "url": "https://www.patchbrief.org/items/2026-12-cisco-cve-2026-131530.html",
+      "date": "2026-12-09",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+      "vendor": "Cisco",
+      "product": "Secure Email Gateway",
+      "cve": "CVE-2026-131530",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-131530 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-12. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-131530",
+        "kev",
+        "cisco",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-131530",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-f5-cve-2026-144435",
+      "slug": "2026-12-f5-cve-2026-144435",
+      "url": "https://www.patchbrief.org/items/2026-12-f5-cve-2026-144435.html",
+      "date": "2026-12-09",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+      "vendor": "F5",
+      "product": "AI Guardrails and Red Team",
+      "cve": "CVE-2026-144435",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-144435 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-23. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-144435",
+        "kev",
+        "f5",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-144435",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-f5-cve-2026-145717",
+      "slug": "2026-12-f5-cve-2026-145717",
+      "url": "https://www.patchbrief.org/items/2026-12-f5-cve-2026-145717.html",
+      "date": "2026-12-09",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "cve": "CVE-2026-145717",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-145717 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-12. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-145717",
+        "kev",
+        "f5",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-145717",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-110796",
+      "slug": "2026-12-go-cve-2026-110796",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-110796.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2",
+      "summary": "ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2",
+      "vendor": "Go",
+      "product": "github.com/zitadel/zitadel",
+      "cve": "CVE-2026-110796",
+      "operator_check": "Check whether github.com/zitadel/zitadel is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 9.3. EPSS probability: 0.9%; percentile: 62%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/zitadel/zitadel. Prioritize it with other application dependency updates, especially because EPSS places it in the 62% percentile.",
+      "tags": [
+        "cve-2026-110796",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-45f2-5q3r-xgg6",
+          "url": "https://github.com/advisories/GHSA-45f2-5q3r-xgg6"
+        },
+        {
+          "title": "NVD — CVE-2026-110796",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110796"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/zitadel/zitadel/security/advisories/GHSA-45f2-5q3r-xgg6"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-110801",
+      "slug": "2026-12-go-cve-2026-110801",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-110801.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "ZITADEL: Unauthenticated Account Pre-Hijacking via Forged External Identity Provider Callback in Login V1",
+      "summary": "ZITADEL: Unauthenticated Account Pre-Hijacking via Forged External Identity Provider Callback in Login V1",
+      "vendor": "Go",
+      "product": "github.com/zitadel/zitadel",
+      "cve": "CVE-2026-110801",
+      "operator_check": "Check whether github.com/zitadel/zitadel is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.1%; percentile: 67%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/zitadel/zitadel. Prioritize it with other application dependency updates, especially because EPSS places it in the 67% percentile.",
+      "tags": [
+        "cve-2026-110801",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-738m-7888-jfv8",
+          "url": "https://github.com/advisories/GHSA-738m-7888-jfv8"
+        },
+        {
+          "title": "NVD — CVE-2026-110801",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110801"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/zitadel/zitadel/security/advisories/GHSA-738m-7888-jfv8"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-115581",
+      "slug": "2026-12-go-cve-2026-115581",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-115581.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "imgproxy: custom BMP loader heap buffer overflow causes remote process crash",
+      "summary": "imgproxy: custom BMP loader heap buffer overflow causes remote process crash",
+      "vendor": "Go",
+      "product": "github.com/imgproxy/imgproxy/v4",
+      "cve": "CVE-2026-115581",
+      "operator_check": "Check whether github.com/imgproxy/imgproxy/v4 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.7%; percentile: 56%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/imgproxy/imgproxy/v4. Prioritize it with other application dependency updates, especially because EPSS places it in the 56% percentile.",
+      "tags": [
+        "cve-2026-115581",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-55vq-g34m-xp8f",
+          "url": "https://github.com/advisories/GHSA-55vq-g34m-xp8f"
+        },
+        {
+          "title": "NVD — CVE-2026-115581",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115581"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/imgproxy/imgproxy/security/advisories/GHSA-55vq-g34m-xp8f"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-linux-cve-2026-52910",
+      "slug": "2026-12-linux-cve-2026-52910",
+      "url": "https://www.patchbrief.org/items/2026-12-linux-cve-2026-52910.html",
+      "date": "2026-12-09",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+      "vendor": "Linux",
+      "product": "Kernel",
+      "cve": "CVE-2026-52910",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-52910 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-12. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-52910",
+        "kev",
+        "linux",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-52910",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2024-35233",
+      "slug": "2026-12-maven-cve-2024-35233",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2024-35233.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "GeoServer: ImageMosaic Remote Code Execution vulnerability via file upload",
+      "summary": "GeoServer: ImageMosaic Remote Code Execution vulnerability via file upload",
+      "vendor": "Maven",
+      "product": "org.geoserver:gs-restconfig",
+      "cve": "CVE-2024-35233",
+      "operator_check": "Check whether org.geoserver:gs-restconfig is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.7%; percentile: 78%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.geoserver:gs-restconfig. Prioritize it with other application dependency updates, especially because EPSS places it in the 78% percentile.",
+      "tags": [
+        "cve-2024-35233",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-hw87-7mx2-47cw",
+          "url": "https://github.com/advisories/GHSA-hw87-7mx2-47cw"
+        },
+        {
+          "title": "NVD — CVE-2024-35233",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-35233"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-hw87-7mx2-47cw"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-120701",
+      "slug": "2026-12-maven-cve-2026-120701",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-120701.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "GeoServer: Unauthenticated SSRF via WPS `gs:DownloadMap` (`wps-download` extension)",
+      "summary": "GeoServer: Unauthenticated SSRF via WPS `gs:DownloadMap` (`wps-download` extension)",
+      "vendor": "Maven",
+      "product": "org.geoserver.extension:gs-wps-download",
+      "cve": "CVE-2026-120701",
+      "operator_check": "Check whether org.geoserver.extension:gs-wps-download is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.7%; percentile: 55%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.geoserver.extension:gs-wps-download. Prioritize it with other application dependency updates, especially because EPSS places it in the 55% percentile.",
+      "tags": [
+        "cve-2026-120701",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-3x82-qq72-g4p3",
+          "url": "https://github.com/advisories/GHSA-3x82-qq72-g4p3"
+        },
+        {
+          "title": "NVD — CVE-2026-120701",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120701"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-3x82-qq72-g4p3"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-120702",
+      "slug": "2026-12-maven-cve-2026-120702",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-120702.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "GeoServer Raw Data Can Still Be Directly Downloaded After Raw Data Download Is Disabled",
+      "summary": "GeoServer Raw Data Can Still Be Directly Downloaded After Raw Data Download Is Disabled",
+      "vendor": "Maven",
+      "product": "org.geoserver.csw:gs-csw-core",
+      "cve": "CVE-2026-120702",
+      "operator_check": "Check whether org.geoserver.csw:gs-csw-core is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.7. EPSS probability: 0.6%; percentile: 48%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.geoserver.csw:gs-csw-core. Prioritize it with other application dependency updates, especially because EPSS places it in the 48% percentile.",
+      "tags": [
+        "cve-2026-120702",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-8w5h-q76f-7mc7",
+          "url": "https://github.com/advisories/GHSA-8w5h-q76f-7mc7"
+        },
+        {
+          "title": "NVD — CVE-2026-120702",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120702"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-8w5h-q76f-7mc7"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-120703",
+      "slug": "2026-12-maven-cve-2026-120703",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-120703.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "GeoServer JWT Headers Module Allows Low-Privilege Users to Forge Roles and Escalate to Administrator",
+      "summary": "GeoServer JWT Headers Module Allows Low-Privilege Users to Forge Roles and Escalate to Administrator",
+      "vendor": "Maven",
+      "product": "org.geoserver.community.jwt-headers:gs-jwt-headers",
+      "cve": "CVE-2026-120703",
+      "operator_check": "Check whether org.geoserver.community.jwt-headers:gs-jwt-headers is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.6. EPSS probability: 0.6%; percentile: 53%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.geoserver.community.jwt-headers:gs-jwt-headers. Prioritize it with other application dependency updates, especially because EPSS places it in the 53% percentile.",
+      "tags": [
+        "cve-2026-120703",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-vv34-hm2r-7h59",
+          "url": "https://github.com/advisories/GHSA-vv34-hm2r-7h59"
+        },
+        {
+          "title": "NVD — CVE-2026-120703",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120703"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-vv34-hm2r-7h59"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-120704",
+      "slug": "2026-12-maven-cve-2026-120704",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-120704.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "GeoServer: Remote Code Execution via SQLite JDBC Extension Loading in GeoServer JDBC Security Configuration",
+      "summary": "GeoServer: Remote Code Execution via SQLite JDBC Extension Loading in GeoServer JDBC Security Configuration",
+      "vendor": "Maven",
+      "product": "org.geoserver.security:gs-sec-jdbc",
+      "cve": "CVE-2026-120704",
+      "operator_check": "Check whether org.geoserver.security:gs-sec-jdbc is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.6%; percentile: 77%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.geoserver.security:gs-sec-jdbc. Prioritize it with other application dependency updates, especially because EPSS places it in the 77% percentile.",
+      "tags": [
+        "cve-2026-120704",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-wc3v-48j7-xf57",
+          "url": "https://github.com/advisories/GHSA-wc3v-48j7-xf57"
+        },
+        {
+          "title": "NVD — CVE-2026-120704",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120704"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-wc3v-48j7-xf57"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-120706",
+      "slug": "2026-12-maven-cve-2026-120706",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-120706.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "GeoServer: Unauthenticated SSRF and Arbitrary File Read via WPS Inline VRT to Native GDAL",
+      "summary": "GeoServer: Unauthenticated SSRF and Arbitrary File Read via WPS Inline VRT to Native GDAL",
+      "vendor": "Maven",
+      "product": "org.geoserver.extension:gs-wps-core",
+      "cve": "CVE-2026-120706",
+      "operator_check": "Check whether org.geoserver.extension:gs-wps-core is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.2. EPSS probability: 0.6%; percentile: 51%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.geoserver.extension:gs-wps-core. Prioritize it with other application dependency updates, especially because EPSS places it in the 51% percentile.",
+      "tags": [
+        "cve-2026-120706",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-5v3x-f56f-2xm8",
+          "url": "https://github.com/advisories/GHSA-5v3x-f56f-2xm8"
+        },
+        {
+          "title": "NVD — CVE-2026-120706",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120706"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-5v3x-f56f-2xm8"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-120707",
+      "slug": "2026-12-maven-cve-2026-120707",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-120707.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP",
+      "summary": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP",
+      "vendor": "Maven",
+      "product": "org.geoserver.extension:gs-geofence",
+      "cve": "CVE-2026-120707",
+      "operator_check": "Check whether org.geoserver.extension:gs-geofence is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.2. EPSS probability: 0.3%; percentile: 28%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.geoserver.extension:gs-geofence. Prioritize it with other application dependency updates, especially because EPSS places it in the 28% percentile.",
+      "tags": [
+        "cve-2026-120707",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-37mm-jp7f-64jp",
+          "url": "https://github.com/advisories/GHSA-37mm-jp7f-64jp"
+        },
+        {
+          "title": "NVD — CVE-2026-120707",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120707"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-37mm-jp7f-64jp"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-120708",
+      "slug": "2026-12-maven-cve-2026-120708",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-120708.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "GeoServer ACL Module Access Restriction Bypass via Spoofed Source IP",
+      "summary": "GeoServer ACL Module Access Restriction Bypass via Spoofed Source IP",
+      "vendor": "Maven",
+      "product": "org.geoserver.community:gs-acl-plugin-accessmanager",
+      "cve": "CVE-2026-120708",
+      "operator_check": "Check whether org.geoserver.community:gs-acl-plugin-accessmanager is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.7. EPSS probability: 0.3%; percentile: 28%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.geoserver.community:gs-acl-plugin-accessmanager. Prioritize it with other application dependency updates, especially because EPSS places it in the 28% percentile.",
+      "tags": [
+        "cve-2026-120708",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-9j5h-q8xc-hppq",
+          "url": "https://github.com/advisories/GHSA-9j5h-q8xc-hppq"
+        },
+        {
+          "title": "NVD — CVE-2026-120708",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120708"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-9j5h-q8xc-hppq"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-129242",
+      "slug": "2026-12-maven-cve-2026-129242",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-129242.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "GeoServer: Deserialization in JDBC user and role services allows administrator code execution",
+      "summary": "GeoServer: Deserialization in JDBC user and role services allows administrator code execution",
+      "vendor": "Maven",
+      "product": "org.geoserver.security:gs-sec-jdbc",
+      "cve": "CVE-2026-129242",
+      "operator_check": "Check whether org.geoserver.security:gs-sec-jdbc is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.6. EPSS probability: 3.5%; percentile: 90%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.geoserver.security:gs-sec-jdbc. Prioritize it with other application dependency updates, especially because EPSS places it in the 90% percentile.",
+      "tags": [
+        "cve-2026-129242",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-9wf2-fcgq-vxhq",
+          "url": "https://github.com/advisories/GHSA-9wf2-fcgq-vxhq"
+        },
+        {
+          "title": "NVD — CVE-2026-129242",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129242"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-9wf2-fcgq-vxhq"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-129245",
+      "slug": "2026-12-maven-cve-2026-129245",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-129245.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "GeoServer: Unauthenticated remote command execution via WFS stored query chain",
+      "summary": "GeoServer: Unauthenticated remote command execution via WFS stored query chain",
+      "vendor": "Maven",
+      "product": "org.geoserver:gs-main",
+      "cve": "CVE-2026-129245",
+      "operator_check": "Check whether org.geoserver:gs-main is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 9.2. EPSS probability: 21.6%; percentile: 98%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.geoserver:gs-main. Prioritize it with other application dependency updates, especially because EPSS places it in the 98% percentile.",
+      "tags": [
+        "cve-2026-129245",
+        "vendor-advisory",
+        "maven",
+        "github-advisory",
+        "high-epss"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-hgm3-wq4h-8vvq",
+          "url": "https://github.com/advisories/GHSA-hgm3-wq4h-8vvq"
+        },
+        {
+          "title": "NVD — CVE-2026-129245",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129245"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-hgm3-wq4h-8vvq"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-129293",
+      "slug": "2026-12-maven-cve-2026-129293",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-129293.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "GeoServer: Stored XSS via style name in style editor Layer Preview",
+      "summary": "GeoServer: Stored XSS via style name in style editor Layer Preview",
+      "vendor": "Maven",
+      "product": "org.geoserver.web:gs-web-wms",
+      "cve": "CVE-2026-129293",
+      "operator_check": "Check whether org.geoserver.web:gs-web-wms is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.4. EPSS probability: 0.7%; percentile: 54%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.geoserver.web:gs-web-wms. Prioritize it with other application dependency updates, especially because EPSS places it in the 54% percentile.",
+      "tags": [
+        "cve-2026-129293",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-3xvw-cfcr-v3h7",
+          "url": "https://github.com/advisories/GHSA-3xvw-cfcr-v3h7"
+        },
+        {
+          "title": "NVD — CVE-2026-129293",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129293"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-3xvw-cfcr-v3h7"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-129294",
+      "slug": "2026-12-maven-cve-2026-129294",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-129294.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "GeoServer: Two Chained Flaws → Unauthenticated Style Planting + Stored XSS Against Admin (GeoServer OGC API Styles + ...",
+      "summary": "GeoServer: Two Chained Flaws → Unauthenticated Style Planting + Stored XSS Against Admin (GeoServer OGC API Styles + Web Admin)",
+      "vendor": "Maven",
+      "product": "org.geoserver.community:gs-ogcapi-styles",
+      "cve": "CVE-2026-129294",
+      "operator_check": "Check whether org.geoserver.community:gs-ogcapi-styles is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.3. EPSS probability: 0.6%; percentile: 49%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.geoserver.community:gs-ogcapi-styles. Prioritize it with other application dependency updates, especially because EPSS places it in the 49% percentile.",
+      "tags": [
+        "cve-2026-129294",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-65mr-5frw-93xf",
+          "url": "https://github.com/advisories/GHSA-65mr-5frw-93xf"
+        },
+        {
+          "title": "NVD — CVE-2026-129294",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129294"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-65mr-5frw-93xf"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-meta-platforms-cve-2026-23871",
+      "slug": "2026-12-meta-platforms-cve-2026-23871",
+      "url": "https://www.patchbrief.org/items/2026-12-meta-platforms-cve-2026-23871.html",
+      "date": "2026-12-09",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+      "vendor": "Meta Platforms",
+      "product": "WhatsApp",
+      "cve": "CVE-2026-23871",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-23871 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-23. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-23871",
+        "kev",
+        "meta-platforms",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-23871",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-142748",
+      "slug": "2026-12-microsoft-cve-2026-142748",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-142748.html",
+      "date": "2026-12-09",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Microsoft .NET Framework Code Injection Vulnerability",
+      "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+      "vendor": "Microsoft",
+      "product": ".NET Framework",
+      "cve": "CVE-2026-142748",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-142748 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-12. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-142748",
+        "kev",
+        "microsoft",
+        "cisa-kev",
+        "high-epss"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-142748",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-103934",
+      "slug": "2026-12-npm-cve-2026-103934",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-103934.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "Enclave: Protection Mechanism Failure in @enclave-vm/core",
+      "summary": "Enclave: Protection Mechanism Failure in @enclave-vm/core",
+      "vendor": "npm",
+      "product": "@enclave-vm/core",
+      "cve": "CVE-2026-103934",
+      "operator_check": "Check whether @enclave-vm/core is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 10.0. EPSS probability: 0.5%; percentile: 46%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @enclave-vm/core. Prioritize it with other application dependency updates, especially because EPSS places it in the 46% percentile.",
+      "tags": [
+        "cve-2026-103934",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-r2vf-x7cg-3g52",
+          "url": "https://github.com/advisories/GHSA-r2vf-x7cg-3g52"
+        },
+        {
+          "title": "NVD — CVE-2026-103934",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103934"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/agentfront/enclave/security/advisories/GHSA-r2vf-x7cg-3g52"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-113777",
+      "slug": "2026-12-npm-cve-2026-113777",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-113777.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Saulx Utils: Prototype pollution possible in deepMerge and deepMergeArrays",
+      "summary": "Saulx Utils: Prototype pollution possible in deepMerge and deepMergeArrays",
+      "vendor": "npm",
+      "product": "@saulx/utils",
+      "cve": "CVE-2026-113777",
+      "operator_check": "Check whether @saulx/utils is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.5%; percentile: 45%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @saulx/utils. Prioritize it with other application dependency updates, especially because EPSS places it in the 45% percentile.",
+      "tags": [
+        "cve-2026-113777",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-h939-v5pf-p5xq",
+          "url": "https://github.com/advisories/GHSA-h939-v5pf-p5xq"
+        },
+        {
+          "title": "NVD — CVE-2026-113777",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113777"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/atelier-saulx/utils/security/advisories/GHSA-h939-v5pf-p5xq"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-129310",
+      "slug": "2026-12-npm-cve-2026-129310",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-129310.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core",
+      "summary": "Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core",
+      "vendor": "npm",
+      "product": "@enclave-vm/core",
+      "cve": "CVE-2026-129310",
+      "operator_check": "Check whether @enclave-vm/core is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.2. EPSS probability: 0.8%; percentile: 58%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @enclave-vm/core. Prioritize it with other application dependency updates, especially because EPSS places it in the 58% percentile.",
+      "tags": [
+        "cve-2026-129310",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-j3v4-xfqw-7r96",
+          "url": "https://github.com/advisories/GHSA-j3v4-xfqw-7r96"
+        },
+        {
+          "title": "NVD — CVE-2026-129310",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129310"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/agentfront/enclave/security/advisories/GHSA-j3v4-xfqw-7r96"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-129311",
+      "slug": "2026-12-npm-cve-2026-129311",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-129311.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
+      "summary": "Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
+      "vendor": "npm",
+      "product": "@enclave-vm/core",
+      "cve": "CVE-2026-129311",
+      "operator_check": "Check whether @enclave-vm/core is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 10.0. EPSS probability: 0.4%; percentile: 32%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @enclave-vm/core. Prioritize it with other application dependency updates, especially because EPSS places it in the 32% percentile.",
+      "tags": [
+        "cve-2026-129311",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-7h2h-f5h3-mjg5",
+          "url": "https://github.com/advisories/GHSA-7h2h-f5h3-mjg5"
+        },
+        {
+          "title": "NVD — CVE-2026-129311",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129311"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/agentfront/enclave/security/advisories/GHSA-7h2h-f5h3-mjg5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-71484",
+      "slug": "2026-12-npm-cve-2026-71484",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-71484.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "ContractCase: Unauthenticated Local gRPC Plugin Load RCE via Unsanitized dynamic import()",
+      "summary": "ContractCase: Unauthenticated Local gRPC Plugin Load RCE via Unsanitized dynamic import()",
+      "vendor": "npm",
+      "product": "@contract-case/case-connector",
+      "cve": "CVE-2026-71484",
+      "operator_check": "Check whether @contract-case/case-connector is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @contract-case/case-connector. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-71484",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-q786-2x7v-hqmc",
+          "url": "https://github.com/advisories/GHSA-q786-2x7v-hqmc"
+        },
+        {
+          "title": "NVD — CVE-2026-71484",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71484"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/case-contract-testing/contract-case/security/advisories/GHSA-q786-2x7v-hqmc"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-85282",
+      "slug": "2026-12-npm-cve-2026-85282",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-85282.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Enclave: Sandbox Escape - callTool().then() leaks unwrapped host Promise",
+      "summary": "Enclave: Sandbox Escape - callTool().then() leaks unwrapped host Promise",
+      "vendor": "npm",
+      "product": "enclave-vm",
+      "cve": "CVE-2026-85282",
+      "operator_check": "Check whether enclave-vm is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 50%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for enclave-vm. Prioritize it with other application dependency updates, especially because EPSS places it in the 50% percentile.",
+      "tags": [
+        "cve-2026-85282",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-grmc-r8vw-226r",
+          "url": "https://github.com/advisories/GHSA-grmc-r8vw-226r"
+        },
+        {
+          "title": "NVD — CVE-2026-85282",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85282"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/agentfront/enclave/security/advisories/GHSA-grmc-r8vw-226r"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-85283",
+      "slug": "2026-12-npm-cve-2026-85283",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-85283.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Enclave: Sandbox Escape - return-value sanitizer leaks host callback via Proxy .map()",
+      "summary": "Enclave: Sandbox Escape - return-value sanitizer leaks host callback via Proxy .map()",
+      "vendor": "npm",
+      "product": "enclave-vm",
+      "cve": "CVE-2026-85283",
+      "operator_check": "Check whether enclave-vm is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.8%; percentile: 59%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for enclave-vm. Prioritize it with other application dependency updates, especially because EPSS places it in the 59% percentile.",
+      "tags": [
+        "cve-2026-85283",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-6mpw-63xj-mghh",
+          "url": "https://github.com/advisories/GHSA-6mpw-63xj-mghh"
+        },
+        {
+          "title": "NVD — CVE-2026-85283",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85283"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/agentfront/enclave/security/advisories/GHSA-6mpw-63xj-mghh"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-95855",
+      "slug": "2026-12-npm-cve-2026-95855",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-95855.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
+      "summary": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
+      "vendor": "npm",
+      "product": "@circleci/mcp-server-circleci",
+      "cve": "CVE-2026-95855",
+      "operator_check": "Check whether @circleci/mcp-server-circleci is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 9.0.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @circleci/mcp-server-circleci. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-95855",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-jwj7-74jh-p5c4",
+          "url": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4"
+        },
+        {
+          "title": "NVD — CVE-2026-95855",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95855"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/CircleCI-Public/mcp-server-circleci/security/advisories/GHSA-jwj7-74jh-p5c4"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-95856",
+      "slug": "2026-12-npm-cve-2026-95856",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-95856.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
+      "summary": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
+      "vendor": "npm",
+      "product": "@circleci/mcp-server-circleci",
+      "cve": "CVE-2026-95856",
+      "operator_check": "Check whether @circleci/mcp-server-circleci is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 9.5.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @circleci/mcp-server-circleci. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-95856",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-m9x7-h9px-p447",
+          "url": "https://github.com/advisories/GHSA-m9x7-h9px-p447"
+        },
+        {
+          "title": "NVD — CVE-2026-95856",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95856"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/CircleCI-Public/mcp-server-circleci/security/advisories/GHSA-m9x7-h9px-p447"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-ghsa-3hmc-phch-vq53",
+      "slug": "2026-12-npm-ghsa-3hmc-phch-vq53",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-ghsa-3hmc-phch-vq53.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expensive Health Chec...",
+      "summary": "d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expensive Health Check Resolver",
+      "vendor": "npm",
+      "product": "@wbce-d9/api",
+      "cve": null,
+      "operator_check": "Check whether @wbce-d9/api is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @wbce-d9/api. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-3hmc-phch-vq53",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-3hmc-phch-vq53",
+          "url": "https://github.com/advisories/GHSA-3hmc-phch-vq53"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-3hmc-phch-vq53"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-126195",
+      "slug": "2026-12-pypi-cve-2026-126195",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-126195.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
+      "summary": "Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
+      "vendor": "PyPI",
+      "product": "ray",
+      "cve": "CVE-2026-126195",
+      "operator_check": "Check whether ray is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.7%; percentile: 56%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for ray. Prioritize it with other application dependency updates, especially because EPSS places it in the 56% percentile.",
+      "tags": [
+        "cve-2026-126195",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-3pfc-79r8-p8r7",
+          "url": "https://github.com/advisories/GHSA-3pfc-79r8-p8r7"
+        },
+        {
+          "title": "NVD — CVE-2026-126195",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126195"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/ray-project/ray/security/advisories/GHSA-3pfc-79r8-p8r7"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-aio-cve-2026-147579",
+      "slug": "2026-12-aio-cve-2026-147579",
+      "url": "https://www.patchbrief.org/items/2026-12-aio-cve-2026-147579.html",
+      "date": "2026-12-08",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "AIO Sandbox — CVE-2026-147579 (Critical)",
+      "summary": "AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to skip API-key checks because the nginx static-file exemption regex matches $request_uri including the query string. Attackers can append ?x=.json to protected GET endpoints like /v1/file/download and /v1/shell/ws to read arbitrary files and obtain a gem user shell with passwordless sudo to root.",
+      "vendor": "AIO",
+      "product": "Sandbox",
+      "cve": "CVE-2026-147579",
+      "operator_check": "Review CVE-2026-147579 in your asset inventory. Apply patches per vendor guidance and verify Sandbox is not exposed. CVSS score: 9.8. EPSS probability: 0.9%; percentile: 62%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.8) in AIO Sandbox. Patch or mitigate promptly. EPSS percentile: 62%.",
+      "tags": [
+        "cve-2026-147579",
+        "vendor-advisory",
+        "aio",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-147579",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147579"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/Teycir/agent-infra-sandbox-auth-bypass/blob/82d477de12fd8fbc888f04a92bc1f30d61d6e705/README.md"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/Teycir/agent-infra-sandbox-auth-bypass/blob/82d477de12fd8fbc888f04a92bc1f30d61d6e705/cve-submission/pocs/poc.sh"
+        }
+      ]
+    },
     {
       "id": "2026-12-diamond-cve-2026-76636",
       "slug": "2026-12-diamond-cve-2026-76636",
@@ -1117,6 +2246,41 @@
         {
           "title": "Source reference",
           "url": "https://github.com/mobile-next/mobile-mcp/security/advisories/GHSA-7fcv-4hr6-54fw"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-126837",
+      "slug": "2026-12-npm-cve-2026-126837",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-126837.html",
+      "date": "2026-12-08",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+      "summary": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+      "vendor": "npm",
+      "product": "mongodb",
+      "cve": "CVE-2026-126837",
+      "operator_check": "Check whether mongodb is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 9.1. EPSS probability: 0.2%; percentile: 16%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for mongodb. Prioritize it with other application dependency updates, especially because EPSS places it in the 16% percentile.",
+      "tags": [
+        "cve-2026-126837",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-qmhq-mh7j-xr7c",
+          "url": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c"
+        },
+        {
+          "title": "NVD — CVE-2026-126837",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126837"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/mongodb/node-mongodb-native/security/advisories/GHSA-qmhq-mh7j-xr7c"
         }
       ]
     },
