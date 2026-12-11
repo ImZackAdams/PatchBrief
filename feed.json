@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-09T23:54:53Z",
-  "total_items": 2872,
+  "generated": "2026-12-11T02:21:44Z",
+  "total_items": 2897,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-09T23:54:53Z",
+    "generated": "2026-12-11T02:21:44Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 7,
-        "started_at": "2026-12-09T23:54:34Z",
-        "finished_at": "2026-12-09T23:54:35Z"
+        "items_seen": 10,
+        "started_at": "2026-12-11T02:21:26Z",
+        "finished_at": "2026-12-11T02:21:26Z"
       },
       {
         "id": "msrc",
@@ -27,17 +27,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 25,
-        "started_at": "2026-12-09T23:54:35Z",
-        "finished_at": "2026-12-09T23:54:38Z"
+        "started_at": "2026-12-11T02:21:26Z",
+        "finished_at": "2026-12-11T02:21:30Z"
       },
       {
         "id": "nvd",
         "label": "NVD critical CVEs",
         "role": "source",
         "status": "ok",
-        "items_seen": 2,
-        "started_at": "2026-12-09T23:54:38Z",
-        "finished_at": "2026-12-09T23:54:45Z"
+        "items_seen": 3,
+        "started_at": "2026-12-11T02:21:30Z",
+        "finished_at": "2026-12-11T02:21:37Z"
       },
       {
         "id": "github_advisory",
@@ -45,8 +45,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 30,
-        "started_at": "2026-12-09T23:54:45Z",
-        "finished_at": "2026-12-09T23:54:46Z"
+        "started_at": "2026-12-11T02:21:37Z",
+        "finished_at": "2026-12-11T02:21:38Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 1,
-        "started_at": "2026-12-09T23:54:46Z",
-        "finished_at": "2026-12-09T23:54:48Z"
+        "started_at": "2026-12-11T02:21:38Z",
+        "finished_at": "2026-12-11T02:21:38Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,810 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-09T23:54:48Z",
-        "finished_at": "2026-12-09T23:54:48Z"
+        "started_at": "2026-12-11T02:21:38Z",
+        "finished_at": "2026-12-11T02:21:38Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 57,
-        "started_at": "2026-12-09T23:54:48Z",
-        "finished_at": "2026-12-09T23:54:49Z"
+        "items_seen": 61,
+        "started_at": "2026-12-11T02:21:38Z",
+        "finished_at": "2026-12-11T02:21:39Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-composer-cve-2026-77402",
+      "slug": "2026-12-composer-cve-2026-77402",
+      "url": "https://www.patchbrief.org/items/2026-12-composer-cve-2026-77402.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+      "summary": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+      "vendor": "Composer",
+      "product": "spiral/framework",
+      "cve": "CVE-2026-77402",
+      "operator_check": "Check whether spiral/framework is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.2%; percentile: 68%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for spiral/framework. Prioritize it with other application dependency updates, especially because EPSS places it in the 68% percentile.",
+      "tags": [
+        "cve-2026-77402",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-c84m-p8px-4wpx",
+          "url": "https://github.com/advisories/GHSA-c84m-p8px-4wpx"
+        },
+        {
+          "title": "NVD — CVE-2026-77402",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77402"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/spiral/framework/security/advisories/GHSA-c84m-p8px-4wpx"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-63480",
+      "slug": "2026-12-go-cve-2026-63480",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-63480.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "DevGuard: Path traversal in in-toto supply-chain link upload allows authenticated project members to write arbitrary ...",
+      "summary": "DevGuard: Path traversal in in-toto supply-chain link upload allows authenticated project members to write arbitrary files on the DevGuard server",
+      "vendor": "Go",
+      "product": "github.com/l3montree-dev/devguard",
+      "cve": "CVE-2026-63480",
+      "operator_check": "Check whether github.com/l3montree-dev/devguard is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.0%; percentile: 65%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/l3montree-dev/devguard. Prioritize it with other application dependency updates, especially because EPSS places it in the 65% percentile.",
+      "tags": [
+        "cve-2026-63480",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-55x7-cxhh-m8j3",
+          "url": "https://github.com/advisories/GHSA-55x7-cxhh-m8j3"
+        },
+        {
+          "title": "NVD — CVE-2026-63480",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63480"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/l3montree-dev/devguard/security/advisories/GHSA-55x7-cxhh-m8j3"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-63631",
+      "slug": "2026-12-go-cve-2026-63631",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-63631.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
+      "summary": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
+      "vendor": "Go",
+      "product": "github.com/kubeflow/hub",
+      "cve": "CVE-2026-63631",
+      "operator_check": "Check whether github.com/kubeflow/hub is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/kubeflow/hub. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-63631",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-r7g8-78wq-m666",
+          "url": "https://github.com/advisories/GHSA-r7g8-78wq-m666"
+        },
+        {
+          "title": "NVD — CVE-2026-63631",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63631"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/kubeflow/hub/security/advisories/GHSA-r7g8-78wq-m666"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-77624",
+      "slug": "2026-12-go-cve-2026-77624",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-77624.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "Kargo: Privilege escalation via Generic Resource Creation API Endpoints",
+      "summary": "Kargo: Privilege escalation via Generic Resource Creation API Endpoints",
+      "vendor": "Go",
+      "product": "github.com/akuity/kargo",
+      "cve": "CVE-2026-77624",
+      "operator_check": "Check whether github.com/akuity/kargo is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 9.3. EPSS probability: 0.9%; percentile: 61%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/akuity/kargo. Prioritize it with other application dependency updates, especially because EPSS places it in the 61% percentile.",
+      "tags": [
+        "cve-2026-77624",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-xx8h-gw9m-m95p",
+          "url": "https://github.com/advisories/GHSA-xx8h-gw9m-m95p"
+        },
+        {
+          "title": "NVD — CVE-2026-77624",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77624"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/akuity/kargo/security/advisories/GHSA-xx8h-gw9m-m95p"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-62358",
+      "slug": "2026-12-maven-cve-2026-62358",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-62358.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "secon-tool: Signature Verification Bypass via Unsigned CMS Message",
+      "summary": "secon-tool: Signature Verification Bypass via Unsigned CMS Message",
+      "vendor": "Maven",
+      "product": "de.tk.opensource:secon-tool",
+      "cve": "CVE-2026-62358",
+      "operator_check": "Check whether de.tk.opensource:secon-tool is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.4%; percentile: 31%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for de.tk.opensource:secon-tool. Prioritize it with other application dependency updates, especially because EPSS places it in the 31% percentile.",
+      "tags": [
+        "cve-2026-62358",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-2c7x-4vwq-c58v",
+          "url": "https://github.com/advisories/GHSA-2c7x-4vwq-c58v"
+        },
+        {
+          "title": "NVD — CVE-2026-62358",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62358"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/DieTechniker/secon-tool/security/advisories/GHSA-2c7x-4vwq-c58v"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-81191",
+      "slug": "2026-12-maven-cve-2026-81191",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-81191.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Micronaut gRPC JSON proxy aggregates unbounded server-streaming responses into memory",
+      "summary": "Micronaut gRPC JSON proxy aggregates unbounded server-streaming responses into memory",
+      "vendor": "Maven",
+      "product": "io.micronaut.grpc:micronaut-protobuff-json-support",
+      "cve": "CVE-2026-81191",
+      "operator_check": "Check whether io.micronaut.grpc:micronaut-protobuff-json-support is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.6%; percentile: 77%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for io.micronaut.grpc:micronaut-protobuff-json-support. Prioritize it with other application dependency updates, especially because EPSS places it in the 77% percentile.",
+      "tags": [
+        "cve-2026-81191",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-mq5m-fmj8-28hr",
+          "url": "https://github.com/advisories/GHSA-mq5m-fmj8-28hr"
+        },
+        {
+          "title": "NVD — CVE-2026-81191",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81191"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/micronaut-projects/micronaut-grpc/security/advisories/GHSA-mq5m-fmj8-28hr"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-62678",
+      "slug": "2026-12-npm-cve-2026-62678",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-62678.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
+      "summary": "Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
+      "vendor": "npm",
+      "product": "kanban",
+      "cve": "CVE-2026-62678",
+      "operator_check": "Check whether kanban is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.7.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for kanban. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-62678",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-33x2-jv8j-4cxv",
+          "url": "https://github.com/advisories/GHSA-33x2-jv8j-4cxv"
+        },
+        {
+          "title": "NVD — CVE-2026-62678",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62678"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/cline/kanban/security/advisories/GHSA-33x2-jv8j-4cxv"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-82400",
+      "slug": "2026-12-npm-cve-2026-82400",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-82400.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid)",
+      "summary": "OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid)",
+      "vendor": "npm",
+      "product": "@opena2a/aim-sdk",
+      "cve": "CVE-2026-82400",
+      "operator_check": "Check whether @opena2a/aim-sdk is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.8%; percentile: 58%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @opena2a/aim-sdk. Prioritize it with other application dependency updates, especially because EPSS places it in the 58% percentile.",
+      "tags": [
+        "cve-2026-82400",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-m735-6r63-9h7q",
+          "url": "https://github.com/advisories/GHSA-m735-6r63-9h7q"
+        },
+        {
+          "title": "NVD — CVE-2026-82400",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82400"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/opena2a-org/agent-identity-management/security/advisories/GHSA-m735-6r63-9h7q"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-85273",
+      "slug": "2026-12-npm-cve-2026-85273",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-85273.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
+      "summary": "Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
+      "vendor": "npm",
+      "product": "braintrust",
+      "cve": "CVE-2026-85273",
+      "operator_check": "Check whether braintrust is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for braintrust. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-85273",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-h8xp-g5cq-35xw",
+          "url": "https://github.com/advisories/GHSA-h8xp-g5cq-35xw"
+        },
+        {
+          "title": "NVD — CVE-2026-85273",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85273"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/braintrustdata/braintrust-sdk-javascript/security/advisories/GHSA-h8xp-g5cq-35xw"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-nuget-cve-2026-133284",
+      "slug": "2026-12-nuget-cve-2026-133284",
+      "url": "https://www.patchbrief.org/items/2026-12-nuget-cve-2026-133284.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+      "summary": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+      "vendor": "NuGet",
+      "product": "Microsoft.NETCore.App.Runtime.linux-arm",
+      "cve": "CVE-2026-133284",
+      "operator_check": "Check whether Microsoft.NETCore.App.Runtime.linux-arm is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.5%; percentile: 44%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for Microsoft.NETCore.App.Runtime.linux-arm. Prioritize it with other application dependency updates, especially because EPSS places it in the 44% percentile.",
+      "tags": [
+        "cve-2026-133284",
+        "vendor-advisory",
+        "nuget",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-qq45-j3hf-6c4j",
+          "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j"
+        },
+        {
+          "title": "NVD — CVE-2026-133284",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133284"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/dotnet/runtime/security/advisories/GHSA-qq45-j3hf-6c4j"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-nuget-cve-2026-133290",
+      "slug": "2026-12-nuget-cve-2026-133290",
+      "url": "https://www.patchbrief.org/items/2026-12-nuget-cve-2026-133290.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Microsoft Security Advisory CVE-2026-133290 - ASP.NET Core Elevation of Privilege Vulnerability",
+      "summary": "Microsoft Security Advisory CVE-2026-133290 - ASP.NET Core Elevation of Privilege Vulnerability",
+      "vendor": "NuGet",
+      "product": "Microsoft.NETCore.App.Runtime.linux-arm",
+      "cve": "CVE-2026-133290",
+      "operator_check": "Check whether Microsoft.NETCore.App.Runtime.linux-arm is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.4%; percentile: 40%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for Microsoft.NETCore.App.Runtime.linux-arm. Prioritize it with other application dependency updates, especially because EPSS places it in the 40% percentile.",
+      "tags": [
+        "cve-2026-133290",
+        "vendor-advisory",
+        "nuget",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-h75v-rcgg-854x",
+          "url": "https://github.com/advisories/GHSA-h75v-rcgg-854x"
+        },
+        {
+          "title": "NVD — CVE-2026-133290",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133290"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/dotnet/runtime/security/advisories/GHSA-h75v-rcgg-854x"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-nuget-cve-2026-136570",
+      "slug": "2026-12-nuget-cve-2026-136570",
+      "url": "https://www.patchbrief.org/items/2026-12-nuget-cve-2026-136570.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+      "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+      "vendor": "NuGet",
+      "product": "Microsoft.NETCore.App.Runtime.win-arm64",
+      "cve": "CVE-2026-136570",
+      "operator_check": "Check whether Microsoft.NETCore.App.Runtime.win-arm64 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.9%; percentile: 81%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for Microsoft.NETCore.App.Runtime.win-arm64. Prioritize it with other application dependency updates, especially because EPSS places it in the 81% percentile.",
+      "tags": [
+        "cve-2026-136570",
+        "vendor-advisory",
+        "nuget",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-mr7c-36pq-2g89",
+          "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+        },
+        {
+          "title": "NVD — CVE-2026-136570",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136570"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/dotnet/runtime/security/advisories/GHSA-mr7c-36pq-2g89"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-62980",
+      "slug": "2026-12-pypi-cve-2026-62980",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-62980.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals",
+      "summary": "Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals",
+      "vendor": "PyPI",
+      "product": "bracex",
+      "cve": "CVE-2026-62980",
+      "operator_check": "Check whether bracex is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.3%; percentile: 71%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for bracex. Prioritize it with other application dependency updates, especially because EPSS places it in the 71% percentile.",
+      "tags": [
+        "cve-2026-62980",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-88pj-cgpg-492r",
+          "url": "https://github.com/advisories/GHSA-88pj-cgpg-492r"
+        },
+        {
+          "title": "NVD — CVE-2026-62980",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62980"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/facelessuser/bracex/security/advisories/GHSA-88pj-cgpg-492r"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-62981",
+      "slug": "2026-12-pypi-cve-2026-62981",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-62981.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
+      "summary": "Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
+      "vendor": "PyPI",
+      "product": "bracex",
+      "cve": "CVE-2026-62981",
+      "operator_check": "Check whether bracex is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.9%; percentile: 62%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for bracex. Prioritize it with other application dependency updates, especially because EPSS places it in the 62% percentile.",
+      "tags": [
+        "cve-2026-62981",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-q3p5-v4g2-85hm",
+          "url": "https://github.com/advisories/GHSA-q3p5-v4g2-85hm"
+        },
+        {
+          "title": "NVD — CVE-2026-62981",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62981"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/facelessuser/bracex/security/advisories/GHSA-q3p5-v4g2-85hm"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-63185",
+      "slug": "2026-12-pypi-cve-2026-63185",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-63185.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces",
+      "summary": "Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces",
+      "vendor": "PyPI",
+      "product": "bracex",
+      "cve": "CVE-2026-63185",
+      "operator_check": "Check whether bracex is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.8%; percentile: 59%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for bracex. Prioritize it with other application dependency updates, especially because EPSS places it in the 59% percentile.",
+      "tags": [
+        "cve-2026-63185",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-f5rx-pv38-28f9",
+          "url": "https://github.com/advisories/GHSA-f5rx-pv38-28f9"
+        },
+        {
+          "title": "NVD — CVE-2026-63185",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63185"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/facelessuser/bracex/security/advisories/GHSA-f5rx-pv38-28f9"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-85276",
+      "slug": "2026-12-pypi-cve-2026-85276",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-85276.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
+      "summary": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
+      "vendor": "PyPI",
+      "product": "braintrust",
+      "cve": "CVE-2026-85276",
+      "operator_check": "Check whether braintrust is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for braintrust. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-85276",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-xwg7-7579-vg67",
+          "url": "https://github.com/advisories/GHSA-xwg7-7579-vg67"
+        },
+        {
+          "title": "NVD — CVE-2026-85276",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85276"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/braintrustdata/braintrust-sdk-python/security/advisories/GHSA-xwg7-7579-vg67"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-fortinet-cve-2026-147577",
+      "slug": "2026-12-fortinet-cve-2026-147577",
+      "url": "https://www.patchbrief.org/items/2026-12-fortinet-cve-2026-147577.html",
+      "date": "2026-12-10",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+      "vendor": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "cve": "CVE-2026-147577",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-147577 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-13. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-147577",
+        "kev",
+        "fortinet",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-147577",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-jetbrains-cve-2026-136858",
+      "slug": "2026-12-jetbrains-cve-2026-136858",
+      "url": "https://www.patchbrief.org/items/2026-12-jetbrains-cve-2026-136858.html",
+      "date": "2026-12-10",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+      "vendor": "JetBrains",
+      "product": "TeamCity",
+      "cve": "CVE-2026-136858",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-136858 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-13. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-136858",
+        "kev",
+        "jetbrains",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-136858",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-105519",
+      "slug": "2026-12-microsoft-cve-2026-105519",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-105519.html",
+      "date": "2026-12-10",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "cve": "CVE-2026-105519",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-105519 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-13. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-105519",
+        "kev",
+        "microsoft",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-105519",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-nuget-cve-2026-133289",
+      "slug": "2026-12-nuget-cve-2026-133289",
+      "url": "https://www.patchbrief.org/items/2026-12-nuget-cve-2026-133289.html",
+      "date": "2026-12-10",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability",
+      "summary": "Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability",
+      "vendor": "NuGet",
+      "product": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+      "cve": "CVE-2026-133289",
+      "operator_check": "Check whether Microsoft.AspNetCore.App.Runtime.win-arm64 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.1%; percentile: 68%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for Microsoft.AspNetCore.App.Runtime.win-arm64. Prioritize it with other application dependency updates, especially because EPSS places it in the 68% percentile.",
+      "tags": [
+        "cve-2026-133289",
+        "vendor-advisory",
+        "nuget",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-fq9x-gv3c-8fxr",
+          "url": "https://github.com/advisories/GHSA-fq9x-gv3c-8fxr"
+        },
+        {
+          "title": "NVD — CVE-2026-133289",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133289"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/dotnet/aspnetcore/security/advisories/GHSA-fq9x-gv3c-8fxr"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-nuget-cve-2026-133298",
+      "slug": "2026-12-nuget-cve-2026-133298",
+      "url": "https://www.patchbrief.org/items/2026-12-nuget-cve-2026-133298.html",
+      "date": "2026-12-10",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
+      "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
+      "vendor": "NuGet",
+      "product": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+      "cve": "CVE-2026-133298",
+      "operator_check": "Check whether Microsoft.AspNetCore.App.Runtime.win-arm64 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.4%; percentile: 73%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for Microsoft.AspNetCore.App.Runtime.win-arm64. Prioritize it with other application dependency updates, especially because EPSS places it in the 73% percentile.",
+      "tags": [
+        "cve-2026-133298",
+        "vendor-advisory",
+        "nuget",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-c35g-x539-955v",
+          "url": "https://github.com/advisories/GHSA-c35g-x539-955v"
+        },
+        {
+          "title": "NVD — CVE-2026-133298",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133298"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/dotnet/aspnetcore/security/advisories/GHSA-c35g-x539-955v"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-palo-alto-networks-cve-2026-0342",
+      "slug": "2026-12-palo-alto-networks-cve-2026-0342",
+      "url": "https://www.patchbrief.org/items/2026-12-palo-alto-networks-cve-2026-0342.html",
+      "date": "2026-12-10",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+      "vendor": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "cve": "CVE-2026-0342",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-0342 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-24. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-0342",
+        "kev",
+        "palo-alto-networks",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-0342",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-siyuan-cve-2026-149438",
+      "slug": "2026-12-siyuan-cve-2026-149438",
+      "url": "https://www.patchbrief.org/items/2026-12-siyuan-cve-2026-149438.html",
+      "date": "2026-12-10",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "SiYuan Desktop — CVE-2026-149438 (Critical)",
+      "summary": "SiYuan Desktop before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database view identifier rendered in view tabs. Attackers can deliver a crafted .sy.zip import that executes code with SiYuan process privileges when the victim opens the document.",
+      "vendor": "SiYuan",
+      "product": "Desktop",
+      "cve": "CVE-2026-149438",
+      "operator_check": "Review CVE-2026-149438 in your asset inventory. Apply patches per vendor guidance and verify Desktop is not exposed. CVSS score: 9.6.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.6) in SiYuan Desktop. Patch or mitigate promptly.",
+      "tags": [
+        "cve-2026-149438",
+        "vendor-advisory",
+        "siyuan",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-149438",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149438"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/siyuan-note/siyuan/commit/b136273db01bfd27493a9db5b15adb0856a527f9"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-wr57-qh52-42m4"
+        }
+      ]
+    },
     {
       "id": "2026-12-cisco-cve-2026-131530",
       "slug": "2026-12-cisco-cve-2026-131530",
@@ -1134,6 +1923,76 @@
         {
           "title": "Source reference",
           "url": "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-3hmc-phch-vq53"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-openl-cve-2026-147791",
+      "slug": "2026-12-openl-cve-2026-147791",
+      "url": "https://www.patchbrief.org/items/2026-12-openl-cve-2026-147791.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "OpenL Studio — CVE-2026-147791 (Critical)",
+      "summary": "OpenL Studio before 7.0.0 contains an expression language injection vulnerability in TableEditorDispatcher that allows unauthenticated remote attackers to execute arbitrary code by sending a request to a path containing /tableEditor/ under /faces/pages/public/. The dispatcher matches any request URI containing /tableEditor/, concatenates the remaining path into a Jakarta EL method expression and evaluates it, and /faces/pages/public/** is served with authentication disabled, so attackers can invoke arbitrary Java methods and run operating system commands as the OpenL service account.",
+      "vendor": "OpenL",
+      "product": "Studio",
+      "cve": "CVE-2026-147791",
+      "operator_check": "Review CVE-2026-147791 in your asset inventory. Apply patches per vendor guidance and verify Studio is not exposed. CVSS score: 9.8. EPSS probability: 2.0%; percentile: 82%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.8) in OpenL Studio. Patch or mitigate promptly. EPSS percentile: 82%.",
+      "tags": [
+        "cve-2026-147791",
+        "vendor-advisory",
+        "openl",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-147791",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147791"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://codeant.ai/security-research/cve-2026-147791-openl-studio-el-injection-rce"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/openl-tablets/openl-tablets/commit/7ab8ab25706460189f1d740c62c0e1e8a0a8e344"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-openl-cve-2026-147792",
+      "slug": "2026-12-openl-cve-2026-147792",
+      "url": "https://www.patchbrief.org/items/2026-12-openl-cve-2026-147792.html",
+      "date": "2026-12-09",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "OpenL Studio from 5.26.0 — CVE-2026-147792 (Critical)",
+      "summary": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/public/compare/xls. To build the comparison, XlsDiff2 runs the OpenL XlsBinder over each uploaded workbook, which evaluates Constants table cell values as Java expressions, and /web/public/** is served with authentication disabled, so attackers can run operating system commands as the OpenL service account.",
+      "vendor": "OpenL",
+      "product": "Studio from 5.26.0",
+      "cve": "CVE-2026-147792",
+      "operator_check": "Review CVE-2026-147792 in your asset inventory. Apply patches per vendor guidance and verify Studio from 5.26.0 is not exposed. CVSS score: 9.8. EPSS probability: 2.2%; percentile: 83%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.8) in OpenL Studio from 5.26.0. Patch or mitigate promptly. EPSS percentile: 83%.",
+      "tags": [
+        "cve-2026-147792",
+        "vendor-advisory",
+        "openl",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-147792",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://codeant.ai/security-research/cve-2026-147792-openl-studio-excel-compare-rce"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/openl-tablets/openl-tablets/commit/f91329bd25dd6e20768716e79b16060f449d8f6d"
         }
       ]
     },
