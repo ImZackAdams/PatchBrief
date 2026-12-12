@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-11T02:21:44Z",
-  "total_items": 2897,
+  "generated": "2026-12-12T02:11:49Z",
+  "total_items": 2915,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-11T02:21:44Z",
+    "generated": "2026-12-12T02:11:49Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,27 +17,27 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 10,
-        "started_at": "2026-12-11T02:21:26Z",
-        "finished_at": "2026-12-11T02:21:26Z"
+        "items_seen": 11,
+        "started_at": "2026-12-12T02:11:33Z",
+        "finished_at": "2026-12-12T02:11:34Z"
       },
       {
         "id": "msrc",
         "label": "Microsoft Security Update Guide",
         "role": "source",
         "status": "ok",
-        "items_seen": 25,
-        "started_at": "2026-12-11T02:21:26Z",
-        "finished_at": "2026-12-11T02:21:30Z"
+        "items_seen": 0,
+        "started_at": "2026-12-12T02:11:34Z",
+        "finished_at": "2026-12-12T02:11:34Z"
       },
       {
         "id": "nvd",
         "label": "NVD critical CVEs",
         "role": "source",
         "status": "ok",
-        "items_seen": 3,
-        "started_at": "2026-12-11T02:21:30Z",
-        "finished_at": "2026-12-11T02:21:37Z"
+        "items_seen": 2,
+        "started_at": "2026-12-12T02:11:34Z",
+        "finished_at": "2026-12-12T02:11:40Z"
       },
       {
         "id": "github_advisory",
@@ -45,17 +45,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 30,
-        "started_at": "2026-12-11T02:21:37Z",
-        "finished_at": "2026-12-11T02:21:38Z"
+        "started_at": "2026-12-12T02:11:40Z",
+        "finished_at": "2026-12-12T02:11:41Z"
       },
       {
         "id": "cert_vu",
         "label": "CERT/CC Vulnerability Notes",
         "role": "source",
         "status": "ok",
-        "items_seen": 1,
-        "started_at": "2026-12-11T02:21:38Z",
-        "finished_at": "2026-12-11T02:21:38Z"
+        "items_seen": 0,
+        "started_at": "2026-12-12T02:11:41Z",
+        "finished_at": "2026-12-12T02:11:41Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,215 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-11T02:21:38Z",
-        "finished_at": "2026-12-11T02:21:38Z"
+        "started_at": "2026-12-12T02:11:41Z",
+        "finished_at": "2026-12-12T02:11:42Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 61,
-        "started_at": "2026-12-11T02:21:38Z",
-        "finished_at": "2026-12-11T02:21:39Z"
+        "items_seen": 33,
+        "started_at": "2026-12-12T02:11:42Z",
+        "finished_at": "2026-12-12T02:11:42Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-composer-cve-2026-130175",
+      "slug": "2026-12-composer-cve-2026-130175",
+      "url": "https://www.patchbrief.org/items/2026-12-composer-cve-2026-130175.html",
+      "date": "2026-12-12",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurr...",
+      "summary": "Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess()",
+      "vendor": "Composer",
+      "product": "snipe/snipe-it",
+      "cve": "CVE-2026-130175",
+      "operator_check": "Check whether snipe/snipe-it is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.9%; percentile: 61%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for snipe/snipe-it. Prioritize it with other application dependency updates, especially because EPSS places it in the 61% percentile.",
+      "tags": [
+        "cve-2026-130175",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-8hq6-r8cw-gqwh",
+          "url": "https://github.com/advisories/GHSA-8hq6-r8cw-gqwh"
+        },
+        {
+          "title": "NVD — CVE-2026-130175",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130175"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/grokability/snipe-it/security/advisories/GHSA-8hq6-r8cw-gqwh"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-ghsa-hmvv-g278-4x95",
+      "slug": "2026-12-npm-ghsa-hmvv-g278-4x95",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-ghsa-hmvv-g278-4x95.html",
+      "date": "2026-12-12",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "Convex-dev/auth: Account takeover via verification-code brute force",
+      "summary": "Convex-dev/auth: Account takeover via verification-code brute force",
+      "vendor": "npm",
+      "product": "@convex-dev/auth",
+      "cve": null,
+      "operator_check": "Check whether @convex-dev/auth is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 9.3.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @convex-dev/auth. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-hmvv-g278-4x95",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-hmvv-g278-4x95",
+          "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/convex/convex-auth/security/advisories/GHSA-hmvv-g278-4x95"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-ghsa-p8mc-r577-q897",
+      "slug": "2026-12-npm-ghsa-p8mc-r577-q897",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-ghsa-p8mc-r577-q897.html",
+      "date": "2026-12-12",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
+      "summary": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
+      "vendor": "npm",
+      "product": "convex",
+      "cve": null,
+      "operator_check": "Check whether convex is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.7.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for convex. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-p8mc-r577-q897",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-p8mc-r577-q897",
+          "url": "https://github.com/advisories/GHSA-p8mc-r577-q897"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/convex/convex-backend/security/advisories/GHSA-p8mc-r577-q897"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-ghsa-qw8j-4xj7-6f28",
+      "slug": "2026-12-npm-ghsa-qw8j-4xj7-6f28",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-ghsa-qw8j-4xj7-6f28.html",
+      "date": "2026-12-12",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
+      "summary": "convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
+      "vendor": "npm",
+      "product": "convex",
+      "cve": null,
+      "operator_check": "Check whether convex is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.7.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for convex. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-qw8j-4xj7-6f28",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-qw8j-4xj7-6f28",
+          "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/convex/convex-backend/security/advisories/GHSA-qw8j-4xj7-6f28"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-nuget-cve-2026-139922",
+      "slug": "2026-12-nuget-cve-2026-139922",
+      "url": "https://www.patchbrief.org/items/2026-12-nuget-cve-2026-139922.html",
+      "date": "2026-12-12",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "msquic: Remote pre-auth QUIC path-compaction UAF leading to SYSTEM DoS",
+      "summary": "msquic: Remote pre-auth QUIC path-compaction UAF leading to SYSTEM DoS",
+      "vendor": "NuGet",
+      "product": "microsoft.native.quic.msquic.schannel",
+      "cve": "CVE-2026-139922",
+      "operator_check": "Check whether microsoft.native.quic.msquic.schannel is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.4%; percentile: 74%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for microsoft.native.quic.msquic.schannel. Prioritize it with other application dependency updates, especially because EPSS places it in the 74% percentile.",
+      "tags": [
+        "cve-2026-139922",
+        "vendor-advisory",
+        "nuget",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-cq3q-3qc2-2cpx",
+          "url": "https://github.com/advisories/GHSA-cq3q-3qc2-2cpx"
+        },
+        {
+          "title": "NVD — CVE-2026-139922",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139922"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/microsoft/msquic/security/advisories/GHSA-cq3q-3qc2-2cpx"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-nuget-ghsa-g8h8-gjm6-rcx9",
+      "slug": "2026-12-nuget-ghsa-g8h8-gjm6-rcx9",
+      "url": "https://www.patchbrief.org/items/2026-12-nuget-ghsa-g8h8-gjm6-rcx9.html",
+      "date": "2026-12-12",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Microsoft Security Advisory CVE-2026-139922 - Microsoft QUIC Remote Code Execution Vulnerability",
+      "summary": "Microsoft Security Advisory CVE-2026-139922 - Microsoft QUIC Remote Code Execution Vulnerability",
+      "vendor": "NuGet",
+      "product": "Microsoft.NETCore.App.Runtime.win-arm64",
+      "cve": null,
+      "operator_check": "Check whether Microsoft.NETCore.App.Runtime.win-arm64 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for Microsoft.NETCore.App.Runtime.win-arm64. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-g8h8-gjm6-rcx9",
+        "vendor-advisory",
+        "nuget",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-g8h8-gjm6-rcx9",
+          "url": "https://github.com/advisories/GHSA-g8h8-gjm6-rcx9"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/dotnet/runtime/security/advisories/GHSA-g8h8-gjm6-rcx9"
+        }
+      ]
+    },
     {
       "id": "2026-12-composer-cve-2026-77402",
       "slug": "2026-12-composer-cve-2026-77402",
@@ -180,6 +374,41 @@
         {
           "title": "Source reference",
           "url": "https://github.com/kubeflow/hub/security/advisories/GHSA-r7g8-78wq-m666"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-77566",
+      "slug": "2026-12-go-cve-2026-77566",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-77566.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "DevGuard: Cross-tenant webhook hijacking and deletion: missing organization-ownership check on webhook update/delete",
+      "summary": "DevGuard: Cross-tenant webhook hijacking and deletion: missing organization-ownership check on webhook update/delete",
+      "vendor": "Go",
+      "product": "github.com/l3montree-dev/devguard",
+      "cve": "CVE-2026-77566",
+      "operator_check": "Check whether github.com/l3montree-dev/devguard is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.7. EPSS probability: 0.6%; percentile: 52%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/l3montree-dev/devguard. Prioritize it with other application dependency updates, especially because EPSS places it in the 52% percentile.",
+      "tags": [
+        "cve-2026-77566",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-gxhm-8569-26mq",
+          "url": "https://github.com/advisories/GHSA-gxhm-8569-26mq"
+        },
+        {
+          "title": "NVD — CVE-2026-77566",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77566"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/l3montree-dev/devguard/security/advisories/GHSA-gxhm-8569-26mq"
         }
       ]
     },
@@ -394,6 +623,200 @@
       ]
     },
     {
+      "id": "2026-12-npm-cve-2026-95857",
+      "slug": "2026-12-npm-cve-2026-95857",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-95857.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "CircleCI MCP Server: Path Traversal / Arbitrary File Write",
+      "summary": "CircleCI MCP Server: Path Traversal / Arbitrary File Write",
+      "vendor": "npm",
+      "product": "@circleci/mcp-server-circleci",
+      "cve": "CVE-2026-95857",
+      "operator_check": "Check whether @circleci/mcp-server-circleci is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.8%; percentile: 57%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @circleci/mcp-server-circleci. Prioritize it with other application dependency updates, especially because EPSS places it in the 57% percentile.",
+      "tags": [
+        "cve-2026-95857",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-4pxc-9x5p-39fc",
+          "url": "https://github.com/advisories/GHSA-4pxc-9x5p-39fc"
+        },
+        {
+          "title": "NVD — CVE-2026-95857",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95857"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/CircleCI-Public/mcp-server-circleci/security/advisories/GHSA-4pxc-9x5p-39fc"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-95858",
+      "slug": "2026-12-npm-cve-2026-95858",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-95858.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Ho...",
+      "summary": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
+      "vendor": "npm",
+      "product": "@circleci/mcp-server-circleci",
+      "cve": "CVE-2026-95858",
+      "operator_check": "Check whether @circleci/mcp-server-circleci is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 9.0. EPSS probability: 0.3%; percentile: 29%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @circleci/mcp-server-circleci. Prioritize it with other application dependency updates, especially because EPSS places it in the 29% percentile.",
+      "tags": [
+        "cve-2026-95858",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-xv5j-cwgj-22r4",
+          "url": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4"
+        },
+        {
+          "title": "NVD — CVE-2026-95858",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95858"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/CircleCI-Public/mcp-server-circleci/security/advisories/GHSA-xv5j-cwgj-22r4"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-ghsa-3422-566c-6jgv",
+      "slug": "2026-12-npm-ghsa-3422-566c-6jgv",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-ghsa-3422-566c-6jgv.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
+      "summary": "d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
+      "vendor": "npm",
+      "product": "@wbce-d9/api",
+      "cve": null,
+      "operator_check": "Check whether @wbce-d9/api is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @wbce-d9/api. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-3422-566c-6jgv",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-3422-566c-6jgv",
+          "url": "https://github.com/advisories/GHSA-3422-566c-6jgv"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-3422-566c-6jgv"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-ghsa-g5c8-w9fp-h5vm",
+      "slug": "2026-12-npm-ghsa-g5c8-w9fp-h5vm",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-ghsa-g5c8-w9fp-h5vm.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "convex-helpers stream and paginator cursors can bypass index range constraints",
+      "summary": "convex-helpers stream and paginator cursors can bypass index range constraints",
+      "vendor": "npm",
+      "product": "convex-helpers",
+      "cve": null,
+      "operator_check": "Check whether convex-helpers is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.8.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for convex-helpers. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-g5c8-w9fp-h5vm",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-g5c8-w9fp-h5vm",
+          "url": "https://github.com/advisories/GHSA-g5c8-w9fp-h5vm"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/get-convex/convex-helpers/security/advisories/GHSA-g5c8-w9fp-h5vm"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-ghsa-vj8w-6ggc-jp53",
+      "slug": "2026-12-npm-ghsa-vj8w-6ggc-jp53",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-ghsa-vj8w-6ggc-jp53.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
+      "summary": "d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
+      "vendor": "npm",
+      "product": "@wbce-d9/api",
+      "cve": null,
+      "operator_check": "Check whether @wbce-d9/api is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @wbce-d9/api. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-vj8w-6ggc-jp53",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-vj8w-6ggc-jp53",
+          "url": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-vj8w-6ggc-jp53"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-ghsa-x6rf-prwv-q8pp",
+      "slug": "2026-12-npm-ghsa-x6rf-prwv-q8pp",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-ghsa-x6rf-prwv-q8pp.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
+      "summary": "d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
+      "vendor": "npm",
+      "product": "@wbce-d9/api",
+      "cve": null,
+      "operator_check": "Check whether @wbce-d9/api is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @wbce-d9/api. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-x6rf-prwv-q8pp",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-x6rf-prwv-q8pp",
+          "url": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-x6rf-prwv-q8pp"
+        }
+      ]
+    },
+    {
       "id": "2026-12-nuget-cve-2026-133284",
       "slug": "2026-12-nuget-cve-2026-133284",
       "url": "https://www.patchbrief.org/items/2026-12-nuget-cve-2026-133284.html",
@@ -464,6 +887,41 @@
       ]
     },
     {
+      "id": "2026-12-nuget-cve-2026-135352",
+      "slug": "2026-12-nuget-cve-2026-135352",
+      "url": "https://www.patchbrief.org/items/2026-12-nuget-cve-2026-135352.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
+      "summary": "MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
+      "vendor": "NuGet",
+      "product": "microsoft.native.quic.msquic.schannel",
+      "cve": "CVE-2026-135352",
+      "operator_check": "Check whether microsoft.native.quic.msquic.schannel is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 2.5%; percentile: 85%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for microsoft.native.quic.msquic.schannel. Prioritize it with other application dependency updates, especially because EPSS places it in the 85% percentile.",
+      "tags": [
+        "cve-2026-135352",
+        "vendor-advisory",
+        "nuget",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-4jrm-58g5-fxfv",
+          "url": "https://github.com/advisories/GHSA-4jrm-58g5-fxfv"
+        },
+        {
+          "title": "NVD — CVE-2026-135352",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135352"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/dotnet/runtime/security/advisories/GHSA-xgmw-vgg5-rr4v"
+        }
+      ]
+    },
+    {
       "id": "2026-12-nuget-cve-2026-136570",
       "slug": "2026-12-nuget-cve-2026-136570",
       "url": "https://www.patchbrief.org/items/2026-12-nuget-cve-2026-136570.html",
@@ -495,6 +953,72 @@
         {
           "title": "Source reference",
           "url": "https://github.com/dotnet/runtime/security/advisories/GHSA-mr7c-36pq-2g89"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-nuget-cve-2026-149199",
+      "slug": "2026-12-nuget-cve-2026-149199",
+      "url": "https://www.patchbrief.org/items/2026-12-nuget-cve-2026-149199.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "CliInvoke has argument injection via missing option terminator in RunnerConfigurationFactory non-shell branch",
+      "summary": "CliInvoke has argument injection via missing option terminator in RunnerConfigurationFactory non-shell branch",
+      "vendor": "NuGet",
+      "product": "CliInvoke",
+      "cve": "CVE-2026-149199",
+      "operator_check": "Check whether CliInvoke is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for CliInvoke. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-149199",
+        "vendor-advisory",
+        "nuget",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-h4rx-7jm8-fr3g",
+          "url": "https://github.com/advisories/GHSA-h4rx-7jm8-fr3g"
+        },
+        {
+          "title": "NVD — CVE-2026-149199",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149199"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/alastairlundy/CliInvoke/security/advisories/GHSA-h4rx-7jm8-fr3g"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-nuget-ghsa-xgmw-vgg5-rr4v",
+      "slug": "2026-12-nuget-ghsa-xgmw-vgg5-rr4v",
+      "url": "https://www.patchbrief.org/items/2026-12-nuget-ghsa-xgmw-vgg5-rr4v.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
+      "summary": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
+      "vendor": "NuGet",
+      "product": "Microsoft.NETCore.App.Runtime.win-arm64",
+      "cve": null,
+      "operator_check": "Check whether Microsoft.NETCore.App.Runtime.win-arm64 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for Microsoft.NETCore.App.Runtime.win-arm64. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-xgmw-vgg5-rr4v",
+        "vendor-advisory",
+        "nuget",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-xgmw-vgg5-rr4v",
+          "url": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/dotnet/runtime/security/advisories/GHSA-xgmw-vgg5-rr4v"
         }
       ]
     },
@@ -635,6 +1159,72 @@
         {
           "title": "Source reference",
           "url": "https://github.com/braintrustdata/braintrust-sdk-python/security/advisories/GHSA-xwg7-7579-vg67"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-rust-cve-2026-87007",
+      "slug": "2026-12-rust-cve-2026-87007",
+      "url": "https://www.patchbrief.org/items/2026-12-rust-cve-2026-87007.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "fastCRW: SSRF via JS-Rendering (CDP) Tiers Bypasses URL Safety Filter in crw Allows Attacker to Read Internal Network...",
+      "summary": "fastCRW: SSRF via JS-Rendering (CDP) Tiers Bypasses URL Safety Filter in crw Allows Attacker to Read Internal Network Responses via Open Redirect",
+      "vendor": "Rust",
+      "product": "crw-renderer",
+      "cve": "CVE-2026-87007",
+      "operator_check": "Check whether crw-renderer is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.3%; percentile: 72%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for crw-renderer. Prioritize it with other application dependency updates, especially because EPSS places it in the 72% percentile.",
+      "tags": [
+        "cve-2026-87007",
+        "vendor-advisory",
+        "rust",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-5jp3-339h-vxqw",
+          "url": "https://github.com/advisories/GHSA-5jp3-339h-vxqw"
+        },
+        {
+          "title": "NVD — CVE-2026-87007",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87007"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/fastcrw/crw/security/advisories/GHSA-5jp3-339h-vxqw"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-vite-cve-2026-140097",
+      "slug": "2026-12-vite-cve-2026-140097",
+      "url": "https://www.patchbrief.org/items/2026-12-vite-cve-2026-140097.html",
+      "date": "2026-12-11",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "vendor": "Vite",
+      "product": "Vite",
+      "cve": "CVE-2026-140097",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-140097 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-14. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-140097",
+        "kev",
+        "vite",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-140097",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
         }
       ]
     },
