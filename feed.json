@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-12T02:11:49Z",
-  "total_items": 2915,
+  "generated": "2026-12-13T00:55:43Z",
+  "total_items": 2920,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-12T02:11:49Z",
+    "generated": "2026-12-13T00:55:43Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 11,
-        "started_at": "2026-12-12T02:11:33Z",
-        "finished_at": "2026-12-12T02:11:34Z"
+        "items_seen": 5,
+        "started_at": "2026-12-13T00:55:27Z",
+        "finished_at": "2026-12-13T00:55:28Z"
       },
       {
         "id": "msrc",
@@ -27,17 +27,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-12T02:11:34Z",
-        "finished_at": "2026-12-12T02:11:34Z"
+        "started_at": "2026-12-13T00:55:28Z",
+        "finished_at": "2026-12-13T00:55:28Z"
       },
       {
         "id": "nvd",
         "label": "NVD critical CVEs",
         "role": "source",
         "status": "ok",
-        "items_seen": 2,
-        "started_at": "2026-12-12T02:11:34Z",
-        "finished_at": "2026-12-12T02:11:40Z"
+        "items_seen": 0,
+        "started_at": "2026-12-13T00:55:28Z",
+        "finished_at": "2026-12-13T00:55:34Z"
       },
       {
         "id": "github_advisory",
@@ -45,8 +45,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 30,
-        "started_at": "2026-12-12T02:11:40Z",
-        "finished_at": "2026-12-12T02:11:41Z"
+        "started_at": "2026-12-13T00:55:34Z",
+        "finished_at": "2026-12-13T00:55:35Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-12T02:11:41Z",
-        "finished_at": "2026-12-12T02:11:41Z"
+        "started_at": "2026-12-13T00:55:35Z",
+        "finished_at": "2026-12-13T00:55:35Z"
       },
       {
         "id": "exploitdb",
@@ -63,17 +63,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-12T02:11:41Z",
-        "finished_at": "2026-12-12T02:11:42Z"
+        "started_at": "2026-12-13T00:55:35Z",
+        "finished_at": "2026-12-13T00:55:36Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 33,
-        "started_at": "2026-12-12T02:11:42Z",
-        "finished_at": "2026-12-12T02:11:42Z"
+        "items_seen": 25,
+        "started_at": "2026-12-13T00:55:36Z",
+        "finished_at": "2026-12-13T00:55:36Z"
       }
     ]
   },
@@ -448,6 +448,111 @@
       ]
     },
     {
+      "id": "2026-12-go-cve-2026-85280",
+      "slug": "2026-12-go-cve-2026-85280",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-85280.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "go-openapi swag: Uncontrolled resource consumption via YAML anchor/alias expansion in YAMLToJSON (\"billion laughs\") (...",
+      "summary": "go-openapi swag: Uncontrolled resource consumption via YAML anchor/alias expansion in YAMLToJSON (\"billion laughs\") (DoS)",
+      "vendor": "Go",
+      "product": "github.com/go-openapi/swag/yamlutils",
+      "cve": "CVE-2026-85280",
+      "operator_check": "Check whether github.com/go-openapi/swag/yamlutils is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.2. EPSS probability: 0.6%; percentile: 48%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/go-openapi/swag/yamlutils. Prioritize it with other application dependency updates, especially because EPSS places it in the 48% percentile.",
+      "tags": [
+        "cve-2026-85280",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-hwp8-w8pv-xq8f",
+          "url": "https://github.com/advisories/GHSA-hwp8-w8pv-xq8f"
+        },
+        {
+          "title": "NVD — CVE-2026-85280",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85280"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/go-openapi/swag/security/advisories/GHSA-hwp8-w8pv-xq8f"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-85997",
+      "slug": "2026-12-go-cve-2026-85997",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-85997.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "sdns: Ghost-domain attack with prefetch after parent delegation withdrawal",
+      "summary": "sdns: Ghost-domain attack with prefetch after parent delegation withdrawal",
+      "vendor": "Go",
+      "product": "github.com/semihalev/sdns",
+      "cve": "CVE-2026-85997",
+      "operator_check": "Check whether github.com/semihalev/sdns is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.2. EPSS probability: 1.1%; percentile: 68%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/semihalev/sdns. Prioritize it with other application dependency updates, especially because EPSS places it in the 68% percentile.",
+      "tags": [
+        "cve-2026-85997",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-mqfw-f48p-2vc8",
+          "url": "https://github.com/advisories/GHSA-mqfw-f48p-2vc8"
+        },
+        {
+          "title": "NVD — CVE-2026-85997",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85997"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/semihalev/sdns/security/advisories/GHSA-mqfw-f48p-2vc8"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-85998",
+      "slug": "2026-12-go-cve-2026-85998",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-85998.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "sdns: CD-bit query poisons shared cache - Bogus records served to validating (CD=0) clients",
+      "summary": "sdns: CD-bit query poisons shared cache - Bogus records served to validating (CD=0) clients",
+      "vendor": "Go",
+      "product": "github.com/semihalev/sdns",
+      "cve": "CVE-2026-85998",
+      "operator_check": "Check whether github.com/semihalev/sdns is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.4%; percentile: 38%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/semihalev/sdns. Prioritize it with other application dependency updates, especially because EPSS places it in the 38% percentile.",
+      "tags": [
+        "cve-2026-85998",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-g5mh-6738-qgh9",
+          "url": "https://github.com/advisories/GHSA-g5mh-6738-qgh9"
+        },
+        {
+          "title": "NVD — CVE-2026-85998",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85998"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/semihalev/sdns/security/advisories/GHSA-g5mh-6738-qgh9"
+        }
+      ]
+    },
+    {
       "id": "2026-12-maven-cve-2026-62358",
       "slug": "2026-12-maven-cve-2026-62358",
       "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-62358.html",
@@ -553,6 +658,41 @@
       ]
     },
     {
+      "id": "2026-12-npm-cve-2026-67532",
+      "slug": "2026-12-npm-cve-2026-67532",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-67532.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+      "summary": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+      "vendor": "npm",
+      "product": "@frontmcp/auth",
+      "cve": "CVE-2026-67532",
+      "operator_check": "Check whether @frontmcp/auth is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.7%; percentile: 54%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @frontmcp/auth. Prioritize it with other application dependency updates, especially because EPSS places it in the 54% percentile.",
+      "tags": [
+        "cve-2026-67532",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-hvvp-67p3-j379",
+          "url": "https://github.com/advisories/GHSA-hvvp-67p3-j379"
+        },
+        {
+          "title": "NVD — CVE-2026-67532",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67532"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/agentfront/frontmcp/security/advisories/GHSA-hvvp-67p3-j379"
+        }
+      ]
+    },
+    {
       "id": "2026-12-npm-cve-2026-82400",
       "slug": "2026-12-npm-cve-2026-82400",
       "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-82400.html",
@@ -619,6 +759,41 @@
         {
           "title": "Source reference",
           "url": "https://github.com/braintrustdata/braintrust-sdk-javascript/security/advisories/GHSA-h8xp-g5cq-35xw"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-85710",
+      "slug": "2026-12-npm-cve-2026-85710",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-85710.html",
+      "date": "2026-12-11",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
+      "summary": "middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
+      "vendor": "npm",
+      "product": "middleware-if-unless",
+      "cve": "CVE-2026-85710",
+      "operator_check": "Check whether middleware-if-unless is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.1%; percentile: 67%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for middleware-if-unless. Prioritize it with other application dependency updates, especially because EPSS places it in the 67% percentile.",
+      "tags": [
+        "cve-2026-85710",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-qh3v-q696-68m4",
+          "url": "https://github.com/advisories/GHSA-qh3v-q696-68m4"
+        },
+        {
+          "title": "NVD — CVE-2026-85710",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85710"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/BackendStack21/middleware-if-unless/security/advisories/GHSA-qh3v-q696-68m4"
         }
       ]
     },
