@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-14T00:34:44Z",
-  "total_items": 2920,
+  "generated": "2026-12-15T06:12:27Z",
+  "total_items": 2927,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-14T00:34:44Z",
+    "generated": "2026-12-15T06:12:27Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 1,
-        "started_at": "2026-12-14T00:34:28Z",
-        "finished_at": "2026-12-14T00:34:28Z"
+        "items_seen": 0,
+        "started_at": "2026-12-15T06:12:14Z",
+        "finished_at": "2026-12-15T06:12:14Z"
       },
       {
         "id": "msrc",
@@ -27,26 +27,26 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-14T00:34:28Z",
-        "finished_at": "2026-12-14T00:34:29Z"
+        "started_at": "2026-12-15T06:12:14Z",
+        "finished_at": "2026-12-15T06:12:14Z"
       },
       {
         "id": "nvd",
         "label": "NVD critical CVEs",
         "role": "source",
         "status": "ok",
-        "items_seen": 0,
-        "started_at": "2026-12-14T00:34:29Z",
-        "finished_at": "2026-12-14T00:34:35Z"
+        "items_seen": 1,
+        "started_at": "2026-12-15T06:12:14Z",
+        "finished_at": "2026-12-15T06:12:20Z"
       },
       {
         "id": "github_advisory",
         "label": "GitHub Security Advisories",
         "role": "source",
         "status": "ok",
-        "items_seen": 30,
-        "started_at": "2026-12-14T00:34:35Z",
-        "finished_at": "2026-12-14T00:34:36Z"
+        "items_seen": 12,
+        "started_at": "2026-12-15T06:12:20Z",
+        "finished_at": "2026-12-15T06:12:21Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-14T00:34:36Z",
-        "finished_at": "2026-12-14T00:34:36Z"
+        "started_at": "2026-12-15T06:12:21Z",
+        "finished_at": "2026-12-15T06:12:21Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,251 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-14T00:34:36Z",
-        "finished_at": "2026-12-14T00:34:37Z"
+        "started_at": "2026-12-15T06:12:21Z",
+        "finished_at": "2026-12-15T06:12:22Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 21,
-        "started_at": "2026-12-14T00:34:37Z",
-        "finished_at": "2026-12-14T00:34:37Z"
+        "items_seen": 5,
+        "started_at": "2026-12-15T06:12:22Z",
+        "finished_at": "2026-12-15T06:12:22Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-npm-cve-2026-150442",
+      "slug": "2026-12-npm-cve-2026-150442",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-150442.html",
+      "date": "2026-12-14",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+      "summary": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+      "vendor": "npm",
+      "product": "tedious",
+      "cve": "CVE-2026-150442",
+      "operator_check": "Check whether tedious is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.2. EPSS probability: 0.7%; percentile: 55%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for tedious. Prioritize it with other application dependency updates, especially because EPSS places it in the 55% percentile.",
+      "tags": [
+        "cve-2026-150442",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-2mw9-3rwf-qwcg",
+          "url": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg"
+        },
+        {
+          "title": "NVD — CVE-2026-150442",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150442"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/tediousjs/tedious/security/advisories/GHSA-2mw9-3rwf-qwcg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-150447",
+      "slug": "2026-12-npm-cve-2026-150447",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-150447.html",
+      "date": "2026-12-14",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "parse-nested-form-data vulnerable to denial of service via large array indices",
+      "summary": "parse-nested-form-data vulnerable to denial of service via large array indices",
+      "vendor": "npm",
+      "product": "parse-nested-form-data",
+      "cve": "CVE-2026-150447",
+      "operator_check": "Check whether parse-nested-form-data is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.0%; percentile: 66%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for parse-nested-form-data. Prioritize it with other application dependency updates, especially because EPSS places it in the 66% percentile.",
+      "tags": [
+        "cve-2026-150447",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-27g4-8gfp-mm2j",
+          "url": "https://github.com/advisories/GHSA-27g4-8gfp-mm2j"
+        },
+        {
+          "title": "NVD — CVE-2026-150447",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150447"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/milamer/parse-nested-form-data/security/advisories/GHSA-27g4-8gfp-mm2j"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-ghsa-579h-4cfp-fh53",
+      "slug": "2026-12-npm-ghsa-579h-4cfp-fh53",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-ghsa-579h-4cfp-fh53.html",
+      "date": "2026-12-14",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
+      "summary": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
+      "vendor": "npm",
+      "product": "@convex-dev/auth",
+      "cve": null,
+      "operator_check": "Check whether @convex-dev/auth is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @convex-dev/auth. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-579h-4cfp-fh53",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-579h-4cfp-fh53",
+          "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/get-convex/convex-auth/security/advisories/GHSA-579h-4cfp-fh53"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-ghsa-8294-qrgq-r2pw",
+      "slug": "2026-12-npm-ghsa-8294-qrgq-r2pw",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-ghsa-8294-qrgq-r2pw.html",
+      "date": "2026-12-14",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+      "summary": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+      "vendor": "npm",
+      "product": "@convex-dev/auth",
+      "cve": null,
+      "operator_check": "Check whether @convex-dev/auth is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 9.3.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @convex-dev/auth. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-8294-qrgq-r2pw",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-8294-qrgq-r2pw",
+          "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/convex/convex-auth/security/advisories/GHSA-8294-qrgq-r2pw"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-ghsa-v5f6-vr9p-5pr6",
+      "slug": "2026-12-npm-ghsa-v5f6-vr9p-5pr6",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-ghsa-v5f6-vr9p-5pr6.html",
+      "date": "2026-12-14",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "Convex Auth v1: Account takeover with phone sign-in",
+      "summary": "Convex Auth v1: Account takeover with phone sign-in",
+      "vendor": "npm",
+      "product": "@convex-dev/auth",
+      "cve": null,
+      "operator_check": "Check whether @convex-dev/auth is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 9.3.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for @convex-dev/auth. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-v5f6-vr9p-5pr6",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-v5f6-vr9p-5pr6",
+          "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/convex/convex-auth/security/advisories/GHSA-v5f6-vr9p-5pr6"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-ghsa-x7w9-v9f4-288p",
+      "slug": "2026-12-npm-ghsa-x7w9-v9f4-288p",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-ghsa-x7w9-v9f4-288p.html",
+      "date": "2026-12-14",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
+      "summary": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
+      "vendor": "npm",
+      "product": "convex",
+      "cve": null,
+      "operator_check": "Check whether convex is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.7.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for convex. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-x7w9-v9f4-288p",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-x7w9-v9f4-288p",
+          "url": "https://github.com/advisories/GHSA-x7w9-v9f4-288p"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/convex/convex-backend/security/advisories/GHSA-x7w9-v9f4-288p"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-d-link-cve-2026-151073",
+      "slug": "2026-12-d-link-cve-2026-151073",
+      "url": "https://www.patchbrief.org/items/2026-12-d-link-cve-2026-151073.html",
+      "date": "2026-12-13",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "D-Link DIR-820LW rev A1 firmware — CVE-2026-151073 (Critical)",
+      "summary": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. Unauthenticated attackers can send a crafted request with api_name=login and an api_page value containing shell metacharacters to execute arbitrary commands as root.",
+      "vendor": "D-Link",
+      "product": "DIR-820LW rev A1 firmware",
+      "cve": "CVE-2026-151073",
+      "operator_check": "Review CVE-2026-151073 in your asset inventory. Apply patches per vendor guidance and verify DIR-820LW rev A1 firmware is not exposed. CVSS score: 9.8. EPSS probability: 10.2%; percentile: 96%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.8) in D-Link DIR-820LW rev A1 firmware. Patch or mitigate promptly. EPSS percentile: 96%.",
+      "tags": [
+        "cve-2026-151073",
+        "vendor-advisory",
+        "d-link",
+        "nvd",
+        "high-epss"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-151073",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151073"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/V0idTr4ce/iot-security-advisories/blob/bcaa37f7e033a77b761d6f8e58eeb1e376473cf0/github_public_refs/d-link/dir-820lw/2026.12.13-d-link-dir-820lw-mydlink-dispatcher-api-page-command-injection.md"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10264"
+        }
+      ]
+    },
     {
       "id": "2026-12-composer-cve-2026-130175",
       "slug": "2026-12-composer-cve-2026-130175",
