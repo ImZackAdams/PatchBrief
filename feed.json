@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-15T07:16:22Z",
-  "total_items": 2927,
+  "generated": "2026-12-16T04:09:07Z",
+  "total_items": 2938,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-15T07:16:22Z",
+    "generated": "2026-12-16T04:09:07Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 0,
-        "started_at": "2026-12-15T06:12:14Z",
-        "finished_at": "2026-12-15T06:12:14Z"
+        "items_seen": 2,
+        "started_at": "2026-12-16T04:08:51Z",
+        "finished_at": "2026-12-16T04:08:52Z"
       },
       {
         "id": "msrc",
@@ -27,8 +27,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-15T06:12:14Z",
-        "finished_at": "2026-12-15T06:12:14Z"
+        "started_at": "2026-12-16T04:08:52Z",
+        "finished_at": "2026-12-16T04:08:52Z"
       },
       {
         "id": "nvd",
@@ -36,26 +36,26 @@
         "role": "source",
         "status": "ok",
         "items_seen": 1,
-        "started_at": "2026-12-15T06:12:14Z",
-        "finished_at": "2026-12-15T06:12:20Z"
+        "started_at": "2026-12-16T04:08:52Z",
+        "finished_at": "2026-12-16T04:08:59Z"
       },
       {
         "id": "github_advisory",
         "label": "GitHub Security Advisories",
         "role": "source",
         "status": "ok",
-        "items_seen": 12,
-        "started_at": "2026-12-15T06:12:20Z",
-        "finished_at": "2026-12-15T06:12:21Z"
+        "items_seen": 11,
+        "started_at": "2026-12-16T04:08:59Z",
+        "finished_at": "2026-12-16T04:09:00Z"
       },
       {
         "id": "cert_vu",
         "label": "CERT/CC Vulnerability Notes",
         "role": "source",
         "status": "ok",
-        "items_seen": 0,
-        "started_at": "2026-12-15T06:12:21Z",
-        "finished_at": "2026-12-15T06:12:21Z"
+        "items_seen": 3,
+        "started_at": "2026-12-16T04:09:00Z",
+        "finished_at": "2026-12-16T04:09:00Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,367 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-15T06:12:21Z",
-        "finished_at": "2026-12-15T06:12:22Z"
+        "started_at": "2026-12-16T04:09:00Z",
+        "finished_at": "2026-12-16T04:09:01Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 5,
-        "started_at": "2026-12-15T06:12:22Z",
-        "finished_at": "2026-12-15T06:12:22Z"
+        "items_seen": 8,
+        "started_at": "2026-12-16T04:09:01Z",
+        "finished_at": "2026-12-16T04:09:01Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-broadcom-cve-2026-123903",
+      "slug": "2026-12-broadcom-cve-2026-123903",
+      "url": "https://www.patchbrief.org/items/2026-12-broadcom-cve-2026-123903.html",
+      "date": "2026-12-15",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter Server",
+      "cve": "CVE-2026-123903",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-123903 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-18. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-123903",
+        "kev",
+        "broadcom",
+        "cisa-kev",
+        "high-epss"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-123903",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-erlang-cve-2026-56810",
+      "slug": "2026-12-erlang-cve-2026-56810",
+      "url": "https://www.patchbrief.org/items/2026-12-erlang-cve-2026-56810.html",
+      "date": "2026-12-15",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
+      "summary": "Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
+      "vendor": "erlang",
+      "product": "mint",
+      "cve": "CVE-2026-56810",
+      "operator_check": "Check whether mint is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.7. EPSS probability: 0.4%; percentile: 39%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for mint. Prioritize it with other application dependency updates, especially because EPSS places it in the 39% percentile.",
+      "tags": [
+        "cve-2026-56810",
+        "vendor-advisory",
+        "erlang",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-c59h-fq4p-r36r",
+          "url": "https://github.com/advisories/GHSA-c59h-fq4p-r36r"
+        },
+        {
+          "title": "NVD — CVE-2026-56810",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56810"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/elixir-mint/mint/security/advisories/GHSA-c59h-fq4p-r36r"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-erlang-cve-2026-58226",
+      "slug": "2026-12-erlang-cve-2026-58226",
+      "url": "https://www.patchbrief.org/items/2026-12-erlang-cve-2026-58226.html",
+      "date": "2026-12-15",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "hpax: Unbounded HPACK integer decoding can cause CPU denial of service",
+      "summary": "hpax: Unbounded HPACK integer decoding can cause CPU denial of service",
+      "vendor": "erlang",
+      "product": "hpax",
+      "cve": "CVE-2026-58226",
+      "operator_check": "Check whether hpax is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.7. EPSS probability: 0.6%; percentile: 49%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for hpax. Prioritize it with other application dependency updates, especially because EPSS places it in the 49% percentile.",
+      "tags": [
+        "cve-2026-58226",
+        "vendor-advisory",
+        "erlang",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-jj2p-32j7-whj2",
+          "url": "https://github.com/advisories/GHSA-jj2p-32j7-whj2"
+        },
+        {
+          "title": "NVD — CVE-2026-58226",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58226"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/elixir-mint/hpax/security/advisories/GHSA-jj2p-32j7-whj2"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-erlang-ghsa-vp5h-xh25-44wf",
+      "slug": "2026-12-erlang-ghsa-vp5h-xh25-44wf",
+      "url": "https://www.patchbrief.org/items/2026-12-erlang-ghsa-vp5h-xh25-44wf.html",
+      "date": "2026-12-15",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "MPP EVM payment proofs can be replayed across challenges",
+      "summary": "MPP EVM payment proofs can be replayed across challenges",
+      "vendor": "erlang",
+      "product": "mpp",
+      "cve": null,
+      "operator_check": "Check whether mpp is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.7.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for mpp. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-vp5h-xh25-44wf",
+        "vendor-advisory",
+        "erlang",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-vp5h-xh25-44wf",
+          "url": "https://github.com/advisories/GHSA-vp5h-xh25-44wf"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/ZenHive/mpp/security/advisories/GHSA-vp5h-xh25-44wf"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-multiple-vendors-vu-171529",
+      "slug": "2026-12-multiple-vendors-vu-171529",
+      "url": "https://www.patchbrief.org/items/2026-12-multiple-vendors-vu-171529.html",
+      "date": "2026-12-15",
+      "type": "Coordinated disclosure",
+      "signal": "Patch review",
+      "title": "VU#171529: MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly",
+      "summary": "Overview Multiple generations of MediaTek's WiFi Access Point (AP) drivers contain a heap-based buffer overflow in the 802.11 fragment reassembly code. The flaw can be triggered pre‑authentication by an attacker within wireless range and may allow remote code execution with kernel privileges on affected devices. Description MediaTek WiFi AP drivers implement 802.11 fragment reassembly using a statically sized heap buffer. During processing of fragmented frames, the driver copies the initial fragment into this buffer without performing appropriate bounds checking. An oversized or malformed fragment may overwrite adjacent heap memory. When the driver detects a fragment sequence mismatch, it resets internal reassembly state but does not clear or replace the associated buffer. As a result, corrupted buffer contents may persist and be used by... Related CVEs: CVE-2026-79062.",
+      "vendor": "Multiple vendors",
+      "product": "MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly",
+      "cve": null,
+      "operator_check": "Review the CERT/CC Vulnerability Note and compare the affected vendor and product list against your inventory. Apply vendor fixes or compensating controls for MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly where available.",
+      "why_it_matters": "CERT/CC notes often cover coordinated disclosures, multi-vendor exposure, infrastructure risk, or cases where remediation guidance is still developing.",
+      "tags": [
+        "vu-171529",
+        "coordinated-disclosure",
+        "multiple-vendors",
+        "cert-vu"
+      ],
+      "sources": [
+        {
+          "title": "CERT/CC Vulnerability Note VU#171529",
+          "url": "https://kb.cert.org/vuls/id/171529"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-69154",
+      "slug": "2026-12-npm-cve-2026-69154",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-69154.html",
+      "date": "2026-12-15",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Coder VS Code extension allowed workspace settings to trigger command execution",
+      "summary": "Coder VS Code extension allowed workspace settings to trigger command execution",
+      "vendor": "npm",
+      "product": "coder.coder-remote",
+      "cve": "CVE-2026-69154",
+      "operator_check": "Check whether coder.coder-remote is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.2%; percentile: 9%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for coder.coder-remote. Prioritize it with other application dependency updates, especially because EPSS places it in the 9% percentile.",
+      "tags": [
+        "cve-2026-69154",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-9q2g-22gh-hmgg",
+          "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg"
+        },
+        {
+          "title": "NVD — CVE-2026-69154",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69154"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/coder/vscode-coder/security/advisories/GHSA-9q2g-22gh-hmgg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-ghsa-3jf7-33vc-hgf4",
+      "slug": "2026-12-npm-ghsa-3jf7-33vc-hgf4",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-ghsa-3jf7-33vc-hgf4.html",
+      "date": "2026-12-15",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "network-ai: APSAdapter fail-open signature verification enables privilege escalation",
+      "summary": "network-ai: APSAdapter fail-open signature verification enables privilege escalation",
+      "vendor": "npm",
+      "product": "network-ai",
+      "cve": null,
+      "operator_check": "Check whether network-ai is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for network-ai. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-3jf7-33vc-hgf4",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-3jf7-33vc-hgf4",
+          "url": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/Jovancoding/Network-AI/security/advisories/GHSA-3jf7-33vc-hgf4"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-onlyoffice-cve-2026-142119",
+      "slug": "2026-12-onlyoffice-cve-2026-142119",
+      "url": "https://www.patchbrief.org/items/2026-12-onlyoffice-cve-2026-142119.html",
+      "date": "2026-12-15",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+      "vendor": "ONLYOFFICE",
+      "product": "Workspace",
+      "cve": "CVE-2026-142119",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-142119 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-18. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-142119",
+        "kev",
+        "onlyoffice",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-142119",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-smartos-vu-368168",
+      "slug": "2026-12-smartos-vu-368168",
+      "url": "https://www.patchbrief.org/items/2026-12-smartos-vu-368168.html",
+      "date": "2026-12-15",
+      "type": "Coordinated disclosure",
+      "signal": "Patch review",
+      "title": "VU#368168: Multiple versions of SmartOS contain an OS command injection vulnerability",
+      "summary": "Overview A command injection vulnerability exists in the web-based management interface ( /juci/diagnostics ) of SmartOS (from version 10.8.4.1 to 26.6.10.1). Multiple JSON-RPC methods used by the administrative panel accept user-supplied input that is insufficiently sanitized before being incorporated into operating system command execution. An authenticated attacker can exploit this flaw to execute arbitrary commands with root privileges on the underlying operating system. Description SmartOS is a broadband customer-premises equipment (CPE) operating system and management platform used in residential gateways, routers, and networking devices. It provides a web-based administrative interface, remote management capabilities, and diagnostic functions for administrators, support personnel, and Internet Service Provider (ISP) subscribers... Related CVEs: CVE-2026-132192.",
+      "vendor": "SmartOS",
+      "product": "(from",
+      "cve": null,
+      "operator_check": "Review the CERT/CC Vulnerability Note and compare the affected vendor and product list against your inventory. Apply vendor fixes or compensating controls for (from where available.",
+      "why_it_matters": "CERT/CC notes often cover coordinated disclosures, multi-vendor exposure, infrastructure risk, or cases where remediation guidance is still developing.",
+      "tags": [
+        "vu-368168",
+        "coordinated-disclosure",
+        "smartos",
+        "cert-vu"
+      ],
+      "sources": [
+        {
+          "title": "CERT/CC Vulnerability Note VU#368168",
+          "url": "https://kb.cert.org/vuls/id/368168"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-smartos-vu-690630",
+      "slug": "2026-12-smartos-vu-690630",
+      "url": "https://www.patchbrief.org/items/2026-12-smartos-vu-690630.html",
+      "date": "2026-12-15",
+      "type": "Coordinated disclosure",
+      "signal": "Patch review",
+      "title": "VU#690630: Multiple vulnerabilities identified in SmartOS versions that impact ADTRAN and SmartRG routers",
+      "summary": "Overview Multiple vulnerabilities have been identified in various versions of SmartOS that impact ADTRAN and SmartRG routers. An attacker with access to the SmartOS management interface can perform malicious activity to compromise the SmartOS based device. Successful exploitation can result in unauthenticated (or in some cases authenticated code) execution, arbitrary file read/write, memory exhaustion or wireless denial of service, hardware/telemetry disclosure, offline cracking of predictable default Wi-Fi Pre-Shared-Keys (PSK), and decryption of firmware images. ADTRAN recommends upgrading supported devices to SmartOS 26.11.4.1. Incompatible end-of-life SmartRG SRG-series devices may not receive this update, see the Vendor Information section for more details. Description SmartOS is a broadband customer-premises equipment (CPE)... Related CVEs: CVE-2026-132152, CVE-2026-132179, CVE-2026-132183, CVE-2026-132184.",
+      "vendor": "SmartOS",
+      "product": "SmartOS",
+      "cve": null,
+      "operator_check": "Review the CERT/CC Vulnerability Note and compare the affected vendor and product list against your inventory. Apply vendor fixes or compensating controls for SmartOS where available.",
+      "why_it_matters": "CERT/CC notes often cover coordinated disclosures, multi-vendor exposure, infrastructure risk, or cases where remediation guidance is still developing.",
+      "tags": [
+        "vu-690630",
+        "coordinated-disclosure",
+        "smartos",
+        "cert-vu"
+      ],
+      "sources": [
+        {
+          "title": "CERT/CC Vulnerability Note VU#690630",
+          "url": "https://kb.cert.org/vuls/id/690630"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-baarai-cve-2026-151883",
+      "slug": "2026-12-baarai-cve-2026-151883",
+      "url": "https://www.patchbrief.org/items/2026-12-baarai-cve-2026-151883.html",
+      "date": "2026-12-14",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "BaaRai ARTEX — CVE-2026-151883 (Critical)",
+      "summary": "BaaRai ARTEX before 0.7.2 contains a time-of-check time-of-use race condition in the workspace file API that allows untrusted agents to reach denied platform-internal directories by swapping a file for a symlink after the Lstat check. Attackers can toggle a workspace file between a regular file and an in-root symlink, or use hard links, to make the panel read or overwrite the MITM CA private key, captured traffic, and audit logs.",
+      "vendor": "BaaRai",
+      "product": "ARTEX",
+      "cve": "CVE-2026-151883",
+      "operator_check": "Review CVE-2026-151883 in your asset inventory. Apply patches per vendor guidance and verify ARTEX is not exposed. CVSS score: 9.8. EPSS probability: 0.4%; percentile: 37%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.8) in BaaRai ARTEX. Patch or mitigate promptly. EPSS percentile: 37%.",
+      "tags": [
+        "cve-2026-151883",
+        "vendor-advisory",
+        "baarai",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-151883",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151883"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-hcmg-76vw-8c4v"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://www.vulncheck.com/advisories/baarai-artex-before-0.7.2-toctou-symlink-race-in-workspace-file-api"
+        }
+      ]
+    },
     {
       "id": "2026-12-npm-cve-2026-150442",
       "slug": "2026-12-npm-cve-2026-150442",

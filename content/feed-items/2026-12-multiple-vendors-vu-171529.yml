@@ -1,0 +1,38 @@
+id: 2026-12-multiple-vendors-vu-171529
+slug: 2026-12-multiple-vendors-vu-171529
+external_id: VU-171529
+source: cert_vu
+date: '2026-12-15'
+type: Coordinated disclosure
+signal: Patch review
+title: 'VU#171529: MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment
+  reassembly'
+summary: 'Overview Multiple generations of MediaTek''s WiFi Access Point (AP) drivers
+  contain a heap-based buffer overflow in the 802.11 fragment reassembly code. The
+  flaw can be triggered pre‑authentication by an attacker within wireless range and
+  may allow remote code execution with kernel privileges on affected devices. Description
+  MediaTek WiFi AP drivers implement 802.11 fragment reassembly using a statically
+  sized heap buffer. During processing of fragmented frames, the driver copies the
+  initial fragment into this buffer without performing appropriate bounds checking.
+  An oversized or malformed fragment may overwrite adjacent heap memory. When the
+  driver detects a fragment sequence mismatch, it resets internal reassembly state
+  but does not clear or replace the associated buffer. As a result, corrupted buffer
+  contents may persist and be used by... Related CVEs: CVE-2026-79062.'
+vendor: Multiple vendors
+product: MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly
+cve: null
+operator_check: Review the CERT/CC Vulnerability Note and compare the affected vendor
+  and product list against your inventory. Apply vendor fixes or compensating controls
+  for MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly where
+  available.
+why_it_matters: CERT/CC notes often cover coordinated disclosures, multi-vendor exposure,
+  infrastructure risk, or cases where remediation guidance is still developing.
+sources:
+- title: CERT/CC Vulnerability Note VU#171529
+  url: https://kb.cert.org/vuls/id/171529
+tags:
+- vu-171529
+- coordinated-disclosure
+- multiple-vendors
+- cert-vu
+is_sample: false
