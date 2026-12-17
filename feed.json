@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-16T19:18:27Z",
-  "total_items": 2962,
+  "generated": "2026-12-17T15:39:10Z",
+  "total_items": 2963,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-16T19:18:27Z",
+    "generated": "2026-12-17T15:39:10Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 23,
-        "started_at": "2026-12-16T19:18:15Z",
-        "finished_at": "2026-12-16T19:18:15Z"
+        "items_seen": 24,
+        "started_at": "2026-12-17T15:38:53Z",
+        "finished_at": "2026-12-17T15:38:53Z"
       },
       {
         "id": "msrc",
@@ -27,8 +27,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-16T19:18:15Z",
-        "finished_at": "2026-12-16T19:18:15Z"
+        "started_at": "2026-12-17T15:38:53Z",
+        "finished_at": "2026-12-17T15:38:53Z"
       },
       {
         "id": "nvd",
@@ -36,17 +36,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-16T19:18:15Z",
-        "finished_at": "2026-12-16T19:18:21Z"
+        "started_at": "2026-12-17T15:38:53Z",
+        "finished_at": "2026-12-17T15:39:01Z"
       },
       {
         "id": "github_advisory",
         "label": "GitHub Security Advisories",
         "role": "source",
         "status": "ok",
-        "items_seen": 14,
-        "started_at": "2026-12-16T19:18:21Z",
-        "finished_at": "2026-12-16T19:18:22Z"
+        "items_seen": 15,
+        "started_at": "2026-12-17T15:39:01Z",
+        "finished_at": "2026-12-17T15:39:02Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 4,
-        "started_at": "2026-12-16T19:18:22Z",
-        "finished_at": "2026-12-16T19:18:23Z"
+        "started_at": "2026-12-17T15:39:02Z",
+        "finished_at": "2026-12-17T15:39:02Z"
       },
       {
         "id": "exploitdb",
@@ -63,17 +63,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-16T19:18:23Z",
-        "finished_at": "2026-12-16T19:18:23Z"
+        "started_at": "2026-12-17T15:39:02Z",
+        "finished_at": "2026-12-17T15:39:03Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 29,
-        "started_at": "2026-12-16T19:18:23Z",
-        "finished_at": "2026-12-16T19:18:23Z"
+        "items_seen": 32,
+        "started_at": "2026-12-17T15:39:03Z",
+        "finished_at": "2026-12-17T15:39:03Z"
       }
     ]
   },
@@ -634,6 +634,38 @@
         {
           "title": "Source reference",
           "url": "https://github.com/http4s/http4s/security/advisories/GHSA-jrxx-w2m8-5hf5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-microsoft-cve-2026-145705",
+      "slug": "2026-12-microsoft-cve-2026-145705",
+      "url": "https://www.patchbrief.org/items/2026-12-microsoft-cve-2026-145705.html",
+      "date": "2026-12-16",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
+      "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "cve": "CVE-2026-145705",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-145705 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-19. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-145705",
+        "kev",
+        "microsoft",
+        "cisa-kev",
+        "high-epss"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-145705",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
         }
       ]
     },
