@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-18T15:37:35Z",
-  "total_items": 2968,
+  "generated": "2026-12-19T14:53:11Z",
+  "total_items": 2984,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-18T15:37:35Z",
+    "generated": "2026-12-19T14:53:11Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 27,
-        "started_at": "2026-12-18T15:37:22Z",
-        "finished_at": "2026-12-18T15:37:23Z"
+        "items_seen": 35,
+        "started_at": "2026-12-19T14:52:56Z",
+        "finished_at": "2026-12-19T14:52:56Z"
       },
       {
         "id": "msrc",
@@ -27,17 +27,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-18T15:37:23Z",
-        "finished_at": "2026-12-18T15:37:23Z"
+        "started_at": "2026-12-19T14:52:56Z",
+        "finished_at": "2026-12-19T14:52:56Z"
       },
       {
         "id": "nvd",
         "label": "NVD critical CVEs",
         "role": "source",
         "status": "ok",
-        "items_seen": 0,
-        "started_at": "2026-12-18T15:37:23Z",
-        "finished_at": "2026-12-18T15:37:29Z"
+        "items_seen": 3,
+        "started_at": "2026-12-19T14:52:56Z",
+        "finished_at": "2026-12-19T14:53:03Z"
       },
       {
         "id": "github_advisory",
@@ -45,17 +45,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 11,
-        "started_at": "2026-12-18T15:37:29Z",
-        "finished_at": "2026-12-18T15:37:30Z"
+        "started_at": "2026-12-19T14:53:03Z",
+        "finished_at": "2026-12-19T14:53:04Z"
       },
       {
         "id": "cert_vu",
         "label": "CERT/CC Vulnerability Notes",
         "role": "source",
         "status": "ok",
-        "items_seen": 4,
-        "started_at": "2026-12-18T15:37:30Z",
-        "finished_at": "2026-12-18T15:37:30Z"
+        "items_seen": 1,
+        "started_at": "2026-12-19T14:53:04Z",
+        "finished_at": "2026-12-19T14:53:04Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,463 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-18T15:37:30Z",
-        "finished_at": "2026-12-18T15:37:31Z"
+        "started_at": "2026-12-19T14:53:04Z",
+        "finished_at": "2026-12-19T14:53:04Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 34,
-        "started_at": "2026-12-18T15:37:31Z",
-        "finished_at": "2026-12-18T15:37:31Z"
+        "items_seen": 42,
+        "started_at": "2026-12-19T14:53:04Z",
+        "finished_at": "2026-12-19T14:53:05Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-acronis-cve-2026-152070",
+      "slug": "2026-12-acronis-cve-2026-152070",
+      "url": "https://www.patchbrief.org/items/2026-12-acronis-cve-2026-152070.html",
+      "date": "2026-12-18",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Acronis Backup Improper Authorization Vulnerability",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "cve": "CVE-2026-152070",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-152070 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2027-01-01. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-152070",
+        "kev",
+        "acronis",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-152070",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-acronis-cve-2026-152079",
+      "slug": "2026-12-acronis-cve-2026-152079",
+      "url": "https://www.patchbrief.org/items/2026-12-acronis-cve-2026-152079.html",
+      "date": "2026-12-18",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Acronis Backup OS Command Injection Vulnerability",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "cve": "CVE-2026-152079",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-152079 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2027-01-01. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-152079",
+        "kev",
+        "acronis",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-152079",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-github-actions-ghsa-w2xj-4v44-6rqr",
+      "slug": "2026-12-github-actions-ghsa-w2xj-4v44-6rqr",
+      "url": "https://www.patchbrief.org/items/2026-12-github-actions-ghsa-w2xj-4v44-6rqr.html",
+      "date": "2026-12-18",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
+      "summary": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
+      "vendor": "GitHub Actions",
+      "product": "getplumber/plumber",
+      "cve": null,
+      "operator_check": "Check whether getplumber/plumber is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for getplumber/plumber. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-w2xj-4v44-6rqr",
+        "vendor-advisory",
+        "github-actions",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-w2xj-4v44-6rqr",
+          "url": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/getplumber/plumber/security/advisories/GHSA-w2xj-4v44-6rqr"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-61657",
+      "slug": "2026-12-maven-cve-2026-61657",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-61657.html",
+      "date": "2026-12-18",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "zserio-runtime: Denial of service via unchecked variable-size array preallocation",
+      "summary": "zserio-runtime: Denial of service via unchecked variable-size array preallocation",
+      "vendor": "Maven",
+      "product": "io.github.ndsev:zserio-runtime",
+      "cve": "CVE-2026-61657",
+      "operator_check": "Check whether io.github.ndsev:zserio-runtime is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.9%; percentile: 62%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for io.github.ndsev:zserio-runtime. Prioritize it with other application dependency updates, especially because EPSS places it in the 62% percentile.",
+      "tags": [
+        "cve-2026-61657",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-m257-f4fp-gr9f",
+          "url": "https://github.com/advisories/GHSA-m257-f4fp-gr9f"
+        },
+        {
+          "title": "NVD — CVE-2026-61657",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61657"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/ndsev/zserio/security/advisories/GHSA-cwq5-8pvq-j65j"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-mitel-cve-2026-146857",
+      "slug": "2026-12-mitel-cve-2026-146857",
+      "url": "https://www.patchbrief.org/items/2026-12-mitel-cve-2026-146857.html",
+      "date": "2026-12-18",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Mitel MiCollab SQL Injection Vulnerability",
+      "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "cve": "CVE-2026-146857",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-146857 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-21. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-146857",
+        "kev",
+        "mitel",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-146857",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-mitel-cve-2026-146859",
+      "slug": "2026-12-mitel-cve-2026-146859",
+      "url": "https://www.patchbrief.org/items/2026-12-mitel-cve-2026-146859.html",
+      "date": "2026-12-18",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "cve": "CVE-2026-146859",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-146859 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-21. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-146859",
+        "kev",
+        "mitel",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-146859",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-mitel-cve-2026-146868",
+      "slug": "2026-12-mitel-cve-2026-146868",
+      "url": "https://www.patchbrief.org/items/2026-12-mitel-cve-2026-146868.html",
+      "date": "2026-12-18",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "vendor": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "cve": "CVE-2026-146868",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-146868 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-21. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-146868",
+        "kev",
+        "mitel",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-146868",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-mitel-cve-2026-146879",
+      "slug": "2026-12-mitel-cve-2026-146879",
+      "url": "https://www.patchbrief.org/items/2026-12-mitel-cve-2026-146879.html",
+      "date": "2026-12-18",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "cve": "CVE-2026-146879",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-146879 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-21. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-146879",
+        "kev",
+        "mitel",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-146879",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-mitel-cve-2026-146888",
+      "slug": "2026-12-mitel-cve-2026-146888",
+      "url": "https://www.patchbrief.org/items/2026-12-mitel-cve-2026-146888.html",
+      "date": "2026-12-18",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "cve": "CVE-2026-146888",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-146888 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-21. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-146888",
+        "kev",
+        "mitel",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-146888",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-mitel-cve-2026-155111",
+      "slug": "2026-12-mitel-cve-2026-155111",
+      "url": "https://www.patchbrief.org/items/2026-12-mitel-cve-2026-155111.html",
+      "date": "2026-12-18",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "cve": "CVE-2026-155111",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-155111 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-21. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-155111",
+        "kev",
+        "mitel",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-155111",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-mitel-cve-2026-155112",
+      "slug": "2026-12-mitel-cve-2026-155112",
+      "url": "https://www.patchbrief.org/items/2026-12-mitel-cve-2026-155112.html",
+      "date": "2026-12-18",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "cve": "CVE-2026-155112",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-155112 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-21. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-155112",
+        "kev",
+        "mitel",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-155112",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-mitel-cve-2026-155117",
+      "slug": "2026-12-mitel-cve-2026-155117",
+      "url": "https://www.patchbrief.org/items/2026-12-mitel-cve-2026-155117.html",
+      "date": "2026-12-18",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "cve": "CVE-2026-155117",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-155117 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-21. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-155117",
+        "kev",
+        "mitel",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-155117",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-34583",
+      "slug": "2026-12-npm-cve-2026-34583",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-34583.html",
+      "date": "2026-12-18",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
+      "summary": "TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
+      "vendor": "npm",
+      "product": "terriajs-server",
+      "cve": "CVE-2026-34583",
+      "operator_check": "Check whether terriajs-server is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for terriajs-server. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-34583",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-r86g-382c-jjp2",
+          "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2"
+        },
+        {
+          "title": "NVD — CVE-2026-34583",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34583"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/TerriaJS/terriajs-server/security/advisories/GHSA-r86g-382c-jjp2"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-ghsa-5948-5q78-cvg6",
+      "slug": "2026-12-pypi-ghsa-5948-5q78-cvg6",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-ghsa-5948-5q78-cvg6.html",
+      "date": "2026-12-18",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
+      "summary": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
+      "vendor": "PyPI",
+      "product": "pretalx",
+      "cve": null,
+      "operator_check": "Check whether pretalx is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for pretalx. Prioritize it with other application dependency updates.",
+      "tags": [
+        "ghsa-5948-5q78-cvg6",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-5948-5q78-cvg6",
+          "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/pretalx/pretalx/security/advisories/GHSA-5948-5q78-cvg6"
+        }
+      ]
+    },
     {
       "id": "2026-12-barracuda-networks-cve-2026-151754",
       "slug": "2026-12-barracuda-networks-cve-2026-151754",
@@ -172,6 +614,72 @@
         {
           "title": "NVD — CVE-2026-154269",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-landray-cve-2022-51036",
+      "slug": "2026-12-landray-cve-2022-51036",
+      "url": "https://www.patchbrief.org/items/2026-12-landray-cve-2022-51036.html",
+      "date": "2026-12-17",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "Landray OA — CVE-2022-51036 (Critical)",
+      "summary": "Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication. When s_bean is set to ruleFormulaValidate, the script parameter is evaluated as Java code by the formula validation engine. Unauthenticated remote attackers can submit a crafted POST request to execute arbitrary Java code and operating system commands with the privileges of the application server process. Exploitation evidence was first observed by the Shadowserver Fou",
+      "vendor": "Landray",
+      "product": "OA",
+      "cve": "CVE-2022-51036",
+      "operator_check": "Review CVE-2022-51036 in your asset inventory. Apply patches per vendor guidance and verify OA is not exposed. CVSS score: 9.8. EPSS probability: 1.9%; percentile: 81%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.8) in Landray OA. Patch or mitigate promptly. EPSS percentile: 81%.",
+      "tags": [
+        "cve-2022-51036",
+        "vendor-advisory",
+        "landray",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2022-51036",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-51036"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/projectdiscovery/nuclei-templates/blob/be847910f632b6231774b2c010950cf5e15cdde6/http/vulnerabilities/landray/landray-oa-treexml-rce.yaml"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/tangxiaofeng7/Landray-OA-Treexml-Rce"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-143945",
+      "slug": "2026-12-npm-cve-2026-143945",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-143945.html",
+      "date": "2026-12-17",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Node.js: V8's JSON parser has a use-after-free",
+      "summary": "Node.js: V8's JSON parser has a use-after-free",
+      "vendor": "npm",
+      "product": "node",
+      "cve": "CVE-2026-143945",
+      "operator_check": "Check whether node is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 4.8%; percentile: 92%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for node. Prioritize it with other application dependency updates, especially because EPSS places it in the 92% percentile.",
+      "tags": [
+        "cve-2026-143945",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-x786-6gw9-p85p",
+          "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p"
+        },
+        {
+          "title": "NVD — CVE-2026-143945",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143945"
         }
       ]
     },
