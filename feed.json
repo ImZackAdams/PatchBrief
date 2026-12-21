@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-20T15:04:26Z",
-  "total_items": 2984,
+  "generated": "2026-12-21T18:40:07Z",
+  "total_items": 2985,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-20T15:04:26Z",
+    "generated": "2026-12-21T18:40:07Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 13,
-        "started_at": "2026-12-20T15:04:13Z",
-        "finished_at": "2026-12-20T15:04:13Z"
+        "items_seen": 10,
+        "started_at": "2026-12-21T18:39:51Z",
+        "finished_at": "2026-12-21T18:39:52Z"
       },
       {
         "id": "msrc",
@@ -27,26 +27,26 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-20T15:04:13Z",
-        "finished_at": "2026-12-20T15:04:13Z"
+        "started_at": "2026-12-21T18:39:52Z",
+        "finished_at": "2026-12-21T18:39:53Z"
       },
       {
         "id": "nvd",
         "label": "NVD critical CVEs",
         "role": "source",
         "status": "ok",
-        "items_seen": 2,
-        "started_at": "2026-12-20T15:04:13Z",
-        "finished_at": "2026-12-20T15:04:20Z"
+        "items_seen": 1,
+        "started_at": "2026-12-21T18:39:53Z",
+        "finished_at": "2026-12-21T18:39:59Z"
       },
       {
         "id": "github_advisory",
         "label": "GitHub Security Advisories",
         "role": "source",
         "status": "ok",
-        "items_seen": 7,
-        "started_at": "2026-12-20T15:04:20Z",
-        "finished_at": "2026-12-20T15:04:20Z"
+        "items_seen": 4,
+        "started_at": "2026-12-21T18:39:59Z",
+        "finished_at": "2026-12-21T18:40:00Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-20T15:04:20Z",
-        "finished_at": "2026-12-20T15:04:21Z"
+        "started_at": "2026-12-21T18:40:00Z",
+        "finished_at": "2026-12-21T18:40:00Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,56 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-20T15:04:21Z",
-        "finished_at": "2026-12-20T15:04:21Z"
+        "started_at": "2026-12-21T18:40:00Z",
+        "finished_at": "2026-12-21T18:40:01Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 17,
-        "started_at": "2026-12-20T15:04:21Z",
-        "finished_at": "2026-12-20T15:04:21Z"
+        "items_seen": 12,
+        "started_at": "2026-12-21T18:40:01Z",
+        "finished_at": "2026-12-21T18:40:01Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-grokability-cve-2026-156125",
+      "slug": "2026-12-grokability-cve-2026-156125",
+      "url": "https://www.patchbrief.org/items/2026-12-grokability-cve-2026-156125.html",
+      "date": "2026-12-20",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "Grokability Snipe-IT — CVE-2026-156125 (Critical)",
+      "summary": "Grokability Snipe-IT before 8.8.1 contains an authentication bypass vulnerability in LoginController::loginViaRemoteUser that allows unauthenticated attackers to log in as any user by spoofing HTTP headers. When login_remote_user_header_name is set to an HTTP_-prefixed value, attackers can send the matching header on GET /login to hijack superuser sessions without MFA or audit logging.",
+      "vendor": "Grokability",
+      "product": "Snipe-IT",
+      "cve": "CVE-2026-156125",
+      "operator_check": "Review CVE-2026-156125 in your asset inventory. Apply patches per vendor guidance and verify Snipe-IT is not exposed. CVSS score: 9.8. EPSS probability: 1.7%; percentile: 79%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.8) in Grokability Snipe-IT. Patch or mitigate promptly. EPSS percentile: 79%.",
+      "tags": [
+        "cve-2026-156125",
+        "vendor-advisory",
+        "grokability",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-156125",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156125"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/grokability/snipe-it/commit/a5927ca21e97b0568223f6ae4f65d097d392ad6b"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/grokability/snipe-it/security/advisories/GHSA-hr9m-63rg-9v85"
+        }
+      ]
+    },
     {
       "id": "2026-12-acronis-cve-2026-152070",
       "slug": "2026-12-acronis-cve-2026-152070",
