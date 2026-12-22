@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-21T19:38:57Z",
-  "total_items": 2985,
+  "generated": "2026-12-22T16:30:32Z",
+  "total_items": 2991,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-21T19:38:57Z",
+    "generated": "2026-12-22T16:30:32Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 10,
-        "started_at": "2026-12-21T18:39:51Z",
-        "finished_at": "2026-12-21T18:39:52Z"
+        "items_seen": 0,
+        "started_at": "2026-12-22T16:30:18Z",
+        "finished_at": "2026-12-22T16:30:18Z"
       },
       {
         "id": "msrc",
@@ -27,26 +27,26 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-21T18:39:52Z",
-        "finished_at": "2026-12-21T18:39:53Z"
+        "started_at": "2026-12-22T16:30:18Z",
+        "finished_at": "2026-12-22T16:30:19Z"
       },
       {
         "id": "nvd",
         "label": "NVD critical CVEs",
         "role": "source",
         "status": "ok",
-        "items_seen": 1,
-        "started_at": "2026-12-21T18:39:53Z",
-        "finished_at": "2026-12-21T18:39:59Z"
+        "items_seen": 0,
+        "started_at": "2026-12-22T16:30:19Z",
+        "finished_at": "2026-12-22T16:30:25Z"
       },
       {
         "id": "github_advisory",
         "label": "GitHub Security Advisories",
         "role": "source",
         "status": "ok",
-        "items_seen": 4,
-        "started_at": "2026-12-21T18:39:59Z",
-        "finished_at": "2026-12-21T18:40:00Z"
+        "items_seen": 6,
+        "started_at": "2026-12-22T16:30:25Z",
+        "finished_at": "2026-12-22T16:30:26Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-21T18:40:00Z",
-        "finished_at": "2026-12-21T18:40:00Z"
+        "started_at": "2026-12-22T16:30:26Z",
+        "finished_at": "2026-12-22T16:30:26Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,231 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-21T18:40:00Z",
-        "finished_at": "2026-12-21T18:40:01Z"
+        "started_at": "2026-12-22T16:30:26Z",
+        "finished_at": "2026-12-22T16:30:27Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 12,
-        "started_at": "2026-12-21T18:40:01Z",
-        "finished_at": "2026-12-21T18:40:01Z"
+        "items_seen": 6,
+        "started_at": "2026-12-22T16:30:27Z",
+        "finished_at": "2026-12-22T16:30:28Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-maven-cve-2026-149638",
+      "slug": "2026-12-maven-cve-2026-149638",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-149638.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+      "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+      "vendor": "Maven",
+      "product": "com.vaadin:vaadin",
+      "cve": "CVE-2026-149638",
+      "operator_check": "Check whether com.vaadin:vaadin is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.2. EPSS probability: 1.2%; percentile: 70%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for com.vaadin:vaadin. Prioritize it with other application dependency updates, especially because EPSS places it in the 70% percentile.",
+      "tags": [
+        "cve-2026-149638",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-g2p2-75pc-2pm6",
+          "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6"
+        },
+        {
+          "title": "NVD — CVE-2026-149638",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149638"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/vaadin/flow/security/advisories/GHSA-g2p2-75pc-2pm6"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-92543",
+      "slug": "2026-12-go-cve-2026-92543",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-92543.html",
+      "date": "2026-12-21",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Docker Engine insecure-registry fallback via malicious DNS responses",
+      "summary": "Docker Engine insecure-registry fallback via malicious DNS responses",
+      "vendor": "Go",
+      "product": "github.com/moby/moby/v2",
+      "cve": "CVE-2026-92543",
+      "operator_check": "Check whether github.com/moby/moby/v2 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.6. EPSS probability: 0.1%; percentile: 0%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/moby/moby/v2. Prioritize it with other application dependency updates, especially because EPSS places it in the 0% percentile.",
+      "tags": [
+        "cve-2026-92543",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-7cfq-22r6-qp73",
+          "url": "https://github.com/advisories/GHSA-7cfq-22r6-qp73"
+        },
+        {
+          "title": "NVD — CVE-2026-92543",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92543"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/moby/moby/security/advisories/GHSA-7cfq-22r6-qp73"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-110803",
+      "slug": "2026-12-maven-cve-2026-110803",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-110803.html",
+      "date": "2026-12-21",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Vaadin Framework 8 session lock leak allows denial of service",
+      "summary": "Vaadin Framework 8 session lock leak allows denial of service",
+      "vendor": "Maven",
+      "product": "com.vaadin:vaadin-server",
+      "cve": "CVE-2026-110803",
+      "operator_check": "Check whether com.vaadin:vaadin-server is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.7. EPSS probability: 0.3%; percentile: 29%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for com.vaadin:vaadin-server. Prioritize it with other application dependency updates, especially because EPSS places it in the 29% percentile.",
+      "tags": [
+        "cve-2026-110803",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-xfv2-cqh5-2wc4",
+          "url": "https://github.com/advisories/GHSA-xfv2-cqh5-2wc4"
+        },
+        {
+          "title": "NVD — CVE-2026-110803",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110803"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/vaadin/framework/security/advisories/GHSA-xfv2-cqh5-2wc4"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-134164",
+      "slug": "2026-12-npm-cve-2026-134164",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-134164.html",
+      "date": "2026-12-21",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",
+      "summary": "probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",
+      "vendor": "npm",
+      "product": "probe-image-size",
+      "cve": "CVE-2026-134164",
+      "operator_check": "Check whether probe-image-size is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.2%; percentile: 70%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for probe-image-size. Prioritize it with other application dependency updates, especially because EPSS places it in the 70% percentile.",
+      "tags": [
+        "cve-2026-134164",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-gvwc-5hr5-44p8",
+          "url": "https://github.com/advisories/GHSA-gvwc-5hr5-44p8"
+        },
+        {
+          "title": "NVD — CVE-2026-134164",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134164"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/nodeca/probe-image-size/security/advisories/GHSA-gvwc-5hr5-44p8"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-139877",
+      "slug": "2026-12-npm-cve-2026-139877",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-139877.html",
+      "date": "2026-12-21",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+      "summary": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+      "vendor": "npm",
+      "product": "mysql2",
+      "cve": "CVE-2026-139877",
+      "operator_check": "Check whether mysql2 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.8%; percentile: 58%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for mysql2. Prioritize it with other application dependency updates, especially because EPSS places it in the 58% percentile.",
+      "tags": [
+        "cve-2026-139877",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-f763-mv98-7rv9",
+          "url": "https://github.com/advisories/GHSA-f763-mv98-7rv9"
+        },
+        {
+          "title": "NVD — CVE-2026-139877",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139877"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/sidorares/node-mysql2/security/advisories/GHSA-f763-mv98-7rv9"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-149205",
+      "slug": "2026-12-pypi-cve-2026-149205",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-149205.html",
+      "date": "2026-12-21",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
+      "summary": "numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
+      "vendor": "PyPI",
+      "product": "numcodecs",
+      "cve": "CVE-2026-149205",
+      "operator_check": "Check whether numcodecs is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.7%; percentile: 55%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for numcodecs. Prioritize it with other application dependency updates, especially because EPSS places it in the 55% percentile.",
+      "tags": [
+        "cve-2026-149205",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-jqc8-qjfv-5m6r",
+          "url": "https://github.com/advisories/GHSA-jqc8-qjfv-5m6r"
+        },
+        {
+          "title": "NVD — CVE-2026-149205",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149205"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/zarr-developers/numcodecs/security/advisories/GHSA-jqc8-qjfv-5m6r"
+        }
+      ]
+    },
     {
       "id": "2026-12-grokability-cve-2026-156125",
       "slug": "2026-12-grokability-cve-2026-156125",
