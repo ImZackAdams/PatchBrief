@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-22T16:30:32Z",
-  "total_items": 2991,
+  "generated": "2026-12-23T16:19:46Z",
+  "total_items": 3023,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-22T16:30:32Z",
+    "generated": "2026-12-23T16:19:46Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 0,
-        "started_at": "2026-12-22T16:30:18Z",
-        "finished_at": "2026-12-22T16:30:18Z"
+        "items_seen": 2,
+        "started_at": "2026-12-23T16:19:31Z",
+        "finished_at": "2026-12-23T16:19:31Z"
       },
       {
         "id": "msrc",
@@ -27,8 +27,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-22T16:30:18Z",
-        "finished_at": "2026-12-22T16:30:19Z"
+        "started_at": "2026-12-23T16:19:31Z",
+        "finished_at": "2026-12-23T16:19:32Z"
       },
       {
         "id": "nvd",
@@ -36,17 +36,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-22T16:30:19Z",
-        "finished_at": "2026-12-22T16:30:25Z"
+        "started_at": "2026-12-23T16:19:32Z",
+        "finished_at": "2026-12-23T16:19:38Z"
       },
       {
         "id": "github_advisory",
         "label": "GitHub Security Advisories",
         "role": "source",
         "status": "ok",
-        "items_seen": 6,
-        "started_at": "2026-12-22T16:30:25Z",
-        "finished_at": "2026-12-22T16:30:26Z"
+        "items_seen": 30,
+        "started_at": "2026-12-23T16:19:38Z",
+        "finished_at": "2026-12-23T16:19:40Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-22T16:30:26Z",
-        "finished_at": "2026-12-22T16:30:26Z"
+        "started_at": "2026-12-23T16:19:40Z",
+        "finished_at": "2026-12-23T16:19:40Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,87 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-22T16:30:26Z",
-        "finished_at": "2026-12-22T16:30:27Z"
+        "started_at": "2026-12-23T16:19:40Z",
+        "finished_at": "2026-12-23T16:19:40Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 6,
-        "started_at": "2026-12-22T16:30:27Z",
-        "finished_at": "2026-12-22T16:30:28Z"
+        "items_seen": 31,
+        "started_at": "2026-12-23T16:19:40Z",
+        "finished_at": "2026-12-23T16:19:41Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-apple-cve-2026-145459",
+      "slug": "2026-12-apple-cve-2026-145459",
+      "url": "https://www.patchbrief.org/items/2026-12-apple-cve-2026-145459.html",
+      "date": "2026-12-22",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "cve": "CVE-2026-145459",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-145459 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-25. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-145459",
+        "kev",
+        "apple",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-145459",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-104878",
+      "slug": "2026-12-maven-cve-2026-104878",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-104878.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
+      "summary": "OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
+      "vendor": "Maven",
+      "product": "org.openidentityplatform.openam:openam-federation-library",
+      "cve": "CVE-2026-104878",
+      "operator_check": "Check whether org.openidentityplatform.openam:openam-federation-library is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.3%; percentile: 18%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.openidentityplatform.openam:openam-federation-library. Prioritize it with other application dependency updates, especially because EPSS places it in the 18% percentile.",
+      "tags": [
+        "cve-2026-104878",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-qcqm-7432-wg7r",
+          "url": "https://github.com/advisories/GHSA-qcqm-7432-wg7r"
+        },
+        {
+          "title": "NVD — CVE-2026-104878",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104878"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-qcqm-7432-wg7r"
+        }
+      ]
+    },
     {
       "id": "2026-12-maven-cve-2026-149638",
       "slug": "2026-12-maven-cve-2026-149638",
@@ -110,6 +176,1052 @@
         {
           "title": "Source reference",
           "url": "https://github.com/vaadin/flow/security/advisories/GHSA-g2p2-75pc-2pm6"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-62261",
+      "slug": "2026-12-maven-cve-2026-62261",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-62261.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "OpenAM: Groovy script sandbox escape leads to authenticated RCE",
+      "summary": "OpenAM: Groovy script sandbox escape leads to authenticated RCE",
+      "vendor": "Maven",
+      "product": "org.openidentityplatform.openam:openam-scripting",
+      "cve": "CVE-2026-62261",
+      "operator_check": "Check whether org.openidentityplatform.openam:openam-scripting is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.1%; percentile: 67%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.openidentityplatform.openam:openam-scripting. Prioritize it with other application dependency updates, especially because EPSS places it in the 67% percentile.",
+      "tags": [
+        "cve-2026-62261",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-5hgj-6j53-p729",
+          "url": "https://github.com/advisories/GHSA-5hgj-6j53-p729"
+        },
+        {
+          "title": "NVD — CVE-2026-62261",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62261"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-5hgj-6j53-p729"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-62366",
+      "slug": "2026-12-maven-cve-2026-62366",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-62366.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "OpenDJ has unauthenticated stack exhaustion when decoding an LDAP search filter (DoS)",
+      "summary": "OpenDJ has unauthenticated stack exhaustion when decoding an LDAP search filter (DoS)",
+      "vendor": "Maven",
+      "product": "org.openidentityplatform.opendj:opendj-core",
+      "cve": "CVE-2026-62366",
+      "operator_check": "Check whether org.openidentityplatform.opendj:opendj-core is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.1%; percentile: 67%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.openidentityplatform.opendj:opendj-core. Prioritize it with other application dependency updates, especially because EPSS places it in the 67% percentile.",
+      "tags": [
+        "cve-2026-62366",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-rv4q-c6mr-wxp7",
+          "url": "https://github.com/advisories/GHSA-rv4q-c6mr-wxp7"
+        },
+        {
+          "title": "NVD — CVE-2026-62366",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62366"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/OpenIdentityPlatform/OpenDJ/security/advisories/GHSA-rv4q-c6mr-wxp7"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-63463",
+      "slug": "2026-12-maven-cve-2026-63463",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-63463.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "OpenAM has unauthenticated stored SSRF (JAXRPC notification registration)",
+      "summary": "OpenAM has unauthenticated stored SSRF (JAXRPC notification registration)",
+      "vendor": "Maven",
+      "product": "org.openidentityplatform.openam:openam-core",
+      "cve": "CVE-2026-63463",
+      "operator_check": "Check whether org.openidentityplatform.openam:openam-core is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 49%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.openidentityplatform.openam:openam-core. Prioritize it with other application dependency updates, especially because EPSS places it in the 49% percentile.",
+      "tags": [
+        "cve-2026-63463",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-w858-46wv-v45w",
+          "url": "https://github.com/advisories/GHSA-w858-46wv-v45w"
+        },
+        {
+          "title": "NVD — CVE-2026-63463",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63463"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-w858-46wv-v45w"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-63468",
+      "slug": "2026-12-maven-cve-2026-63468",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-63468.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "OpenAM has remote code execution via XACML policy import",
+      "summary": "OpenAM has remote code execution via XACML policy import",
+      "vendor": "Maven",
+      "product": "org.openidentityplatform.openam:openam-entitlements",
+      "cve": "CVE-2026-63468",
+      "operator_check": "Check whether org.openidentityplatform.openam:openam-entitlements is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.openidentityplatform.openam:openam-entitlements. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-63468",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-f4gj-9m66-8rcx",
+          "url": "https://github.com/advisories/GHSA-f4gj-9m66-8rcx"
+        },
+        {
+          "title": "NVD — CVE-2026-63468",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63468"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-f4gj-9m66-8rcx"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-63487",
+      "slug": "2026-12-maven-cve-2026-63487",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-63487.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "OpenAM: LDAP injection in entitlement REST API",
+      "summary": "OpenAM: LDAP injection in entitlement REST API",
+      "vendor": "Maven",
+      "product": "org.openidentityplatform.openam:openam-entitlements",
+      "cve": "CVE-2026-63487",
+      "operator_check": "Check whether org.openidentityplatform.openam:openam-entitlements is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.3%; percentile: 23%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.openidentityplatform.openam:openam-entitlements. Prioritize it with other application dependency updates, especially because EPSS places it in the 23% percentile.",
+      "tags": [
+        "cve-2026-63487",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-vm58-h4v3-qw6w",
+          "url": "https://github.com/advisories/GHSA-vm58-h4v3-qw6w"
+        },
+        {
+          "title": "NVD — CVE-2026-63487",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63487"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-vm58-h4v3-qw6w"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-63488",
+      "slug": "2026-12-maven-cve-2026-63488",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-63488.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "OpenAM: Pre-authentication LDAP injection (certificate authentication)",
+      "summary": "OpenAM: Pre-authentication LDAP injection (certificate authentication)",
+      "vendor": "Maven",
+      "product": "org.openidentityplatform.openam:openam-core",
+      "cve": "CVE-2026-63488",
+      "operator_check": "Check whether org.openidentityplatform.openam:openam-core is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.5%; percentile: 45%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.openidentityplatform.openam:openam-core. Prioritize it with other application dependency updates, especially because EPSS places it in the 45% percentile.",
+      "tags": [
+        "cve-2026-63488",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-q49f-qmq2-hgc9",
+          "url": "https://github.com/advisories/GHSA-q49f-qmq2-hgc9"
+        },
+        {
+          "title": "NVD — CVE-2026-63488",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63488"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-q49f-qmq2-hgc9"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-100570",
+      "slug": "2026-12-npm-cve-2026-100570",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-100570.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
+      "summary": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
+      "vendor": "npm",
+      "product": "openclaw",
+      "cve": "CVE-2026-100570",
+      "operator_check": "Check whether openclaw is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.1%; percentile: 3%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for openclaw. Prioritize it with other application dependency updates, especially because EPSS places it in the 3% percentile.",
+      "tags": [
+        "cve-2026-100570",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-5mrc-77hj-xjxv",
+          "url": "https://github.com/advisories/GHSA-5mrc-77hj-xjxv"
+        },
+        {
+          "title": "NVD — CVE-2026-100570",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100570"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/openclaw/openclaw/security/advisories/GHSA-5mrc-77hj-xjxv"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-100579",
+      "slug": "2026-12-npm-cve-2026-100579",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-100579.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "OpenClaw : message.action could trust spoofed requester provenance",
+      "summary": "OpenClaw : message.action could trust spoofed requester provenance",
+      "vendor": "npm",
+      "product": "openclaw",
+      "cve": "CVE-2026-100579",
+      "operator_check": "Check whether openclaw is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.2%; percentile: 14%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for openclaw. Prioritize it with other application dependency updates, especially because EPSS places it in the 14% percentile.",
+      "tags": [
+        "cve-2026-100579",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-4wvr-f35r-f8w4",
+          "url": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4"
+        },
+        {
+          "title": "NVD — CVE-2026-100579",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100579"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/openclaw/openclaw/security/advisories/GHSA-4wvr-f35r-f8w4"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-100580",
+      "slug": "2026-12-npm-cve-2026-100580",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-100580.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "OpenClaw : Cron tool could accept mixed-case command payloads",
+      "summary": "OpenClaw : Cron tool could accept mixed-case command payloads",
+      "vendor": "npm",
+      "product": "openclaw",
+      "cve": "CVE-2026-100580",
+      "operator_check": "Check whether openclaw is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.3%; percentile: 29%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for openclaw. Prioritize it with other application dependency updates, especially because EPSS places it in the 29% percentile.",
+      "tags": [
+        "cve-2026-100580",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-8xxh-v4vc-qvm4",
+          "url": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4"
+        },
+        {
+          "title": "NVD — CVE-2026-100580",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100580"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/openclaw/openclaw/security/advisories/GHSA-8xxh-v4vc-qvm4"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-100597",
+      "slug": "2026-12-npm-cve-2026-100597",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-100597.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "OpenClaw : OpenShell filesystem mutations could race path validation",
+      "summary": "OpenClaw : OpenShell filesystem mutations could race path validation",
+      "vendor": "npm",
+      "product": "openclaw",
+      "cve": "CVE-2026-100597",
+      "operator_check": "Check whether openclaw is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.1%; percentile: 0%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for openclaw. Prioritize it with other application dependency updates, especially because EPSS places it in the 0% percentile.",
+      "tags": [
+        "cve-2026-100597",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-crg9-c62w-j2p5",
+          "url": "https://github.com/advisories/GHSA-crg9-c62w-j2p5"
+        },
+        {
+          "title": "NVD — CVE-2026-100597",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100597"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/openclaw/openclaw/security/advisories/GHSA-crg9-c62w-j2p5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-102343",
+      "slug": "2026-12-npm-cve-2026-102343",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-102343.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome ...",
+      "summary": "chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands",
+      "vendor": "npm",
+      "product": "chrome-devtools-axi",
+      "cve": "CVE-2026-102343",
+      "operator_check": "Check whether chrome-devtools-axi is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.5%; percentile: 44%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for chrome-devtools-axi. Prioritize it with other application dependency updates, especially because EPSS places it in the 44% percentile.",
+      "tags": [
+        "cve-2026-102343",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-x439-jhfh-v9x2",
+          "url": "https://github.com/advisories/GHSA-x439-jhfh-v9x2"
+        },
+        {
+          "title": "NVD — CVE-2026-102343",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102343"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/kunchenguid/chrome-devtools-axi/security/advisories/GHSA-x439-jhfh-v9x2"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-139876",
+      "slug": "2026-12-npm-cve-2026-139876",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-139876.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup",
+      "summary": "axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup",
+      "vendor": "npm",
+      "product": "axios",
+      "cve": "CVE-2026-139876",
+      "operator_check": "Check whether axios is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.2. EPSS probability: 0.5%; percentile: 47%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for axios. Prioritize it with other application dependency updates, especially because EPSS places it in the 47% percentile.",
+      "tags": [
+        "cve-2026-139876",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-6746-99mh-37fc",
+          "url": "https://github.com/advisories/GHSA-6746-99mh-37fc"
+        },
+        {
+          "title": "NVD — CVE-2026-139876",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139876"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/axios/axios/security/advisories/GHSA-6746-99mh-37fc"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-141323",
+      "slug": "2026-12-npm-cve-2026-141323",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-141323.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "better-auth: Phone numbers can be claimed before they are verified",
+      "summary": "better-auth: Phone numbers can be claimed before they are verified",
+      "vendor": "npm",
+      "product": "better-auth",
+      "cve": "CVE-2026-141323",
+      "operator_check": "Check whether better-auth is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 52%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for better-auth. Prioritize it with other application dependency updates, especially because EPSS places it in the 52% percentile.",
+      "tags": [
+        "cve-2026-141323",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-q747-mqgr-4gh7",
+          "url": "https://github.com/advisories/GHSA-q747-mqgr-4gh7"
+        },
+        {
+          "title": "NVD — CVE-2026-141323",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141323"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/better-auth/better-auth/security/advisories/GHSA-q747-mqgr-4gh7"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-144776",
+      "slug": "2026-12-npm-cve-2026-144776",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-144776.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
+      "summary": "es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
+      "vendor": "npm",
+      "product": "es-toolkit",
+      "cve": "CVE-2026-144776",
+      "operator_check": "Check whether es-toolkit is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.8%; percentile: 57%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for es-toolkit. Prioritize it with other application dependency updates, especially because EPSS places it in the 57% percentile.",
+      "tags": [
+        "cve-2026-144776",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-mc5p-3gj7-h877",
+          "url": "https://github.com/advisories/GHSA-mc5p-3gj7-h877"
+        },
+        {
+          "title": "NVD — CVE-2026-144776",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144776"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/toss/es-toolkit/security/advisories/GHSA-mc5p-3gj7-h877"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-145164",
+      "slug": "2026-12-npm-cve-2026-145164",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-145164.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "domutils: Nested feed items multiply media objects in getFeed()",
+      "summary": "domutils: Nested feed items multiply media objects in getFeed()",
+      "vendor": "npm",
+      "product": "domutils",
+      "cve": "CVE-2026-145164",
+      "operator_check": "Check whether domutils is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.1%; percentile: 67%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for domutils. Prioritize it with other application dependency updates, especially because EPSS places it in the 67% percentile.",
+      "tags": [
+        "cve-2026-145164",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-67qx-9g9r-35qr",
+          "url": "https://github.com/advisories/GHSA-67qx-9g9r-35qr"
+        },
+        {
+          "title": "NVD — CVE-2026-145164",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145164"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/fb55/domutils/security/advisories/GHSA-67qx-9g9r-35qr"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-145165",
+      "slug": "2026-12-npm-cve-2026-145165",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-145165.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+      "summary": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+      "vendor": "npm",
+      "product": "domutils",
+      "cve": "CVE-2026-145165",
+      "operator_check": "Check whether domutils is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.4%; percentile: 73%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for domutils. Prioritize it with other application dependency updates, especially because EPSS places it in the 73% percentile.",
+      "tags": [
+        "cve-2026-145165",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-42h4-gpjh-8xhf",
+          "url": "https://github.com/advisories/GHSA-42h4-gpjh-8xhf"
+        },
+        {
+          "title": "NVD — CVE-2026-145165",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145165"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/fb55/domutils/security/advisories/GHSA-42h4-gpjh-8xhf"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-145650",
+      "slug": "2026-12-npm-cve-2026-145650",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-145650.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
+      "summary": "pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
+      "vendor": "npm",
+      "product": "pnpm",
+      "cve": "CVE-2026-145650",
+      "operator_check": "Check whether pnpm is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.4%; percentile: 74%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for pnpm. Prioritize it with other application dependency updates, especially because EPSS places it in the 74% percentile.",
+      "tags": [
+        "cve-2026-145650",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-jg5c-8mvg-5wph",
+          "url": "https://github.com/advisories/GHSA-jg5c-8mvg-5wph"
+        },
+        {
+          "title": "NVD — CVE-2026-145650",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/pnpm/pnpm/security/advisories/GHSA-jg5c-8mvg-5wph"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-59261",
+      "slug": "2026-12-npm-cve-2026-59261",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-59261.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "OpenClaw : Workspace dotenv files could override provider credentials",
+      "summary": "OpenClaw : Workspace dotenv files could override provider credentials",
+      "vendor": "npm",
+      "product": "openclaw",
+      "cve": "CVE-2026-59261",
+      "operator_check": "Check whether openclaw is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.2%; percentile: 9%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for openclaw. Prioritize it with other application dependency updates, especially because EPSS places it in the 9% percentile.",
+      "tags": [
+        "cve-2026-59261",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-4pqj-3c56-5fqq",
+          "url": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq"
+        },
+        {
+          "title": "NVD — CVE-2026-59261",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59261"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/openclaw/openclaw/security/advisories/GHSA-4pqj-3c56-5fqq"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-81874",
+      "slug": "2026-12-npm-cve-2026-81874",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-81874.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "KeyGuard Express has cross-tenant authorization bypass in org-scoped admin tokens",
+      "summary": "KeyGuard Express has cross-tenant authorization bypass in org-scoped admin tokens",
+      "vendor": "npm",
+      "product": "keyguard-express",
+      "cve": "CVE-2026-81874",
+      "operator_check": "Check whether keyguard-express is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.2. EPSS probability: 0.7%; percentile: 55%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for keyguard-express. Prioritize it with other application dependency updates, especially because EPSS places it in the 55% percentile.",
+      "tags": [
+        "cve-2026-81874",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-f3h5-h6ch-chp2",
+          "url": "https://github.com/advisories/GHSA-f3h5-h6ch-chp2"
+        },
+        {
+          "title": "NVD — CVE-2026-81874",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81874"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/tyrmoga/keyguard_express/security/advisories/GHSA-f3h5-h6ch-chp2"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-86600",
+      "slug": "2026-12-npm-cve-2026-86600",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-86600.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Snowflake drivers: Workload identity attestation generated before login host validation",
+      "summary": "Snowflake drivers: Workload identity attestation generated before login host validation",
+      "vendor": "npm",
+      "product": "snowflake-sdk",
+      "cve": "CVE-2026-86600",
+      "operator_check": "Check whether snowflake-sdk is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.3%; percentile: 25%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for snowflake-sdk. Prioritize it with other application dependency updates, especially because EPSS places it in the 25% percentile.",
+      "tags": [
+        "cve-2026-86600",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-q57w-g8rw-8595",
+          "url": "https://github.com/advisories/GHSA-q57w-g8rw-8595"
+        },
+        {
+          "title": "NVD — CVE-2026-86600",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86600"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/snowflakedb/snowflake-connector-nodejs/security/advisories/GHSA-q57w-g8rw-8595"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-93603",
+      "slug": "2026-12-npm-cve-2026-93603",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-93603.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function",
+      "summary": "vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function",
+      "vendor": "npm",
+      "product": "vm2",
+      "cve": "CVE-2026-93603",
+      "operator_check": "Check whether vm2 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.5%; percentile: 46%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for vm2. Prioritize it with other application dependency updates, especially because EPSS places it in the 46% percentile.",
+      "tags": [
+        "cve-2026-93603",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-j89j-5m6r-cr2q",
+          "url": "https://github.com/advisories/GHSA-j89j-5m6r-cr2q"
+        },
+        {
+          "title": "NVD — CVE-2026-93603",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93603"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/patriksimek/vm2/security/advisories/GHSA-j89j-5m6r-cr2q"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-93606",
+      "slug": "2026-12-npm-cve-2026-93606",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-93606.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "vm2 host Promise species handling allows sandbox escape",
+      "summary": "vm2 host Promise species handling allows sandbox escape",
+      "vendor": "npm",
+      "product": "vm2",
+      "cve": "CVE-2026-93606",
+      "operator_check": "Check whether vm2 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.5%; percentile: 46%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for vm2. Prioritize it with other application dependency updates, especially because EPSS places it in the 46% percentile.",
+      "tags": [
+        "cve-2026-93606",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-6454-5x88-m6jw",
+          "url": "https://github.com/advisories/GHSA-6454-5x88-m6jw"
+        },
+        {
+          "title": "NVD — CVE-2026-93606",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93606"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/patriksimek/vm2/security/advisories/GHSA-6454-5x88-m6jw"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-137952",
+      "slug": "2026-12-pypi-cve-2026-137952",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-137952.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal <image href=\"#...\"> Vector References...",
+      "summary": "svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal <image href=\"#...\"> Vector References in SvgRenderer.renderNode()",
+      "vendor": "PyPI",
+      "product": "svglib",
+      "cve": "CVE-2026-137952",
+      "operator_check": "Check whether svglib is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.8%; percentile: 57%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for svglib. Prioritize it with other application dependency updates, especially because EPSS places it in the 57% percentile.",
+      "tags": [
+        "cve-2026-137952",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-cmj4-5g24-pp37",
+          "url": "https://github.com/advisories/GHSA-cmj4-5g24-pp37"
+        },
+        {
+          "title": "NVD — CVE-2026-137952",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137952"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/deeplook/svglib/security/advisories/GHSA-cmj4-5g24-pp37"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-150312",
+      "slug": "2026-12-pypi-cve-2026-150312",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-150312.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "pypdf allows excessive memory use through crafted CMap entries",
+      "summary": "pypdf allows excessive memory use through crafted CMap entries",
+      "vendor": "PyPI",
+      "product": "pypdf",
+      "cve": "CVE-2026-150312",
+      "operator_check": "Check whether pypdf is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.7. EPSS probability: 0.8%; percentile: 60%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for pypdf. Prioritize it with other application dependency updates, especially because EPSS places it in the 60% percentile.",
+      "tags": [
+        "cve-2026-150312",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-vxwm-8m4v-3m2w",
+          "url": "https://github.com/advisories/GHSA-vxwm-8m4v-3m2w"
+        },
+        {
+          "title": "NVD — CVE-2026-150312",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150312"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/py-pdf/pypdf/security/advisories/GHSA-vxwm-8m4v-3m2w"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-150361",
+      "slug": "2026-12-pypi-cve-2026-150361",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-150361.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "zeep: XML Signature Wrapping in WS-Security signature verification",
+      "summary": "zeep: XML Signature Wrapping in WS-Security signature verification",
+      "vendor": "PyPI",
+      "product": "zeep",
+      "cve": "CVE-2026-150361",
+      "operator_check": "Check whether zeep is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.7. EPSS probability: 0.4%; percentile: 36%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for zeep. Prioritize it with other application dependency updates, especially because EPSS places it in the 36% percentile.",
+      "tags": [
+        "cve-2026-150361",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-26xg-pprf-xrpv",
+          "url": "https://github.com/advisories/GHSA-26xg-pprf-xrpv"
+        },
+        {
+          "title": "NVD — CVE-2026-150361",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150361"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/mvantellingen/python-zeep/security/advisories/GHSA-26xg-pprf-xrpv"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-63347",
+      "slug": "2026-12-pypi-cve-2026-63347",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-63347.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "suricata-update: rule archive path traversal allows arbitrary file write",
+      "summary": "suricata-update: rule archive path traversal allows arbitrary file write",
+      "vendor": "PyPI",
+      "product": "suricata-update",
+      "cve": "CVE-2026-63347",
+      "operator_check": "Check whether suricata-update is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.5%; percentile: 76%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for suricata-update. Prioritize it with other application dependency updates, especially because EPSS places it in the 76% percentile.",
+      "tags": [
+        "cve-2026-63347",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-6v4p-4w5x-9fp2",
+          "url": "https://github.com/advisories/GHSA-6v4p-4w5x-9fp2"
+        },
+        {
+          "title": "NVD — CVE-2026-63347",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63347"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/OISF/suricata-update/security/advisories/GHSA-6v4p-4w5x-9fp2"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-85735",
+      "slug": "2026-12-pypi-cve-2026-85735",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-85735.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsm...",
+      "summary": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
+      "vendor": "PyPI",
+      "product": "mcp-shell-server",
+      "cve": "CVE-2026-85735",
+      "operator_check": "Check whether mcp-shell-server is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 7.7. EPSS probability: 1.2%; percentile: 70%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for mcp-shell-server. Prioritize it with other application dependency updates, especially because EPSS places it in the 70% percentile.",
+      "tags": [
+        "cve-2026-85735",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-56qh-7rgp-wfgr",
+          "url": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr"
+        },
+        {
+          "title": "NVD — CVE-2026-85735",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85735"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/tumf/mcp-shell-server/security/advisories/GHSA-56qh-7rgp-wfgr"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-97386",
+      "slug": "2026-12-pypi-cve-2026-97386",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-97386.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
+      "summary": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
+      "vendor": "PyPI",
+      "product": "AbstractIntegratedModule",
+      "cve": "CVE-2026-97386",
+      "operator_check": "Check whether AbstractIntegratedModule is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 9.2. EPSS probability: 1.0%; percentile: 64%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for AbstractIntegratedModule. Prioritize it with other application dependency updates, especially because EPSS places it in the 64% percentile.",
+      "tags": [
+        "cve-2026-97386",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-cj6c-8r52-wgg4",
+          "url": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4"
+        },
+        {
+          "title": "NVD — CVE-2026-97386",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97386"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/Micro-Novelty/IntegratedPipeline-Framework-for-Continual-learning-Machine-Learning-Models/security/advisories/GHSA-cj6c-8r52-wgg4"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-rust-cve-2026-102288",
+      "slug": "2026-12-rust-cve-2026-102288",
+      "url": "https://www.patchbrief.org/items/2026-12-rust-cve-2026-102288.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "fastCRW: Admin and metrics routes are not covered by API key authentication, and CORS defaults to permissive",
+      "summary": "fastCRW: Admin and metrics routes are not covered by API key authentication, and CORS defaults to permissive",
+      "vendor": "Rust",
+      "product": "crw-server",
+      "cve": "CVE-2026-102288",
+      "operator_check": "Check whether crw-server is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 50%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for crw-server. Prioritize it with other application dependency updates, especially because EPSS places it in the 50% percentile.",
+      "tags": [
+        "cve-2026-102288",
+        "vendor-advisory",
+        "rust",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-qq8c-fch4-cxq7",
+          "url": "https://github.com/advisories/GHSA-qq8c-fch4-cxq7"
+        },
+        {
+          "title": "NVD — CVE-2026-102288",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102288"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/fastcrw/crw/security/advisories/GHSA-qq8c-fch4-cxq7"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-servicenow-cve-2026-138442",
+      "slug": "2026-12-servicenow-cve-2026-138442",
+      "url": "https://www.patchbrief.org/items/2026-12-servicenow-cve-2026-138442.html",
+      "date": "2026-12-22",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "cve": "CVE-2026-138442",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-138442 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-25. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-138442",
+        "kev",
+        "servicenow",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-138442",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
         }
       ]
     },
