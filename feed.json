@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-23T16:19:46Z",
-  "total_items": 3023,
+  "generated": "2026-12-24T16:10:19Z",
+  "total_items": 3031,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-23T16:19:46Z",
+    "generated": "2026-12-24T16:10:19Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 2,
-        "started_at": "2026-12-23T16:19:31Z",
-        "finished_at": "2026-12-23T16:19:31Z"
+        "items_seen": 6,
+        "started_at": "2026-12-24T16:10:05Z",
+        "finished_at": "2026-12-24T16:10:05Z"
       },
       {
         "id": "msrc",
@@ -27,17 +27,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-23T16:19:31Z",
-        "finished_at": "2026-12-23T16:19:32Z"
+        "started_at": "2026-12-24T16:10:05Z",
+        "finished_at": "2026-12-24T16:10:06Z"
       },
       {
         "id": "nvd",
         "label": "NVD critical CVEs",
         "role": "source",
         "status": "ok",
-        "items_seen": 0,
-        "started_at": "2026-12-23T16:19:32Z",
-        "finished_at": "2026-12-23T16:19:38Z"
+        "items_seen": 3,
+        "started_at": "2026-12-24T16:10:06Z",
+        "finished_at": "2026-12-24T16:10:12Z"
       },
       {
         "id": "github_advisory",
@@ -45,8 +45,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 30,
-        "started_at": "2026-12-23T16:19:38Z",
-        "finished_at": "2026-12-23T16:19:40Z"
+        "started_at": "2026-12-24T16:10:12Z",
+        "finished_at": "2026-12-24T16:10:13Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-23T16:19:40Z",
-        "finished_at": "2026-12-23T16:19:40Z"
+        "started_at": "2026-12-24T16:10:13Z",
+        "finished_at": "2026-12-24T16:10:13Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,251 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-23T16:19:40Z",
-        "finished_at": "2026-12-23T16:19:40Z"
+        "started_at": "2026-12-24T16:10:13Z",
+        "finished_at": "2026-12-24T16:10:14Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 31,
-        "started_at": "2026-12-23T16:19:40Z",
-        "finished_at": "2026-12-23T16:19:41Z"
+        "items_seen": 38,
+        "started_at": "2026-12-24T16:10:14Z",
+        "finished_at": "2026-12-24T16:10:14Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-nasa-cve-2026-158339",
+      "slug": "2026-12-nasa-cve-2026-158339",
+      "url": "https://www.patchbrief.org/items/2026-12-nasa-cve-2026-158339.html",
+      "date": "2026-12-23",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "NASA F Prime 4.3.0 — CVE-2026-158339 (Critical)",
+      "summary": "NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds::CfdpManager receive path that allows attackers to write files outside intended directories by supplying crafted destination filenames. Attackers able to send CFDP PDUs on the uplink can include '../' sequences or absolute paths in Metadata PDU destination filenames to create or overwrite arbitrary files writable by the flight software process.",
+      "vendor": "NASA",
+      "product": "F Prime 4.3.0",
+      "cve": "CVE-2026-158339",
+      "operator_check": "Review CVE-2026-158339 in your asset inventory. Apply patches per vendor guidance and verify F Prime 4.3.0 is not exposed. CVSS score: 9.1. EPSS probability: 0.7%; percentile: 56%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.1) in NASA F Prime 4.3.0. Patch or mitigate promptly. EPSS percentile: 56%.",
+      "tags": [
+        "cve-2026-158339",
+        "vendor-advisory",
+        "nasa",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-158339",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158339"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/nasa/fprime/blob/v4.4.2/Svc/Ccsds/CfdpManager/Engine.cpp#L400-L406"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/nasa/fprime/blob/v4.4.2/Svc/Ccsds/CfdpManager/TransactionRx.cpp#L1098"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-55560",
+      "slug": "2026-12-pypi-cve-2026-55560",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-55560.html",
+      "date": "2026-12-23",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+      "summary": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+      "vendor": "PyPI",
+      "product": "wsgidav",
+      "cve": "CVE-2026-55560",
+      "operator_check": "Check whether wsgidav is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.5%; percentile: 41%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for wsgidav. Prioritize it with other application dependency updates, especially because EPSS places it in the 41% percentile.",
+      "tags": [
+        "cve-2026-55560",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-wm65-64rq-rh8r",
+          "url": "https://github.com/advisories/GHSA-wm65-64rq-rh8r"
+        },
+        {
+          "title": "NVD — CVE-2026-55560",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55560"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/mar10/wsgidav/security/advisories/GHSA-wm65-64rq-rh8r"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-quantum-cve-2026-156441",
+      "slug": "2026-12-quantum-cve-2026-156441",
+      "url": "https://www.patchbrief.org/items/2026-12-quantum-cve-2026-156441.html",
+      "date": "2026-12-23",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "cve": "CVE-2026-156441",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-156441 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-26. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-156441",
+        "kev",
+        "quantum",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-156441",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-quantum-cve-2026-156442",
+      "slug": "2026-12-quantum-cve-2026-156442",
+      "url": "https://www.patchbrief.org/items/2026-12-quantum-cve-2026-156442.html",
+      "date": "2026-12-23",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "cve": "CVE-2026-156442",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-156442 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-26. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-156442",
+        "kev",
+        "quantum",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-156442",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-six-apart-cve-2026-125615",
+      "slug": "2026-12-six-apart-cve-2026-125615",
+      "url": "https://www.patchbrief.org/items/2026-12-six-apart-cve-2026-125615.html",
+      "date": "2026-12-23",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "cve": "CVE-2026-125615",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-125615 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-26. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-125615",
+        "kev",
+        "six-apart",
+        "cisa-kev",
+        "high-epss"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-125615",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-six-apart-cve-2026-144980",
+      "slug": "2026-12-six-apart-cve-2026-144980",
+      "url": "https://www.patchbrief.org/items/2026-12-six-apart-cve-2026-144980.html",
+      "date": "2026-12-23",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "cve": "CVE-2026-144980",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-144980 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2026-12-26. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-144980",
+        "kev",
+        "six-apart",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-144980",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-smart-cve-2026-158779",
+      "slug": "2026-12-smart-cve-2026-158779",
+      "url": "https://www.patchbrief.org/items/2026-12-smart-cve-2026-158779.html",
+      "date": "2026-12-23",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "Smart Gateways Smart Meter Gateway firmware — CVE-2026-158779 (Critical)",
+      "summary": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers can log in with the unchanged default admin:smartgateways credentials, which stay active after commissioning without enforced password changes, to take administrative control of the gateway.",
+      "vendor": "Smart",
+      "product": "Gateways Smart Meter Gateway firmware",
+      "cve": "CVE-2026-158779",
+      "operator_check": "Review CVE-2026-158779 in your asset inventory. Apply patches per vendor guidance and verify Gateways Smart Meter Gateway firmware is not exposed. CVSS score: 9.8. EPSS probability: 0.8%; percentile: 60%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.8) in Smart Gateways Smart Meter Gateway firmware. Patch or mitigate promptly. EPSS percentile: 60%.",
+      "tags": [
+        "cve-2026-158779",
+        "vendor-advisory",
+        "smart",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-158779",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158779"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://www.smartgateways.nl"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://www.vulncheck.com/advisories/smart-gateways-smart-meter-gateway-through-2026120201-default-administrative-credentials"
+        }
+      ]
+    },
     {
       "id": "2026-12-apple-cve-2026-145459",
       "slug": "2026-12-apple-cve-2026-145459",
@@ -946,6 +1176,41 @@
         {
           "title": "Source reference",
           "url": "https://github.com/patriksimek/vm2/security/advisories/GHSA-6454-5x88-m6jw"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-proxmox-cve-2026-158251",
+      "slug": "2026-12-proxmox-cve-2026-158251",
+      "url": "https://www.patchbrief.org/items/2026-12-proxmox-cve-2026-158251.html",
+      "date": "2026-12-22",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "Proxmox VE libpve-network-api-perl — CVE-2026-158251 (Critical)",
+      "summary": "Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters interpolated into ifupdown2 route or SNAT lines, executing commands as root on every cluster node.",
+      "vendor": "Proxmox",
+      "product": "VE libpve-network-api-perl",
+      "cve": "CVE-2026-158251",
+      "operator_check": "Review CVE-2026-158251 in your asset inventory. Apply patches per vendor guidance and verify VE libpve-network-api-perl is not exposed. CVSS score: 9.1. EPSS probability: 2.4%; percentile: 85%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.1) in Proxmox VE libpve-network-api-perl. Patch or mitigate promptly. EPSS percentile: 85%.",
+      "tags": [
+        "cve-2026-158251",
+        "vendor-advisory",
+        "proxmox",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-158251",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878811"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://git.proxmox.com/?p=pve-network.git;a=blob;f=src/PVE/Network/SDN/SubnetPlugin.pm;hb=905c612e3047000bd52da9a0a80cd581766b7c75#l35"
         }
       ]
     },
