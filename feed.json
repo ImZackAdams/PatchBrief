@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-25T16:16:34Z",
-  "total_items": 3031,
+  "generated": "2026-12-26T15:32:40Z",
+  "total_items": 3032,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-25T16:16:34Z",
+    "generated": "2026-12-26T15:32:40Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 6,
-        "started_at": "2026-12-25T16:16:21Z",
-        "finished_at": "2026-12-25T16:16:22Z"
+        "items_seen": 4,
+        "started_at": "2026-12-26T15:32:28Z",
+        "finished_at": "2026-12-26T15:32:28Z"
       },
       {
         "id": "msrc",
@@ -27,26 +27,26 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-25T16:16:22Z",
-        "finished_at": "2026-12-25T16:16:22Z"
+        "started_at": "2026-12-26T15:32:28Z",
+        "finished_at": "2026-12-26T15:32:28Z"
       },
       {
         "id": "nvd",
         "label": "NVD critical CVEs",
         "role": "source",
         "status": "ok",
-        "items_seen": 3,
-        "started_at": "2026-12-25T16:16:22Z",
-        "finished_at": "2026-12-25T16:16:29Z"
+        "items_seen": 1,
+        "started_at": "2026-12-26T15:32:28Z",
+        "finished_at": "2026-12-26T15:32:35Z"
       },
       {
         "id": "github_advisory",
         "label": "GitHub Security Advisories",
         "role": "source",
         "status": "ok",
-        "items_seen": 30,
-        "started_at": "2026-12-25T16:16:29Z",
-        "finished_at": "2026-12-25T16:16:30Z"
+        "items_seen": 1,
+        "started_at": "2026-12-26T15:32:35Z",
+        "finished_at": "2026-12-26T15:32:35Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-25T16:16:30Z",
-        "finished_at": "2026-12-25T16:16:30Z"
+        "started_at": "2026-12-26T15:32:35Z",
+        "finished_at": "2026-12-26T15:32:36Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,56 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-25T16:16:30Z",
-        "finished_at": "2026-12-25T16:16:31Z"
+        "started_at": "2026-12-26T15:32:36Z",
+        "finished_at": "2026-12-26T15:32:36Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 38,
-        "started_at": "2026-12-25T16:16:31Z",
-        "finished_at": "2026-12-25T16:16:31Z"
+        "items_seen": 6,
+        "started_at": "2026-12-26T15:32:36Z",
+        "finished_at": "2026-12-26T15:32:36Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-convex-cve-2026-159417",
+      "slug": "2026-12-convex-cve-2026-159417",
+      "url": "https://www.patchbrief.org/items/2026-12-convex-cve-2026-159417.html",
+      "date": "2026-12-24",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "Convex Auth — CVE-2026-159417 (Critical)",
+      "summary": "Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerificationCodeImpl() that lets unauthenticated attackers take over accounts by supplying an email parameter to phone providers. Attackers can submit a victim's email alongside their own phone number to sign in as the victim, or mark arbitrary phone numbers as verified on their own account.",
+      "vendor": "Convex",
+      "product": "Auth",
+      "cve": "CVE-2026-159417",
+      "operator_check": "Review CVE-2026-159417 in your asset inventory. Apply patches per vendor guidance and verify Auth is not exposed. CVSS score: 9.1. EPSS probability: 0.6%; percentile: 51%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.1) in Convex Auth. Patch or mitigate promptly. EPSS percentile: 51%.",
+      "tags": [
+        "cve-2026-159417",
+        "vendor-advisory",
+        "convex",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-159417",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159417"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/convex/convex-auth/blob/v0.0.98/src/server/implementation/mutations/createVerificationCode.ts#L40-L74"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/convex/convex-auth/commit/a0474d3b8fa2757fb2c24915603e65aaea94c88a"
+        }
+      ]
+    },
     {
       "id": "2026-12-nasa-cve-2026-158339",
       "slug": "2026-12-nasa-cve-2026-158339",
