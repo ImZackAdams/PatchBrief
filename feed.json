@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-26T15:32:40Z",
-  "total_items": 3032,
+  "generated": "2026-12-27T15:54:07Z",
+  "total_items": 3033,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-26T15:32:40Z",
+    "generated": "2026-12-27T15:54:07Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 4,
-        "started_at": "2026-12-26T15:32:28Z",
-        "finished_at": "2026-12-26T15:32:28Z"
+        "items_seen": 0,
+        "started_at": "2026-12-27T15:53:54Z",
+        "finished_at": "2026-12-27T15:53:54Z"
       },
       {
         "id": "msrc",
@@ -27,8 +27,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-26T15:32:28Z",
-        "finished_at": "2026-12-26T15:32:28Z"
+        "started_at": "2026-12-27T15:53:54Z",
+        "finished_at": "2026-12-27T15:53:55Z"
       },
       {
         "id": "nvd",
@@ -36,17 +36,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 1,
-        "started_at": "2026-12-26T15:32:28Z",
-        "finished_at": "2026-12-26T15:32:35Z"
+        "started_at": "2026-12-27T15:53:55Z",
+        "finished_at": "2026-12-27T15:54:01Z"
       },
       {
         "id": "github_advisory",
         "label": "GitHub Security Advisories",
         "role": "source",
         "status": "ok",
-        "items_seen": 1,
-        "started_at": "2026-12-26T15:32:35Z",
-        "finished_at": "2026-12-26T15:32:35Z"
+        "items_seen": 0,
+        "started_at": "2026-12-27T15:54:01Z",
+        "finished_at": "2026-12-27T15:54:02Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-26T15:32:35Z",
-        "finished_at": "2026-12-26T15:32:36Z"
+        "started_at": "2026-12-27T15:54:02Z",
+        "finished_at": "2026-12-27T15:54:02Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,56 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-26T15:32:36Z",
-        "finished_at": "2026-12-26T15:32:36Z"
+        "started_at": "2026-12-27T15:54:02Z",
+        "finished_at": "2026-12-27T15:54:02Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 6,
-        "started_at": "2026-12-26T15:32:36Z",
-        "finished_at": "2026-12-26T15:32:36Z"
+        "items_seen": 1,
+        "started_at": "2026-12-27T15:54:02Z",
+        "finished_at": "2026-12-27T15:54:03Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-pgyer-cve-2026-160227",
+      "slug": "2026-12-pgyer-cve-2026-160227",
+      "url": "https://www.patchbrief.org/items/2026-12-pgyer-cve-2026-160227.html",
+      "date": "2026-12-26",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "PGYER CodeFever — CVE-2026-160227 (Critical)",
+      "summary": "PGYER CodeFever before commit 21078db contains an improper restriction of excessive authentication attempts vulnerability in the resetPassword() action of application/controllers/user.php. Unauthenticated attackers knowing an account email can brute-force weak TOTP reset codes, which are multiples of 4 across 21 time steps, to reset passwords and take over accounts.",
+      "vendor": "PGYER",
+      "product": "CodeFever",
+      "cve": "CVE-2026-160227",
+      "operator_check": "Review CVE-2026-160227 in your asset inventory. Apply patches per vendor guidance and verify CodeFever is not exposed. CVSS score: 9.8. EPSS probability: 0.7%; percentile: 56%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.8) in PGYER CodeFever. Patch or mitigate promptly. EPSS percentile: 56%.",
+      "tags": [
+        "cve-2026-160227",
+        "vendor-advisory",
+        "pgyer",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-160227",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160227"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/PGYER/codefever/blob/5045eab84cfc4bf7565ed9f8b80d940fb46c2a9a/application/controllers/user.php#L240-L268"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/PGYER/codefever/blob/5045eab84cfc4bf7565ed9f8b80d940fb46c2a9a/application/libraries/service/Utility/TOTP.php#L9-L65"
+        }
+      ]
+    },
     {
       "id": "2026-12-convex-cve-2026-159417",
       "slug": "2026-12-convex-cve-2026-159417",
