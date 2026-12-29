@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-28T20:35:12Z",
-  "total_items": 3042,
+  "generated": "2026-12-29T16:58:19Z",
+  "total_items": 3048,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-28T20:35:12Z",
+    "generated": "2026-12-29T16:58:19Z",
     "source_count": 7,
     "sources": [
       {
@@ -18,8 +18,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 3,
-        "started_at": "2026-12-28T19:48:03Z",
-        "finished_at": "2026-12-28T19:48:03Z"
+        "started_at": "2026-12-29T16:58:06Z",
+        "finished_at": "2026-12-29T16:58:06Z"
       },
       {
         "id": "msrc",
@@ -27,26 +27,26 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-28T19:48:03Z",
-        "finished_at": "2026-12-28T19:48:04Z"
+        "started_at": "2026-12-29T16:58:06Z",
+        "finished_at": "2026-12-29T16:58:06Z"
       },
       {
         "id": "nvd",
         "label": "NVD critical CVEs",
         "role": "source",
         "status": "ok",
-        "items_seen": 2,
-        "started_at": "2026-12-28T19:48:04Z",
-        "finished_at": "2026-12-28T19:48:10Z"
+        "items_seen": 3,
+        "started_at": "2026-12-29T16:58:06Z",
+        "finished_at": "2026-12-29T16:58:13Z"
       },
       {
         "id": "github_advisory",
         "label": "GitHub Security Advisories",
         "role": "source",
         "status": "ok",
-        "items_seen": 4,
-        "started_at": "2026-12-28T19:48:10Z",
-        "finished_at": "2026-12-28T19:48:11Z"
+        "items_seen": 7,
+        "started_at": "2026-12-29T16:58:13Z",
+        "finished_at": "2026-12-29T16:58:14Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-28T19:48:11Z",
-        "finished_at": "2026-12-28T19:48:11Z"
+        "started_at": "2026-12-29T16:58:14Z",
+        "finished_at": "2026-12-29T16:58:14Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,126 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-28T19:48:11Z",
-        "finished_at": "2026-12-28T19:48:12Z"
+        "started_at": "2026-12-29T16:58:14Z",
+        "finished_at": "2026-12-29T16:58:15Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 4,
-        "started_at": "2026-12-28T19:48:12Z",
-        "finished_at": "2026-12-28T19:48:12Z"
+        "items_seen": 11,
+        "started_at": "2026-12-29T16:58:15Z",
+        "finished_at": "2026-12-29T16:58:15Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-drytrix-cve-2026-161356",
+      "slug": "2026-12-drytrix-cve-2026-161356",
+      "url": "https://www.patchbrief.org/items/2026-12-drytrix-cve-2026-161356.html",
+      "date": "2026-12-29",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "DRYTRIX TimeTracker 5.20.0 — CVE-2026-161356 (Critical)",
+      "summary": "DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml. Unauthenticated attackers can send POST /login with a valid username such as admin and no password to obtain an authenticated session for accounts without two-factor authentication.",
+      "vendor": "DRYTRIX",
+      "product": "TimeTracker 5.20.0",
+      "cve": "CVE-2026-161356",
+      "operator_check": "Review CVE-2026-161356 in your asset inventory. Apply patches per vendor guidance and verify TimeTracker 5.20.0 is not exposed. CVSS score: 9.8. EPSS probability: 1.1%; percentile: 66%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.8) in DRYTRIX TimeTracker 5.20.0. Patch or mitigate promptly. EPSS percentile: 66%.",
+      "tags": [
+        "cve-2026-161356",
+        "vendor-advisory",
+        "drytrix",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-161356",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161356"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/DRYTRIX/TimeTracker/blob/v5.22.0/app/routes/auth.py#L379-L388"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/DRYTRIX/TimeTracker/blob/v5.22.0/app/routes/auth.py#L630-L636"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-manage-cve-2026-161571",
+      "slug": "2026-12-manage-cve-2026-161571",
+      "url": "https://www.patchbrief.org/items/2026-12-manage-cve-2026-161571.html",
+      "date": "2026-12-29",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "Manage My Damn Life 0.10.5 — CVE-2026-161571 (Critical)",
+      "summary": "Manage My Damn Life 0.10.5 before 0.11.1 contains a weak password recovery vulnerability in otpIsValid() that validates reset codes against stored submission attempts instead of emailed codes. Unauthenticated attackers knowing a username can submit a chosen code's hash to /api/users/modifypassword, then the code itself, to reset any account password including administrators.",
+      "vendor": "Manage",
+      "product": "My Damn Life 0.10.5",
+      "cve": "CVE-2026-161571",
+      "operator_check": "Review CVE-2026-161571 in your asset inventory. Apply patches per vendor guidance and verify My Damn Life 0.10.5 is not exposed. CVSS score: 9.8.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.8) in Manage My Damn Life 0.10.5. Patch or mitigate promptly.",
+      "tags": [
+        "cve-2026-161571",
+        "vendor-advisory",
+        "manage",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-161571",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161571"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/intri-in/manage-my-damn-life-nextjs/blob/v0.11.0/src/helpers/api/otp.ts#L112-L142"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/intri-in/manage-my-damn-life-nextjs/commit/bcf081e5e1d21ee284dad7c474e39b6f9af9dfd8"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-multica-cve-2026-161556",
+      "slug": "2026-12-multica-cve-2026-161556",
+      "url": "https://www.patchbrief.org/items/2026-12-multica-cve-2026-161556.html",
+      "date": "2026-12-29",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "Multica Desktop — CVE-2026-161556 (Critical)",
+      "summary": "Multica Desktop through 0.19.0 contains an origin validation vulnerability in createRendererWebPreferences() that disables webSecurity for file:// renderer windows, allowing authenticated workspace guests to read local files. Attackers can post a comment with an HTML code block whose script runs in the CodeBlockIframe preview when a victim opens the issue, stealing the plaintext personal access token from config.json to take over the account and run the victim's agents.",
+      "vendor": "Multica",
+      "product": "Desktop",
+      "cve": "CVE-2026-161556",
+      "operator_check": "Review CVE-2026-161556 in your asset inventory. Apply patches per vendor guidance and verify Desktop is not exposed. CVSS score: 9.0.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.0) in Multica Desktop. Patch or mitigate promptly.",
+      "tags": [
+        "cve-2026-161556",
+        "vendor-advisory",
+        "multica",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-161556",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161556"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/multica-ai/multica/blob/v0.19.0/apps/desktop/src/main/renderer-web-preferences.ts#L31-L37"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/multica-ai/multica/blob/v0.19.0/packages/views/editor/code-block-iframe.tsx#L51-L58"
+        }
+      ]
+    },
     {
       "id": "2026-12-composer-cve-2026-161167",
       "slug": "2026-12-composer-cve-2026-161167",
@@ -145,6 +250,111 @@
         {
           "title": "Source reference",
           "url": "https://github.com/outdoorbits/little-backup-box/blob/v1.0.0/scripts/cmd.php#L550"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2026-161211",
+      "slug": "2026-12-maven-cve-2026-161211",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2026-161211.html",
+      "date": "2026-12-28",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Validator has remote code execution in the checker service through request-supplied schemas",
+      "summary": "Validator has remote code execution in the checker service through request-supplied schemas",
+      "vendor": "Maven",
+      "product": "nu.validator:validator",
+      "cve": "CVE-2026-161211",
+      "operator_check": "Check whether nu.validator:validator is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 3.0%; percentile: 88%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for nu.validator:validator. Prioritize it with other application dependency updates, especially because EPSS places it in the 88% percentile.",
+      "tags": [
+        "cve-2026-161211",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-h42g-x9f9-rgvr",
+          "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr"
+        },
+        {
+          "title": "NVD — CVE-2026-161211",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-159117",
+      "slug": "2026-12-npm-cve-2026-159117",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-159117.html",
+      "date": "2026-12-28",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Forge: Host name check of forge.http ignores the names in subjectAltName",
+      "summary": "Forge: Host name check of forge.http ignores the names in subjectAltName",
+      "vendor": "npm",
+      "product": "node-forge",
+      "cve": "CVE-2026-159117",
+      "operator_check": "Check whether node-forge is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.3%; percentile: 18%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for node-forge. Prioritize it with other application dependency updates, especially because EPSS places it in the 18% percentile.",
+      "tags": [
+        "cve-2026-159117",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-9qhm-wq3j-j774",
+          "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774"
+        },
+        {
+          "title": "NVD — CVE-2026-159117",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159117"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-9qhm-wq3j-j774"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-161164",
+      "slug": "2026-12-npm-cve-2026-161164",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-161164.html",
+      "date": "2026-12-28",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
+      "summary": "Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
+      "vendor": "npm",
+      "product": "node-forge",
+      "cve": "CVE-2026-161164",
+      "operator_check": "Check whether node-forge is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.5%; percentile: 43%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for node-forge. Prioritize it with other application dependency updates, especially because EPSS places it in the 43% percentile.",
+      "tags": [
+        "cve-2026-161164",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-q5xr-2c22-5qfr",
+          "url": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr"
+        },
+        {
+          "title": "NVD — CVE-2026-161164",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161164"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-q5xr-2c22-5qfr"
         }
       ]
     },
