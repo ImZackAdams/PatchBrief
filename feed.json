@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-30T18:47:29Z",
-  "total_items": 3088,
+  "generated": "2026-12-31T16:59:57Z",
+  "total_items": 3105,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-30T18:47:29Z",
+    "generated": "2026-12-31T16:59:57Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 15,
-        "started_at": "2026-12-30T18:47:16Z",
-        "finished_at": "2026-12-30T18:47:16Z"
+        "items_seen": 16,
+        "started_at": "2026-12-31T16:59:42Z",
+        "finished_at": "2026-12-31T16:59:43Z"
       },
       {
         "id": "msrc",
@@ -27,17 +27,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-30T18:47:16Z",
-        "finished_at": "2026-12-30T18:47:17Z"
+        "started_at": "2026-12-31T16:59:43Z",
+        "finished_at": "2026-12-31T16:59:43Z"
       },
       {
         "id": "nvd",
         "label": "NVD critical CVEs",
         "role": "source",
         "status": "ok",
-        "items_seen": 3,
-        "started_at": "2026-12-30T18:47:17Z",
-        "finished_at": "2026-12-30T18:47:23Z"
+        "items_seen": 6,
+        "started_at": "2026-12-31T16:59:43Z",
+        "finished_at": "2026-12-31T16:59:50Z"
       },
       {
         "id": "github_advisory",
@@ -45,8 +45,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 30,
-        "started_at": "2026-12-30T18:47:23Z",
-        "finished_at": "2026-12-30T18:47:24Z"
+        "started_at": "2026-12-31T16:59:50Z",
+        "finished_at": "2026-12-31T16:59:51Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-30T18:47:24Z",
-        "finished_at": "2026-12-30T18:47:24Z"
+        "started_at": "2026-12-31T16:59:51Z",
+        "finished_at": "2026-12-31T16:59:52Z"
       },
       {
         "id": "exploitdb",
@@ -63,21 +63,262 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-30T18:47:24Z",
-        "finished_at": "2026-12-30T18:47:25Z"
+        "started_at": "2026-12-31T16:59:52Z",
+        "finished_at": "2026-12-31T16:59:52Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 39,
-        "started_at": "2026-12-30T18:47:25Z",
-        "finished_at": "2026-12-30T18:47:25Z"
+        "items_seen": 46,
+        "started_at": "2026-12-31T16:59:52Z",
+        "finished_at": "2026-12-31T16:59:52Z"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-baarai-cve-2026-162819",
+      "slug": "2026-12-baarai-cve-2026-162819",
+      "url": "https://www.patchbrief.org/items/2026-12-baarai-cve-2026-162819.html",
+      "date": "2026-12-31",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "BaaRai ARTEX 0.7.2 — CVE-2026-162819 (Critical)",
+      "summary": "BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfiltered shared-browser Playwright MCP tools. Attacker-influenced target content can prompt-inject agents into calling browser_run_code_unsafe, browser_file_upload or browser_drop to access other engagements' workspaces, browser profiles and audit data.",
+      "vendor": "BaaRai",
+      "product": "ARTEX 0.7.2",
+      "cve": "CVE-2026-162819",
+      "operator_check": "Review CVE-2026-162819 in your asset inventory. Apply patches per vendor guidance and verify ARTEX 0.7.2 is not exposed. CVSS score: 9.3. EPSS probability: 0.6%; percentile: 47%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.3) in BaaRai ARTEX 0.7.2. Patch or mitigate promptly. EPSS percentile: 47%.",
+      "tags": [
+        "cve-2026-162819",
+        "vendor-advisory",
+        "baarai",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-162819",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162819"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/BaaRai/ARTEX/commit/64b5e5dee50bf027015aaad75b4380ca17df086b"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.3"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-baarai-cve-2026-162826",
+      "slug": "2026-12-baarai-cve-2026-162826",
+      "url": "https://www.patchbrief.org/items/2026-12-baarai-cve-2026-162826.html",
+      "date": "2026-12-31",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "BaaRai ARTEX 0.7.2 — CVE-2026-162826 (Critical)",
+      "summary": "BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects only URL arguments and ignores the filename argument of shared-browser MCP tools. A malicious scanned page can steer the agent into browser_network_request writing attacker bytes into the panel, planting a PKCS#11 module that Chromium loads to run code as the executor.",
+      "vendor": "BaaRai",
+      "product": "ARTEX 0.7.2",
+      "cve": "CVE-2026-162826",
+      "operator_check": "Review CVE-2026-162826 in your asset inventory. Apply patches per vendor guidance and verify ARTEX 0.7.2 is not exposed. CVSS score: 9.3. EPSS probability: 1.1%; percentile: 67%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.3) in BaaRai ARTEX 0.7.2. Patch or mitigate promptly. EPSS percentile: 67%.",
+      "tags": [
+        "cve-2026-162826",
+        "vendor-advisory",
+        "baarai",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-162826",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162826"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/BaaRai/ARTEX/commit/ff4c32097aa87881b6e71fc947f429dbf93e2af7"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.3"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-halo-service-solutio-cve-2026-160777",
+      "slug": "2026-12-halo-service-solutio-cve-2026-160777",
+      "url": "https://www.patchbrief.org/items/2026-12-halo-service-solutio-cve-2026-160777.html",
+      "date": "2026-12-31",
+      "type": "KEV",
+      "signal": "Known exploited",
+      "title": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "cve": "CVE-2026-160777",
+      "operator_check": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "why_it_matters": "CVE-2026-160777 is listed in CISA's Known Exploited Vulnerabilities catalog, confirming active exploitation in the wild. CISA remediation deadline: 2027-01-03. Treat remediation as urgent.",
+      "tags": [
+        "cve-2026-160777",
+        "kev",
+        "halo-service-solutions",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "CISA KEV catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD — CVE-2026-160777",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-162250",
+      "slug": "2026-12-npm-cve-2026-162250",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-162250.html",
+      "date": "2026-12-31",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "ws: DoS via unaborted decompression after payload limit exceeded",
+      "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
+      "vendor": "npm",
+      "product": "ws",
+      "cve": "CVE-2026-162250",
+      "operator_check": "Check whether ws is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 47%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for ws. Prioritize it with other application dependency updates, especially because EPSS places it in the 47% percentile.",
+      "tags": [
+        "cve-2026-162250",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-8862-65x6-997w",
+          "url": "https://github.com/advisories/GHSA-8862-65x6-997w"
+        },
+        {
+          "title": "NVD — CVE-2026-162250",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162250"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/websockets/ws/security/advisories/GHSA-8862-65x6-997w"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-162251",
+      "slug": "2026-12-npm-cve-2026-162251",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-162251.html",
+      "date": "2026-12-31",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "ws: DoS via event loop blocking when parsing WebSocket frames",
+      "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
+      "vendor": "npm",
+      "product": "ws",
+      "cve": "CVE-2026-162251",
+      "operator_check": "Check whether ws is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.6%; percentile: 47%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for ws. Prioritize it with other application dependency updates, especially because EPSS places it in the 47% percentile.",
+      "tags": [
+        "cve-2026-162251",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-25qv-j4h4-x525",
+          "url": "https://github.com/advisories/GHSA-25qv-j4h4-x525"
+        },
+        {
+          "title": "NVD — CVE-2026-162251",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162251"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/websockets/ws/security/advisories/GHSA-25qv-j4h4-x525"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-rubygems-cve-2026-162796",
+      "slug": "2026-12-rubygems-cve-2026-162796",
+      "url": "https://www.patchbrief.org/items/2026-12-rubygems-cve-2026-162796.html",
+      "date": "2026-12-31",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Puma: pumactl does not verify the TLS identity of SSL control servers",
+      "summary": "Puma: pumactl does not verify the TLS identity of SSL control servers",
+      "vendor": "RubyGems",
+      "product": "puma",
+      "cve": "CVE-2026-162796",
+      "operator_check": "Check whether puma is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 8.3.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for puma. Prioritize it with other application dependency updates.",
+      "tags": [
+        "cve-2026-162796",
+        "vendor-advisory",
+        "rubygems",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-86xc-wrr9-xmmq",
+          "url": "https://github.com/advisories/GHSA-86xc-wrr9-xmmq"
+        },
+        {
+          "title": "NVD — CVE-2026-162796",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162796"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/puma/puma/security/advisories/GHSA-86xc-wrr9-xmmq"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-virto-cve-2022-51038",
+      "slug": "2026-12-virto-cve-2022-51038",
+      "url": "https://www.patchbrief.org/items/2026-12-virto-cve-2022-51038.html",
+      "date": "2026-12-31",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "Virto Commerce Platform 3.0.0 — CVE-2022-51038 (Critical)",
+      "summary": "Virto Commerce Platform 3.0.0 before 3.216.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge JWT access tokens using a hard-coded signing key. Attackers can sign tokens with the shipped virtocommerce.pfx key carrying the __administrator role to list accounts and create administrator accounts via the platform API.",
+      "vendor": "Virto",
+      "product": "Commerce Platform 3.0.0",
+      "cve": "CVE-2022-51038",
+      "operator_check": "Review CVE-2022-51038 in your asset inventory. Apply patches per vendor guidance and verify Commerce Platform 3.0.0 is not exposed. CVSS score: 9.8. EPSS probability: 0.8%; percentile: 60%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.8) in Virto Commerce Platform 3.0.0. Patch or mitigate promptly. EPSS percentile: 60%.",
+      "tags": [
+        "cve-2022-51038",
+        "vendor-advisory",
+        "virto",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2022-51038",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-51038"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/VirtoCommerce/vc-platform/blob/3.215.0/src/VirtoCommerce.Platform.Web/Startup.cs#L219-L245"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/VirtoCommerce/vc-platform/blob/3.215.0/src/VirtoCommerce.Platform.Web/Startup.cs#L353-L366"
+        }
+      ]
+    },
     {
       "id": "2026-12-broadcom-cve-2026-149566",
       "slug": "2026-12-broadcom-cve-2026-149566",
@@ -106,6 +347,111 @@
         {
           "title": "NVD — CVE-2026-149566",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-composer-cve-2026-64625",
+      "slug": "2026-12-composer-cve-2026-64625",
+      "url": "https://www.patchbrief.org/items/2026-12-composer-cve-2026-64625.html",
+      "date": "2026-12-30",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"`",
+      "summary": "AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"`",
+      "vendor": "Composer",
+      "product": "wwbn/avideo",
+      "cve": "CVE-2026-64625",
+      "operator_check": "Check whether wwbn/avideo is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 9.3. EPSS probability: 0.4%; percentile: 30%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for wwbn/avideo. Prioritize it with other application dependency updates, especially because EPSS places it in the 30% percentile.",
+      "tags": [
+        "cve-2026-64625",
+        "vendor-advisory",
+        "composer",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-rc5x-vh5v-473f",
+          "url": "https://github.com/advisories/GHSA-rc5x-vh5v-473f"
+        },
+        {
+          "title": "NVD — CVE-2026-64625",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64625"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/WWBN/AVideo/security/advisories/GHSA-rc5x-vh5v-473f"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-go-cve-2026-162295",
+      "slug": "2026-12-go-cve-2026-162295",
+      "url": "https://www.patchbrief.org/items/2026-12-go-cve-2026-162295.html",
+      "date": "2026-12-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "kamal-proxy has no client connection timeouts, allowing denial of service via slow or idle connections",
+      "summary": "kamal-proxy has no client connection timeouts, allowing denial of service via slow or idle connections",
+      "vendor": "Go",
+      "product": "github.com/basecamp/kamal-proxy",
+      "cve": "CVE-2026-162295",
+      "operator_check": "Check whether github.com/basecamp/kamal-proxy is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.5%; percentile: 43%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for github.com/basecamp/kamal-proxy. Prioritize it with other application dependency updates, especially because EPSS places it in the 43% percentile.",
+      "tags": [
+        "cve-2026-162295",
+        "vendor-advisory",
+        "go",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-g8jf-9mcc-x4f2",
+          "url": "https://github.com/advisories/GHSA-g8jf-9mcc-x4f2"
+        },
+        {
+          "title": "NVD — CVE-2026-162295",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162295"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/basecamp/kamal-proxy/security/advisories/GHSA-g8jf-9mcc-x4f2"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maven-cve-2022-28355",
+      "slug": "2026-12-maven-cve-2022-28355",
+      "url": "https://www.patchbrief.org/items/2026-12-maven-cve-2022-28355.html",
+      "date": "2026-12-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "Scala.js: java.util.UUID.randomUUID() uses an insecure PRNG",
+      "summary": "Scala.js: java.util.UUID.randomUUID() uses an insecure PRNG",
+      "vendor": "Maven",
+      "product": "org.scala-js:scalajs-library_2.13",
+      "cve": "CVE-2022-28355",
+      "operator_check": "Check whether org.scala-js:scalajs-library_2.13 is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.4%; percentile: 75%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for org.scala-js:scalajs-library_2.13. Prioritize it with other application dependency updates, especially because EPSS places it in the 75% percentile.",
+      "tags": [
+        "cve-2022-28355",
+        "vendor-advisory",
+        "maven",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-j2f9-w8wh-9ww4",
+          "url": "https://github.com/advisories/GHSA-j2f9-w8wh-9ww4"
+        },
+        {
+          "title": "NVD — CVE-2022-28355",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-28355"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/scala-js/scala-js/security/advisories/GHSA-j2f9-w8wh-9ww4"
         }
       ]
     },
@@ -460,6 +806,111 @@
       ]
     },
     {
+      "id": "2026-12-npm-cve-2026-162252",
+      "slug": "2026-12-npm-cve-2026-162252",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-162252.html",
+      "date": "2026-12-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "ws: DoS via uncaught TypeError when parsing WebSocket frames",
+      "summary": "ws: DoS via uncaught TypeError when parsing WebSocket frames",
+      "vendor": "npm",
+      "product": "ws",
+      "cve": "CVE-2026-162252",
+      "operator_check": "Check whether ws is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.7%; percentile: 54%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for ws. Prioritize it with other application dependency updates, especially because EPSS places it in the 54% percentile.",
+      "tags": [
+        "cve-2026-162252",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-w7p6-25gg-jppr",
+          "url": "https://github.com/advisories/GHSA-w7p6-25gg-jppr"
+        },
+        {
+          "title": "NVD — CVE-2026-162252",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162252"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/websockets/ws/security/advisories/GHSA-w7p6-25gg-jppr"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-162253",
+      "slug": "2026-12-npm-cve-2026-162253",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-162253.html",
+      "date": "2026-12-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "ws: Memory exhaustion DoS via retained backing buffers",
+      "summary": "ws: Memory exhaustion DoS via retained backing buffers",
+      "vendor": "npm",
+      "product": "ws",
+      "cve": "CVE-2026-162253",
+      "operator_check": "Check whether ws is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.0%; percentile: 64%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for ws. Prioritize it with other application dependency updates, especially because EPSS places it in the 64% percentile.",
+      "tags": [
+        "cve-2026-162253",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-rx28-c24h-x234",
+          "url": "https://github.com/advisories/GHSA-rx28-c24h-x234"
+        },
+        {
+          "title": "NVD — CVE-2026-162253",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162253"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/websockets/ws/security/advisories/GHSA-rx28-c24h-x234"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-npm-cve-2026-162278",
+      "slug": "2026-12-npm-cve-2026-162278",
+      "url": "https://www.patchbrief.org/items/2026-12-npm-cve-2026-162278.html",
+      "date": "2026-12-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "js-yaml: Uncontrolled Resource Consumption",
+      "summary": "js-yaml: Uncontrolled Resource Consumption",
+      "vendor": "npm",
+      "product": "js-yaml",
+      "cve": "CVE-2026-162278",
+      "operator_check": "Check whether js-yaml is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 1.1%; percentile: 66%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for js-yaml. Prioritize it with other application dependency updates, especially because EPSS places it in the 66% percentile.",
+      "tags": [
+        "cve-2026-162278",
+        "vendor-advisory",
+        "npm",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-2xrw-5p2q-h55j",
+          "url": "https://github.com/advisories/GHSA-2xrw-5p2q-h55j"
+        },
+        {
+          "title": "NVD — CVE-2026-162278",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162278"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/nodeca/js-yaml/security/advisories/GHSA-2xrw-5p2q-h55j"
+        }
+      ]
+    },
+    {
       "id": "2026-12-papercut-cve-2026-160616",
       "slug": "2026-12-papercut-cve-2026-160616",
       "url": "https://www.patchbrief.org/items/2026-12-papercut-cve-2026-160616.html",
@@ -580,6 +1031,146 @@
         {
           "title": "NVD — CVE-2026-94182",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-15977",
+      "slug": "2026-12-pypi-cve-2026-15977",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-15977.html",
+      "date": "2026-12-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)",
+      "summary": "SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)",
+      "vendor": "PyPI",
+      "product": "sglang",
+      "cve": "CVE-2026-15977",
+      "operator_check": "Check whether sglang is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.3%; percentile: 29%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for sglang. Prioritize it with other application dependency updates, especially because EPSS places it in the 29% percentile.",
+      "tags": [
+        "cve-2026-15977",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-r8xv-p3w3-58q4",
+          "url": "https://github.com/advisories/GHSA-r8xv-p3w3-58q4"
+        },
+        {
+          "title": "NVD — CVE-2026-15977",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15977"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/sgl-project/sglang/security/advisories/GHSA-r8xv-p3w3-58q4"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-pypi-cve-2026-15978",
+      "slug": "2026-12-pypi-cve-2026-15978",
+      "url": "https://www.patchbrief.org/items/2026-12-pypi-cve-2026-15978.html",
+      "date": "2026-12-30",
+      "type": "Vendor advisory",
+      "signal": "High-risk advisory",
+      "title": "SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-20...",
+      "summary": "SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+      "vendor": "PyPI",
+      "product": "sglang",
+      "cve": "CVE-2026-15978",
+      "operator_check": "Check whether sglang is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. EPSS probability: 0.7%; percentile: 53%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for sglang. Prioritize it with other application dependency updates, especially because EPSS places it in the 53% percentile.",
+      "tags": [
+        "cve-2026-15978",
+        "vendor-advisory",
+        "pypi",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-cpqq-22v3-2wfm",
+          "url": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm"
+        },
+        {
+          "title": "NVD — CVE-2026-15978",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15978"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/sgl-project/sglang/security/advisories/GHSA-cpqq-22v3-2wfm"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-rubygems-cve-2026-162279",
+      "slug": "2026-12-rubygems-cve-2026-162279",
+      "url": "https://www.patchbrief.org/items/2026-12-rubygems-cve-2026-162279.html",
+      "date": "2026-12-30",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "debug: Remote debugger cookie is not checked for some kinds of clients",
+      "summary": "debug: Remote debugger cookie is not checked for some kinds of clients",
+      "vendor": "RubyGems",
+      "product": "debug",
+      "cve": "CVE-2026-162279",
+      "operator_check": "Check whether debug is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 9.2. EPSS probability: 0.5%; percentile: 45%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for debug. Prioritize it with other application dependency updates, especially because EPSS places it in the 45% percentile.",
+      "tags": [
+        "cve-2026-162279",
+        "vendor-advisory",
+        "rubygems",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-7r39-x8rp-x2hf",
+          "url": "https://github.com/advisories/GHSA-7r39-x8rp-x2hf"
+        },
+        {
+          "title": "NVD — CVE-2026-162279",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162279"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/ruby/debug/security/advisories/GHSA-7r39-x8rp-x2hf"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-rubygems-cve-2026-162280",
+      "slug": "2026-12-rubygems-cve-2026-162280",
+      "url": "https://www.patchbrief.org/items/2026-12-rubygems-cve-2026-162280.html",
+      "date": "2026-12-30",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
+      "summary": "debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
+      "vendor": "RubyGems",
+      "product": "debug",
+      "cve": "CVE-2026-162280",
+      "operator_check": "Check whether debug is present in application dependency manifests, lockfiles, or build images. Review the GitHub advisory and upgrade to a patched version where available. CVSS score: 9.2. EPSS probability: 0.5%; percentile: 45%.",
+      "why_it_matters": "GitHub has published a reviewed security advisory for debug. Prioritize it with other application dependency updates, especially because EPSS places it in the 45% percentile.",
+      "tags": [
+        "cve-2026-162280",
+        "vendor-advisory",
+        "rubygems",
+        "github-advisory"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Advisory GHSA-wg5r-4h8f-3w25",
+          "url": "https://github.com/advisories/GHSA-wg5r-4h8f-3w25"
+        },
+        {
+          "title": "NVD — CVE-2026-162280",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162280"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/ruby/debug/security/advisories/GHSA-wg5r-4h8f-3w25"
         }
       ]
     },
