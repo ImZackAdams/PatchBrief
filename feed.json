@@ -4,12 +4,12 @@
   "home_page_url": "https://www.patchbrief.org/feed.html",
   "feed_url": "https://www.patchbrief.org/feed.json",
   "description": "Short operator-ready briefs on exploited vulnerabilities, critical advisories, and threat activity.",
-  "generated": "2026-12-31T16:59:57Z",
-  "total_items": 3105,
+  "generated": "2027-01-01T17:08:20Z",
+  "total_items": 3106,
   "archived_items": 9,
   "public_window_days": 365,
   "pipeline": {
-    "generated": "2026-12-31T16:59:57Z",
+    "generated": "2027-01-01T17:08:20Z",
     "source_count": 7,
     "sources": [
       {
@@ -17,9 +17,9 @@
         "label": "CISA Known Exploited Vulnerabilities",
         "role": "source",
         "status": "ok",
-        "items_seen": 16,
-        "started_at": "2026-12-31T16:59:42Z",
-        "finished_at": "2026-12-31T16:59:43Z"
+        "items_seen": 13,
+        "started_at": "2027-01-01T17:08:05Z",
+        "finished_at": "2027-01-01T17:08:06Z"
       },
       {
         "id": "msrc",
@@ -27,17 +27,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-31T16:59:43Z",
-        "finished_at": "2026-12-31T16:59:43Z"
+        "started_at": "2027-01-01T17:08:06Z",
+        "finished_at": "2027-01-01T17:08:06Z"
       },
       {
         "id": "nvd",
         "label": "NVD critical CVEs",
         "role": "source",
         "status": "ok",
-        "items_seen": 6,
-        "started_at": "2026-12-31T16:59:43Z",
-        "finished_at": "2026-12-31T16:59:50Z"
+        "items_seen": 4,
+        "started_at": "2027-01-01T17:08:06Z",
+        "finished_at": "2027-01-01T17:08:13Z"
       },
       {
         "id": "github_advisory",
@@ -45,8 +45,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 30,
-        "started_at": "2026-12-31T16:59:50Z",
-        "finished_at": "2026-12-31T16:59:51Z"
+        "started_at": "2027-01-01T17:08:13Z",
+        "finished_at": "2027-01-01T17:08:14Z"
       },
       {
         "id": "cert_vu",
@@ -54,8 +54,8 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-31T16:59:51Z",
-        "finished_at": "2026-12-31T16:59:52Z"
+        "started_at": "2027-01-01T17:08:14Z",
+        "finished_at": "2027-01-01T17:08:14Z"
       },
       {
         "id": "exploitdb",
@@ -63,17 +63,17 @@
         "role": "source",
         "status": "ok",
         "items_seen": 0,
-        "started_at": "2026-12-31T16:59:52Z",
-        "finished_at": "2026-12-31T16:59:52Z"
+        "started_at": "2027-01-01T17:08:14Z",
+        "finished_at": "2027-01-01T17:08:14Z"
       },
       {
         "id": "epss",
         "label": "FIRST EPSS enrichment",
         "role": "enrichment",
         "status": "ok",
-        "items_seen": 46,
-        "started_at": "2026-12-31T16:59:52Z",
-        "finished_at": "2026-12-31T16:59:52Z"
+        "items_seen": 43,
+        "started_at": "2027-01-01T17:08:14Z",
+        "finished_at": "2027-01-01T17:08:15Z"
       }
     ]
   },
@@ -246,6 +246,41 @@
         {
           "title": "Source reference",
           "url": "https://github.com/websockets/ws/security/advisories/GHSA-25qv-j4h4-x525"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-oauth2-cve-2026-162896",
+      "slug": "2026-12-oauth2-cve-2026-162896",
+      "url": "https://www.patchbrief.org/items/2026-12-oauth2-cve-2026-162896.html",
+      "date": "2026-12-31",
+      "type": "Vendor advisory",
+      "signal": "Critical vendor advisory",
+      "title": "OAuth2 Proxy 7.5.1 — CVE-2026-162896 (Critical)",
+      "summary": "OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability that allows unauthenticated attackers to reach protected resources by exploiting inconsistent skip-auth path interpretation in isAllowedPath() and GetRequestPath(). Attackers can send paths with encoded dot segments, leading double slashes, or servlet matrix parameters that match --skip-auth-route or --skip-auth-regex exemptions while downstream components resolve them to protected resources.",
+      "vendor": "OAuth2",
+      "product": "Proxy 7.5.1",
+      "cve": "CVE-2026-162896",
+      "operator_check": "Review CVE-2026-162896 in your asset inventory. Apply patches per vendor guidance and verify Proxy 7.5.1 is not exposed. CVSS score: 9.1. EPSS probability: 0.9%; percentile: 61%.",
+      "why_it_matters": "This CVE carries a CRITICAL severity rating (CVSS 9.1) in OAuth2 Proxy 7.5.1. Patch or mitigate promptly. EPSS percentile: 61%.",
+      "tags": [
+        "cve-2026-162896",
+        "vendor-advisory",
+        "oauth2",
+        "nvd"
+      ],
+      "sources": [
+        {
+          "title": "NVD — CVE-2026-162896",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162896"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/oauth2-proxy/oauth2-proxy/blob/v7.15.4/oauthproxy.go#L598-L616"
+        },
+        {
+          "title": "Source reference",
+          "url": "https://github.com/oauth2-proxy/oauth2-proxy/blob/v7.15.4/pkg/requests/util/util.go#L51-L61"
         }
       ]
     },
